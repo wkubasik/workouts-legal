@@ -4,12 +4,12 @@
  * JavaScript, and loads this script last. It shows one section, sets <html lang> and the title, fills the language menu
  * and the footer's words, and carries the language on the site's own links.
  *
- * The language a page opens in — a language the site has no text for reads English, never Polish:
+ * The language a page opens in – a language the site has no text for reads English, never Polish:
  *   1. `?lang=` names a language of the list: that language;
  *   2. `?lang=` names one it does not have: English;
- *   3. no `?lang=`: the visitor's pick on the menu, else the browser's language where the site has it — matched as the
+ *   3. no `?lang=`: the visitor's pick on the menu, else the browser's language where the site has it – matched as the
  *      app matches a phone's, by `phones` (any Spanish reads Latin American Spanish, Brazil's Portuguese alone reads
- *      Brazilian Portuguese) — else English.
+ *      Brazilian Portuguese) – else English.
  *
  * A language marked `draft` has texts not yet published: only a link naming it opens it, under a notice (its words'
  * `draft` and `draftLink`) that the English version applies, and neither the menu, a stored pick nor the browser's
@@ -117,7 +117,7 @@
 
   /**
    * The language a browser's tag opens in, by the list's `phones` as the app's `languageForPhone` reads a phone's:
-   * a prefix matched at a subtag's end, the longest first — `de-AT` opens `de`, `es-ES` `es-419`, `pt-BR` `pt-BR`, and
+   * a prefix matched at a subtag's end, the longest first – `de-AT` opens `de`, `es-ES` `es-419`, `pt-BR` `pt-BR`, and
    * `pt-PT` and `ja` none (null). A draft opens for none of them.
    */
   function languageForBrowser(tag, drafts) {
@@ -219,7 +219,7 @@
 
       var heading = section.querySelector('h1');
       document.title = section.getAttribute('data-title')
-        || (heading ? heading.textContent.trim() + ' — WK Workouts' : document.title);
+        || (heading ? heading.textContent.trim() + ' – WK Workouts' : document.title);
 
       document.querySelectorAll('[data-word]').forEach(function (element) {
         var word = words[element.getAttribute('data-word')];
@@ -266,7 +266,7 @@
       select.addEventListener('change', function () {
         var picked = select.value;
         if (!languageOf(picked).draft) keepPick(window, picked);
-        // The address names the pick too, so that a reload — where `?lang=` comes first — keeps it.
+        // The address names the pick too, so that a reload – where `?lang=` comes first – keeps it.
         var url = withLanguage(window.location.pathname + window.location.search + window.location.hash, picked);
         try {
           window.history.replaceState(null, '', url);

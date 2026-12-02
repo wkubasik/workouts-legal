@@ -7,6 +7,8 @@
 //   law (<div class="local">, such as Brazil's LGPD in the Privacy Policy);
 // - the footer's words and a draft's notice exist in every language that needs them, and the index's titles;
 // - the <link rel="alternate" hreflang> of every page name exactly the published languages (`--fix` writes them);
+// - no file the site publishes writes a long dash, the em dash or one of its kin: every language writes the en dash
+//   between spaces (workouts-frontend docs/roadmap/navigation-plan.md, NAV-50);
 // - §L.3's rule, case by case, as published and with every draft published.
 //
 // Run: node tools/check-site.mjs [--fix]. No dependency; nothing here is published (.assetsignore).
@@ -111,6 +113,34 @@ for (const page of PAGES) {
   }
 }
 
+// --- The long dash ---
+// No language writes the em dash (workouts-frontend docs/translation-guide.md §6; docs/roadmap/navigation-plan.md,
+// NAV-47, NAV-50): the product owner's decision of 2026-12-02, since a text full of it reads as one a machine wrote.
+// Where a sentence takes a dash, every language writes the en dash between spaces, " – ", and the em dash's kin go
+// with it, since they only stand in for it (the list of workouts-frontend's scripts/long-dash.mjs). Every file the site
+// publishes is read whole, a comment included: lang.js writes each page's title and its footer's words, and both it
+// and styles.css are served as they are written.
+const LONG_DASH = /[\u2014\u2015\u2E3A\u2E3B]/g;
+const LONG_DASH_NAMES = new Map([
+  ['\u2014', 'an em dash (U+2014)'],
+  ['\u2015', 'a horizontal bar (U+2015)'],
+  ['\u2E3A', 'a two-em dash (U+2E3A)'],
+  ['\u2E3B', 'a three-em dash (U+2E3B)'],
+]);
+const LONG_DASH_ADVICE = 'write the en dash between spaces, " – ", never the em dash (workouts-frontend docs/translation-guide.md §6, NAV-50)';
+const PUBLISHED = [...PAGES, 'lang.js', 'styles.css'];
+for (const file of PUBLISHED) {
+  const text = readFileSync(join(root, file), 'utf8');
+  const sections = [...text.matchAll(SECTION)].map(match => ({ start: match.index, end: match.index + match[0].length, code: match[2] }));
+  let line = 1;
+  let at = 0;
+  for (const match of text.matchAll(LONG_DASH)) {
+    for (; at < match.index; at++) if (text.charCodeAt(at) === 10) line++;
+    const section = sections.find(each => match.index >= each.start && match.index < each.end);
+    problem(`${file}:${line}`, `${LONG_DASH_NAMES.get(match[0])}${section ? ` in ${section.code}` : ''}; ${LONG_DASH_ADVICE}`);
+  }
+}
+
 // --- §L.3's rule ---
 const choose = (asked, stored, browser, drafts = false) => site.chooseLanguage(asked, stored, browser, drafts);
 const RULE = [
@@ -177,4 +207,4 @@ if (problems.length) {
 }
 console.log(`✓ ${PAGES.length} pages in ${codes.length} languages (${published.join(', ')} published` +
   `${codes.length > published.length ? `; ${codes.filter(code => !published.includes(code)).join(', ')} drafts` : ''}), ` +
-  `${RULE.length} cases of the rule.`);
+  `${RULE.length} cases of the rule, no long dash in the ${PUBLISHED.length} files published.`);

@@ -21,7 +21,9 @@ App Privacy label in `app-store/app-privacy.md`. They follow these pages.
 **Tools (do NOT publish — `tools/`, kept out of the upload by `.assetsignore`):**
 - `tools/check-site.mjs` — `node tools/check-site.mjs` checks every page against `lang.js` and the
   language rule case by case; `--fix` writes each page's `hreflang` alternates. Run it after every
-  change. Node alone, no dependency.
+  change. Node alone, no dependency. It also fails on a long dash (the em dash, or the horizontal bar and the two- and
+  three-em dashes that stand in for it) anywhere in a page, `lang.js` or `styles.css`, a comment included: every
+  language writes the en dash between spaces, " – " (workouts-frontend `docs/translation-guide.md` §6, NAV-50).
 
 **Drafts (do NOT publish — `drafts/`, kept out of the upload by `.assetsignore`):**
 - `drafts/watches.md` — what the watch apps add to the privacy policy, the account-deletion page and
@@ -88,6 +90,13 @@ and nothing else holds a copy:
   App WK Workouts" and "Konto bei WK Workouts" where it wrote "Workouts-App" and "Workouts-Konto", as the app's own
   German never builds a compound on the name. A name changes none of the Terms' rights or duties, so no notice was
   sent for it (section 16; O-11) and no page's *Last updated* moved. The addresses and `?lang=` are as they were.
+  On 2 December 2026 every em dash the pages wrote, 939 in every language, became the en dash between spaces, " – ",
+  and so did the one of the title `lang.js` gives a page (workouts-frontend `docs/roadmap/navigation-plan.md`, NAV-50):
+  the product owner decided that day that nothing a person reads writes the em dash, since a text full of it reads as
+  one a machine wrote. Each dash took its place as it stood, a comma or a semicolon after a closing one kept, and no
+  word changed. Punctuation changes none of the Terms' rights or duties, so no notice is sent for it (section 16;
+  O-11) and no page's *Last updated* moved. Merging it publishes it: the product owner's step, by 16 December
+  (workouts-frontend `docs/roadmap/MANUAL.md`, M-97).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, and `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole.
