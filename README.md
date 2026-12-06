@@ -97,6 +97,25 @@ and nothing else holds a copy:
   word changed. Punctuation changes none of the Terms' rights or duties, so no notice is sent for it (section 16;
   O-11) and no page's *Last updated* moved. Merging it publishes it: the product owner's step, by 16 December
   (workouts-frontend `docs/roadmap/MANUAL.md`, M-97).
+  On 6 December 2026 the Privacy Policy's AI Coach part gained *A plan from a photo or a PDF*, in every language,
+  ahead of the code (workouts-frontend `docs/roadmap/welcome-plan.md`, §B.6, WEL-19): the photos, screenshots or PDF
+  a person picks for the coach to read, sent through our server to Anthropic so that the app can show the plan as a
+  draft, never before the coach's notice is accepted; nothing of them kept on our server or in our logs – counts, the
+  outcome and the request's cost and size alone – and kept by Anthropic under the terms, and for the time, of the
+  coach's messages (section 4); its legal basis the coach's. Sections 3, 4 and 5 already say the rest – what a
+  request's cost and size are kept for, who Anthropic is, where it processes – and the Terms and the account-deletion
+  page name nothing a file changes. It is worded by feature ("Where the app offers it"), so it is true of the app
+  before the January release, which brings the import (WEL-09): that release's notice names a photo or a file and is
+  asked again of every account before anything is sent, which is how the change is told in the app (section 8). No
+  lawyer reads it (O-11): the product owner reads the English and the Polish, confirms Anthropic's retention on the
+  day, and merges, which publishes it – by 14 December (workouts-frontend `docs/roadmap/MANUAL.md`, M-47), before
+  the stores' privacy answers are entered as `store-listing/app-store/app-privacy.md` and
+  `store-listing/google-play/data-safety.md` say, and before the January release is submitted. The backend sends a
+  file to Anthropic inside its request and keeps none with the provider apart from it, or the paragraph's "same
+  terms, and for the same limited time" stops being true. The same change put French's narrow no-break space
+  (U+202F) where 25 plain ones stood before a colon or a semicolon and inside « », on the Privacy Policy, the Terms
+  and the account-deletion page – whitespace alone, so no Terms date moves – and wrote the Polish Privacy Policy's
+  one "logów" as "dzienników", the page's word for the server's logs.
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, and `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole.
