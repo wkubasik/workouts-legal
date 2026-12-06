@@ -112,7 +112,10 @@ and nothing else holds a copy:
   the stores' privacy answers are entered as `store-listing/app-store/app-privacy.md` and
   `store-listing/google-play/data-safety.md` say, and before the January release is submitted. The backend sends a
   file to Anthropic inside its request and keeps none with the provider apart from it, or the paragraph's "same
-  terms, and for the same limited time" stops being true.
+  terms, and for the same limited time" stops being true. The same change put French's narrow no-break space
+  (U+202F) where 25 plain ones stood before a colon or a semicolon and inside « », on the Privacy Policy, the Terms
+  and the account-deletion page – whitespace alone, so no Terms date moves – and wrote the Polish Privacy Policy's
+  one "logów" as "dzienników", the page's word for the server's logs.
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, and `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole.
