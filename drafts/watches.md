@@ -1,33 +1,47 @@
 # Watches — the legal texts, drafted
 
-**The Apple Watch's part is published; the rest is a draft.** Written on 2026-10-06 for WATCH-01 of the watch app's
-plan (`docs/watch-app-plan.md` in workouts-frontend, where every §, WD-n and WATCH-n below is defined). It holds what
-the watch apps add to the legal site's pages, in English and Polish: the privacy policy's new part, "Watches", and the
-lines its other sections gain (§2, §3); the account-deletion page's lines (§4); and two sentences in the Terms (§5).
-§6 lists the questions it had for a lawyer.
+**The Apple Watch's, Wear OS's and Garmin's parts are on the pages; what is left here is Amazfit's.** Written on
+2026-10-06 for WATCH-01 of the watch app's plan (`docs/watch-app-plan.md` in workouts-frontend, where every §, WD-n and
+WATCH-n below is defined). It holds what the watch apps add to the legal site's pages, in English and Polish: the
+privacy policy's part "Watches" and the lines its other sections gain (§2, §3); the account-deletion page's lines (§4);
+and two sentences in the Terms (§5). §6 lists the questions it had for a lawyer.
 
 - **Published on 27 October 2026: the Apple Watch's part** (workouts-frontend `docs/languages-plan.md`, LANG-43), in
-  every language of the site, since the iPhone app has carried the Apple Watch app from 1.1.8 (22 October 2026). It is
-  this draft cut to the Apple Watch — the privacy policy's part "Apple Watch" (§2.1's intro, its Apple Watch item, "On
-  the watch", "Heart rate and calories" and Apple Health), §2.2's three lines, §2.3's line under the table and §2.4's
-  Apple entry; §4.1's last item; §5.1 — each fact checked against the code first (WATCH-21, WATCH-16, WATCH-23). The
-  pages are now that part's one source. What is left below is **Wear OS's, Garmin's and Amazfit's** — the relay, its
-  retention rows, Health Connect, Garmin Connect, Garmin and Zepp Health in §4, the deletion page's *Disconnect* and
-  *After 30 days* lines, the Terms' Wear OS, Garmin and Amazfit requirements — each published with its watch's launch,
-  in every language, rewording the Apple Watch's part to "Watches" then.
-- **No lawyer read it.** The product owner decided on 2026-10-27 to publish without a lawyer's review (LANG-D10); §6's
-  questions stay here as the record of what one would have been asked.
+  every language of the site, since the iPhone app has carried the Apple Watch app from 1.1.8 (22 October 2026), each
+  fact checked against the code first (WATCH-21, WATCH-16, WATCH-23).
+- **On the pages since 7 December 2026: Wear OS's and Garmin's parts** (workouts-frontend
+  `docs/roadmap/ecosystem-plan.md`, ECO-28), in every language of the site, ahead of each watch's launch, as the
+  roadmap asks: Google Play's Health Connect declaration for a Wear OS watch's heart rate and calories is filed against
+  the policy that says them (ecosystem-plan §G.2), and the Garmin part is there before the relay is switched on. Each
+  is worded by what a person uses ("where the app is offered for them"), so it is true of the app before its watch
+  launches. The privacy policy's part "Apple Watch" became **"Watches"**; the pages are that text's one source now, and
+  **where they differ from the blocks below, the pages are right**: each fact was read from the code first, and the
+  code had moved on from the plan this draft was written from.
+  - A paired watch's record is kept, unpaired, until the account is deleted (`watch_credential.revoked_at`): the row
+    of section 3 says so, where §2.3 below said "until you disconnect it".
+  - Three things pass through the relay, not two: the agenda, what the watch logs, and the phone's answers to it; an
+    answer goes 7 days after the watch collected it. The agenda also goes when that phone signs out.
+  - The relay refuses a heart rate; it does more than "check that each message is well-formed".
+  - A sign-out clears what the phone sent the watch, never the sets the phone has not collected yet, which wait for
+    their own account (WP1's `wipe`); a Garmin watch learns of it the next time it reaches the relay.
+  - The Wear OS record for Health Connect waits on the watch until Health Connect has taken it, the phone's app keeping
+    no copy; it is written only with *Save watch workouts to Health Connect* on (Settings → Watch).
+  - A Garmin watch's failures are reported by Garmin's own system, not through the phone; its log reaches the phone
+    through the relay only while *Include watch logs* is on.
+  - At the request to delete the account, and not 30 days later, its Garmin watches are refused and the relay's agenda
+    and the answers waiting for them are deleted (`AccountDeletionService.requestDeletion`).
+  - Garmin Connect makes a watch's requests from the phone, over the phone's connection (WATCH-04, R2): nothing passes
+    through Garmin's servers on the way, so section 5 names no transfer for it (question 3 of §6).
+- **What is left below is Amazfit's** (Zepp OS, outside the roadmap to 31 December 2026: ecosystem-plan §F.13): "Garmin
+  and Amazfit" wherever the pages now say Garmin alone, the Zepp app beside Garmin Connect, Zepp Health in section 4,
+  "An Amazfit watch records it only in WK Workouts", and the Terms' Amazfit requirement. It is published with that
+  watch's launch, in every language, from the pages' wording and never from the blocks below as they stand; the change
+  that publishes it deletes this file.
+- **No lawyer read it.** The product owner decided on 2026-10-27 to publish without a lawyer's review (LANG-D10; the
+  roadmap's O-11); §6's questions stay here as the record of what one would have been asked.
 - **Not on the site.** `.assetsignore` keeps `drafts/` — and every `*.md` — out of the upload, so nothing here is
   served at `https://wkubasik.pl`.
-- **Published with the launch** (WATCH-46, §H.9, §H.10 step 1), never before: until then nothing the pages describe
-  exists for anyone. Each block below names the page, the section and the existing text it goes after. It goes in as
-  the page's own markup (`<h3>`, `<p>`, `<ul>`, a table row), and each page's "Last updated" takes the publication date.
-- **What it describes is not built yet.** Every fact it states comes from the plan, and §1 names the task that has to
-  confirm each one against the code. A fact that turns out different changes this draft before publication, and a
-  substantive change goes back to the lawyer.
 - The menu names (*Settings → Watch*, *Ustawienia → Zegarek*) follow the strings WATCH-14 gives the page.
-- **Once published**, the change that puts it on the pages deletes this file: the pages are then the text's one
-  source.
 
 ## 1. What it states, and who confirms it
 

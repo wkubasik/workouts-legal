@@ -28,9 +28,10 @@ App Privacy label in `app-store/app-privacy.md`. They follow these pages.
 **Drafts (do NOT publish — `drafts/`, kept out of the upload by `.assetsignore`):**
 - `drafts/watches.md` — what the watch apps add to the privacy policy, the account-deletion page and
   the Terms (EN + PL). The Apple Watch's part is on the pages, in every language, since 27 October
-  2026 (workouts-frontend `docs/languages-plan.md`, LANG-43); what is left is Wear OS's, Garmin's and
-  Amazfit's, each published with its watch's launch, in every language of the site, and the change
-  that publishes the last of them deletes the draft.
+  2026 (workouts-frontend `docs/languages-plan.md`, LANG-43), and Wear OS's and Garmin's since
+  7 December 2026 (`docs/roadmap/ecosystem-plan.md`, ECO-28), where the pages are the text's one
+  source; what is left is Amazfit's, published with that watch's launch, in every language of the
+  site, by the change that deletes the draft.
 - `drafts/lang-21/<code>.md` — each language's briefing from its draft: what it chose, what it
   adapted, the labels it was unsure of and the questions it had for a lawyer. Its language was
   published on 27 October 2026 without a lawyer's review (`docs/languages-plan.md`, LANG-D10), and the
@@ -116,6 +117,31 @@ and nothing else holds a copy:
   (U+202F) where 25 plain ones stood before a colon or a semicolon and inside « », on the Privacy Policy, the Terms
   and the account-deletion page – whitespace alone, so no Terms date moves – and wrote the Polish Privacy Policy's
   one "logów" as "dzienników", the page's word for the server's logs.
+  On 7 December 2026 the pages gained what the app's connections send and keep, in every language, ahead of the
+  code that brings each (workouts-frontend `docs/roadmap/ecosystem-plan.md`, ECO-28; its §G.4). The Privacy Policy's
+  part "Apple Watch" became **"Watches"**: Wear OS beside the Apple Watch – its record for Health Connect, written by
+  the phone only with *Save watch workouts to Health Connect* on – and Garmin, which meets the phone at our server
+  (the relay): what is kept of a paired watch, what passes through the relay and for how long, the activity a Garmin
+  watch saves to Garmin Connect, which we never receive. Two new parts follow it: **"Strava"** – the connection, kept
+  as Strava's number for the account and encrypted tokens; what a post holds and that it is kept 48 hours at most,
+  then only as posted with Strava's number for the activity; nothing ever read from Strava – and **"Your data in
+  other apps"** – a personal token or an assistant reading the training, read-only, never the body measurements or the
+  coach's conversations, the key kept as a hash, the service that reads it holding it under its own terms. With them:
+  the usage events, crash reports and problem reports of section 2, five rows and two sentences in section 3, Strava,
+  Garmin and "a service you gave access to" in section 4 as controllers of their own, a paragraph in section 5; the
+  account-deletion page's "What you connected", its "At once" for a Garmin watch, its "After 30 days" and its last
+  two items; and the Terms' section 2, which names an app for the watch and what a Wear OS or a Garmin watch needs.
+  Each fact was read from the code – the backend's `strava` and `watch` packages, the watches' own – but the part on
+  other apps, whose backend is not built (ECO-23 … ECO-26): it says only what that plan decided, and ECO-23 … ECO-26
+  are held to it. Every part is worded by what a person uses ("where the app offers it", "where the app is offered
+  for them"), so the pages are true of the app before Wear OS's launch (the January release), Strava for everyone,
+  Garmin's switch and the release that brings the tokens. `drafts/watches.md` records where the code had moved on
+  from the draft, and keeps Amazfit's part. The Terms' change adds a watch's requirements, takes nothing away from
+  any plan and adds nothing to what anyone pays (section 16); it is a commit of its own, so that it can wait for a
+  notice if the product owner sends one (M-83 sent none, with about one active account). No lawyer reads it (O-11):
+  the product owner reads the English and the Polish and merges, which publishes it, the pages dated the day the
+  text was written – before Google Play's declaration of a Wear OS watch's heart rate and calories is filed against
+  it (workouts-frontend `docs/roadmap/MANUAL.md`, M-40) and before the January release is submitted.
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, and `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole.
