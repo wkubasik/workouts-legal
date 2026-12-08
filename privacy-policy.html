@@ -28,7 +28,7 @@
   <!-- ==================== ENGLISH ==================== -->
   <section class="lang" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 7 December 2026</p>
+    <p class="updated">Last updated: 8 December 2026</p>
 
     <p>This policy explains what personal data the <strong>WK Workouts</strong> app and its services process, why, on what
       legal basis, who else processes it, how long we keep it, and what your rights are. WK Workouts is used under
@@ -256,6 +256,37 @@
       used of it. We use this to keep the coach within your allowance and its costs, and to show you in the app, on
       its subscription page’s AI Coach card (Settings → WK Workouts Pro, or Upgrade on the Free plan), what you have left
       and what used it – <em>performance of our contract</em>.</p>
+    <p><strong>Trying the coach.</strong> Where the app offers a taster – the coach tried once, free, on the Free or
+      Pro plan – there is one for each account and one for each phone. So that we can tell, when you start it the app
+      sends our server the random identifier it created when it was installed (<em>Your training</em>, above), and
+      with your taster we keep your account, a one-way hash of that identifier made with a secret key – never the
+      identifier itself – the phone’s platform, and when the taster started. The hash is kept for twelve months from
+      that day, also if your account is deleted in the meantime, so that an account deleted and created again on the
+      same phone gets no second taster; once your account is deleted, nothing we keep links the hash to you. That your
+      account has had its taster is kept until your account is deleted, and the taster’s credits like any others
+      (above). We use this to give one taster to each account and each phone – <em>performance of our contract</em>
+      and, for the hash kept after an account is deleted, our <em>legitimate interest</em> in a free taster not being
+      taken twice (Article 6(1)(f)).</p>
+    <p><strong>What your coach knows.</strong> Where the app offers it, the coach starts every conversation from a
+      short list of facts about how you train, which you can see and change in Settings → Your coach: exercises and
+      kinds of movement to avoid, the equipment and the bars you have, how long and how many days a week you train,
+      the style you prefer, a secondary focus, and exercises you like. Each is a pick from a list or a number, never a
+      note and never a reason: the app does not ask why you avoid something, and the coach is instructed to read the
+      list as your instructions, not as anything about your health. A fact comes from what you set on that page, from
+      the answers you gave when the app built your newest plan, or from the bars you set up in the app; where the
+      coach offers to remember something, it shows the change on a card and keeps it only once you confirm it. The
+      list is part of your settings: kept on your account, synced to your devices and included in your export. What it
+      says is sent to our AI provider with each message, with the rest of the training data the coach reads, and kept
+      with the conversation. <em>Forget everything</em> on that page clears what you set and what came from your
+      plan’s answers – your bars stay, and conversations you have already had keep what the coach read then. The legal
+      basis is the coach’s – <em>performance of our contract</em> and, as far as the list says anything about your
+      health, your <em>explicit consent</em>, given when you agree to the notice.</p>
+    <p><strong>Rating an answer.</strong> Under an answer of the coach you can rate it – helpful or not helpful – and,
+      for the second, pick a reason from a short list. We keep the rating with that answer on your account – which
+      answer, the rating, the reason you picked and when – and nothing you typed; it is not sent to our AI provider.
+      You can change it or take it back, and it is deleted with its conversation or with your account; your phone also
+      remembers your latest ratings, to show them again. We count ratings by the kind of request, to see where the
+      coach’s answers fall short and to improve them – our <em>legitimate interest</em> (Article 6(1)(f)).</p>
     <p><strong>A plan from a photo or a PDF.</strong> Where the app offers it, you can ask the coach to read a training
       plan you already have: you pick photos, screenshots or a PDF, and the app sends them through our server to our AI
       provider, Anthropic (section 4), which reads them so that the app can show you the plan as a draft to check.
@@ -369,7 +400,9 @@
         watch – that a kind of watch was connected, and, when a workout from a watch could not be saved as it was, why,
         from a fixed list of reasons. If you use Apple Health or Health Connect, they say that you connected it, never
         anything it holds. If you connect Strava, a personal token or an assistant, they say that you did and, for
-        Strava, that a workout was posted and whether automatically, never what was posted or read. They never contain
+        Strava, that a workout was posted and whether automatically, never what was posted or read. If you try the AI
+        Coach or change what your coach knows, they say that a taster was started or why it was refused, and that the
+        list was changed and whether by you or through the coach, never what the list holds. They never contain
         your notes, names you typed or your body measurements. We use them to understand and improve
         WK Workouts – our <em>legitimate interest</em> (Article 6(1)(f)).</li>
       <li><strong>Crash reports.</strong> When the app fails, it sends us what went wrong: the error and where it
@@ -385,7 +418,10 @@
         off “Attach recent activity” before sending – a log of the app’s recent activity, which the app shows you first.
         That log includes the log of an Apple Watch or a Wear OS watch connected to the app. A Garmin watch’s log is
         added only while you have <em>Include watch logs</em> on (Settings → Watch), and reaches your phone through the
-        relay. A watch’s log never contains names you typed, the values you logged or your heart rate. What you wrote,
+        relay. A watch’s log never contains names you typed, the values you logged or your heart rate. When you report
+        an answer of the AI Coach (Report, under the answer), the report holds that answer, the question it answered,
+        the reason you chose and anything you added, with your device and app details and no log, and it names the
+        conversation and the answer so that we can find them. What you wrote,
         with your device and app details and your account, also
         reaches our support inbox by e-mail. We use it to answer you, by e-mail to your account’s address, keeping our
         answer with your report – <em>performance of our contract</em> – and to find and fix the problem – our
@@ -419,6 +455,11 @@
           <tr><td>Your AI Coach credits</td>
             <td>Until your account is deleted. Credits that have expired, been used up or been taken back are erased
               400 days after that; credits you bought and have not used never expire.</td></tr>
+          <tr><td>The AI Coach’s taster</td>
+            <td>That your account has had one: until your account is deleted. The hash of the identifier of the phone
+              it was started on: twelve months from the day it started, also after your account is deleted</td></tr>
+          <tr><td>Your ratings of the AI Coach’s answers</td>
+            <td>Until you take a rating back, delete its conversation, or your account is deleted</td></tr>
           <tr><td>Sign-in sessions</td><td>Each works for up to 90 days; its record is kept until you sign out or your
             account is deleted</td></tr>
           <tr><td>A Garmin watch you paired</td>
@@ -473,7 +514,8 @@
       subscription: to stop being charged, cancel it in your App Store or Google Play settings. Our administration log
       keeps, under the account’s number, what we did with the account – the plans we gave it, and the purchase records
       we re-read from the stores, with their transaction identifiers; once the account is deleted, nothing else we keep
-      links that number to you. What is stored on your phone stays there until you uninstall the app. Workouts saved to
+      links that number to you. The hash kept for an AI Coach taster stays for its twelve months, linked to no account.
+      What is stored on your phone stays there until you uninstall the app. Workouts saved to
       Apple Health or Health Connect, by the app or through your watch, the activities a Garmin watch saved to Garmin
       Connect, and what was posted to Strava stay there until you delete them there. See <a
       href="delete-account.html">Delete your account &amp; data</a>.</p>
@@ -559,7 +601,7 @@
   <!-- ==================== POLISH ==================== -->
   <section class="lang hidden" lang="pl">
     <h1>Polityka prywatności</h1>
-    <p class="updated">Ostatnia aktualizacja: 7 grudnia 2026 r.</p>
+    <p class="updated">Ostatnia aktualizacja: 8 grudnia 2026 r.</p>
 
     <p>Ta polityka wyjaśnia, jakie dane osobowe przetwarzają aplikacja <strong>WK Workouts</strong> i związane z nią usługi,
       w jakim celu, na jakiej podstawie prawnej, kto jeszcze je przetwarza, jak długo je przechowujemy
@@ -810,6 +852,40 @@
       limitu i kosztów oraz do pokazania Ci w aplikacji, na karcie Trener AI na stronie subskrypcji (Ustawienia →
       WK Workouts Pro, a w planie Darmowym Ustawienia → Ulepsz plan), ile kredytów Ci zostało i na co je wykorzystano –
       <em>wykonanie umowy</em>.</p>
+    <p><strong>Wypróbowanie Trenera.</strong> Tam, gdzie aplikacja oferuje próbę Trenera AI – jednorazowe, bezpłatne
+      wypróbowanie Trenera w planie Darmowym lub Pro – przypada jedna próba na każde konto i jedna na każdy telefon.
+      Abyśmy mogli to sprawdzić, w chwili rozpoczęcia próby aplikacja wysyła naszemu serwerowi losowy identyfikator,
+      który utworzyła przy instalacji (<em>Twój trening</em>, wyżej), a przy Twojej próbie przechowujemy Twoje konto,
+      jednokierunkowy skrót tego identyfikatora utworzony z użyciem tajnego klucza – nigdy sam identyfikator – platformę
+      telefonu oraz datę rozpoczęcia próby. Skrót jest przechowywany przez dwanaście miesięcy od tego dnia, także jeśli
+      w tym czasie Twoje konto zostanie usunięte, aby konto usunięte i założone ponownie na tym samym telefonie nie
+      dostało drugiej próby; po usunięciu Twojego konta nic, co przechowujemy, nie łączy tego skrótu z Tobą. Informacja,
+      że Twoje konto miało już swoją próbę, jest przechowywana do usunięcia konta, a kredyty z próby – tak jak wszystkie
+      inne (wyżej). Te dane służą do przyznania jednej próby każdemu kontu i każdemu telefonowi – <em>wykonanie
+      umowy</em>, a w odniesieniu do skrótu przechowywanego po usunięciu konta – nasz <em>prawnie uzasadniony
+      interes</em> w tym, aby z bezpłatnej próby Trenera nie korzystano dwa razy (art. 6 ust. 1 lit. f).</p>
+    <p><strong>Co wie Twój trener.</strong> Tam, gdzie aplikacja to oferuje, Trener zaczyna każdą rozmowę od krótkiej
+      listy faktów o tym, jak trenujesz, którą możesz zobaczyć i zmienić w Ustawienia → Twój trener: ćwiczenia i rodzaje
+      ruchu do pominięcia, sprzęt i gryfy, które masz, to, jak długo i ile dni w tygodniu trenujesz, preferowany styl,
+      dodatkowy nacisk oraz ćwiczenia, które lubisz. Każdy fakt to wybór z listy albo liczba, nigdy notatka i nigdy
+      powód: aplikacja nie pyta, dlaczego coś pomijasz, a Trener ma w instrukcjach, by odczytywać tę listę jako Twoje
+      polecenia, a nie jako jakąkolwiek informację o Twoim zdrowiu. Fakt pochodzi z tego, co ustawiasz na tej stronie, z
+      odpowiedzi udzielonych, gdy aplikacja budowała Twój najnowszy plan, albo z gryfów ustawionych w aplikacji; gdy
+      Trener proponuje, że coś zapamięta, pokazuje zmianę na karcie i zachowuje ją dopiero po Twoim potwierdzeniu. Lista
+      jest częścią Twoich ustawień: jest przechowywana na Twoim koncie, synchronizowana z Twoimi urządzeniami i
+      dołączana do Twojego eksportu. To, co lista zawiera, jest wysyłane do naszego dostawcy AI z każdą wiadomością,
+      razem z pozostałymi danymi treningowymi, które Trener odczytuje, i przechowywane przy rozmowie. <em>Zapomnij
+      wszystko</em> na tej stronie czyści to, co na niej ustawiono, i to, co pochodzi z odpowiedzi udzielonych przy
+      budowaniu planu – Twoje gryfy zostają, a dotychczasowe rozmowy zachowują to, co Trener wtedy odczytał. Podstawa
+      prawna jest taka sama jak dla Trenera – <em>wykonanie umowy</em>, a w zakresie, w jakim lista mówi cokolwiek o
+      Twoim zdrowiu – Twoja <em>wyraźna zgoda</em>, wyrażana przez zaakceptowanie informacji.</p>
+    <p><strong>Ocena odpowiedzi.</strong> Pod odpowiedzią Trenera możesz ją ocenić – jako pomocną albo niepomocną – a
+      przy tej drugiej ocenie wybrać powód z krótkiej listy. Ocenę przechowujemy przy tej odpowiedzi na Twoim koncie –
+      to, której odpowiedzi dotyczy, samą ocenę, wybrany powód i datę – bez niczego, co zostało przez Ciebie wpisane;
+      nie jest ona wysyłana do naszego dostawcy AI. Możesz ją zmienić albo wycofać, a usuwana jest wraz ze swoją rozmową
+      albo z Twoim kontem; Twój telefon także pamięta Twoje ostatnie oceny, aby pokazać je ponownie. Oceny liczymy
+      według rodzaju zapytania, aby zobaczyć, gdzie odpowiedzi Trenera zawodzą, i aby je ulepszać – nasz <em>prawnie
+      uzasadniony interes</em> (art. 6 ust. 1 lit. f).</p>
     <p><strong>Plan ze zdjęcia lub pliku PDF.</strong> Tam, gdzie aplikacja to oferuje, możesz poprosić Trenera o
       odczytanie planu treningowego, który już masz: wybierasz zdjęcia, zrzuty ekranu albo plik PDF, a aplikacja wysyła
       je przez nasz serwer do naszego dostawcy AI, firmy Anthropic (punkt 4), która je odczytuje, aby aplikacja mogła
@@ -933,7 +1009,11 @@
         mógł zostać zapisany w takiej postaci, w jakiej był – dlaczego, z zamkniętej listy powodów. Jeśli korzystasz z
         aplikacji Zdrowie lub z Health Connect, zdarzenia mówią, że je połączono, ale nigdy nic z tego, co przechowują.
         Jeśli połączysz Stravę, token osobisty lub asystenta, zdarzenia mówią, że to zrobiono, a w przypadku Stravy – że
-        opublikowano trening i czy automatycznie, ale nigdy, co opublikowano lub odczytano. Nigdy nie zawierają Twoich
+        opublikowano trening i czy automatycznie, ale nigdy, co opublikowano lub odczytano.
+        Jeśli wypróbujesz Trenera AI albo zmienisz to, co wie Twój trener, zdarzenia mówią, że rozpoczęto próbę Trenera
+        AI albo dlaczego jej odmówiono, oraz że lista została zmieniona i czy przez Ciebie, czy za pośrednictwem
+        Trenera, ale nigdy, co lista zawiera.
+        Nigdy nie zawierają Twoich
         notatek, wpisanych przez Ciebie nazw ani pomiarów ciała. Służą nam do zrozumienia i ulepszania WK Workouts – nasz
         <em>prawnie uzasadniony interes</em> (art. 6 ust. 1 lit. f).</li>
       <li><strong>Raporty awarii.</strong> Gdy aplikacja ulega awarii, wysyła nam informację o tym, co poszło nie tak:
@@ -951,7 +1031,11 @@
         aplikacja najpierw Ci pokazuje. Ten dziennik obejmuje też dziennik połączonego z aplikacją Apple Watch lub
         zegarka z Wear OS. Dziennik zegarka Garmin jest dołączany tylko wtedy, gdy masz włączoną opcję <em>Dołączaj logi
         zegarków</em> (Ustawienia → Zegarek), i trafia do telefonu przez przekaźnik. Dziennik zegarka nigdy nie zawiera
-        wpisanych przez Ciebie nazw, zapisanych wartości ani Twojego tętna. Treść zgłoszenia wraz z
+        wpisanych przez Ciebie nazw, zapisanych wartości ani Twojego tętna.
+        Gdy zgłaszasz odpowiedź Trenera AI (Zgłoś, pod odpowiedzią), zgłoszenie zawiera tę odpowiedź, pytanie, na które
+        odpowiada, wybrany powód i wszystko, co dodasz, wraz z informacjami o urządzeniu i aplikacji, bez dziennika,
+        oraz wskazuje rozmowę i odpowiedź, abyśmy mogli je znaleźć.
+        Treść zgłoszenia wraz z
         informacjami o urządzeniu i aplikacji oraz Twoim kontem trafia też e-mailem do naszej skrzynki pomocy
         technicznej. Wykorzystujemy je, aby odpowiedzieć Ci e-mailem na adres Twojego konta, przechowując naszą
         odpowiedź wraz ze zgłoszeniem – <em>wykonanie umowy</em> – oraz aby znaleźć i rozwiązać problem – nasz
@@ -986,6 +1070,11 @@
           <tr><td>Kredyty Trenera AI</td>
             <td>Do usunięcia konta. Kredyty, które wygasły, zostały wykorzystane lub cofnięte, są kasowane po 400 dniach
               od tej chwili; kupione i niewykorzystane kredyty nie wygasają.</td></tr>
+          <tr><td>Próba Trenera AI</td>
+            <td>Informacja, że Twoje konto już ją miało – do usunięcia konta. Skrót identyfikatora telefonu, na którym
+              ją rozpoczęto – dwanaście miesięcy od dnia jej rozpoczęcia, także po usunięciu konta</td></tr>
+          <tr><td>Twoje oceny odpowiedzi Trenera AI</td>
+            <td>Do wycofania oceny, usunięcia jej rozmowy albo usunięcia konta</td></tr>
           <tr><td>Sesje logowania</td><td>Każda działa do 90 dni; jej zapis jest przechowywany do wylogowania albo do
             usunięcia konta</td></tr>
           <tr><td>Połączony zegarek Garmin</td>
@@ -1044,7 +1133,10 @@
       subskrypcji: aby uniknąć dalszych opłat, anuluj ją w ustawieniach App Store lub Google Play. Nasz dziennik
       administracyjny przechowuje pod numerem konta to, co zrobiliśmy z kontem – przyznane mu plany oraz ponownie
       odczytane ze sklepów informacje o zakupach, wraz z identyfikatorami transakcji; po usunięciu konta nic innego, co
-      przechowujemy, nie łączy tego numeru z Tobą. To, co jest zapisane na Twoim telefonie, pozostaje tam do
+      przechowujemy, nie łączy tego numeru z Tobą.
+      Skrót przechowywany na potrzeby próby Trenera AI pozostaje przez swoje dwanaście miesięcy, bez powiązania z żadnym
+      kontem.
+      To, co jest zapisane na Twoim telefonie, pozostaje tam do
       odinstalowania aplikacji. Treningi zapisane w aplikacji Zdrowie lub w Health Connect – przez aplikację lub za
       pośrednictwem zegarka – aktywności zapisane przez zegarek Garmin w Garmin Connect oraz to, co opublikowano na
       Stravie, pozostają tam, dopóki ich tam nie usuniesz. Zobacz <a href="delete-account.html">Usuń swoje konto i
@@ -1137,7 +1229,7 @@
   <!-- ==================== GERMAN ==================== -->
   <section class="lang hidden" lang="de">
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Zuletzt aktualisiert: 7. Dezember 2026</p>
+    <p class="updated">Zuletzt aktualisiert: 8. Dezember 2026</p>
 
     <p>Diese Datenschutzerklärung erklärt, welche personenbezogenen Daten die App <strong>WK Workouts</strong> und die
       dazugehörigen Dienste verarbeiten, zu welchem Zweck und auf welcher Rechtsgrundlage, wer sie außerdem
@@ -1406,6 +1498,44 @@
       und um dir in der App auf der Karte KI-Coach ihrer Abo-Seite (Einstellungen → WK Workouts Pro oder, im Tarif
       Kostenlos, Upgrade) zu zeigen, wie viel dir noch bleibt und wofür es verbraucht wurde – <em>Erfüllung unseres
       Vertrags</em>.</p>
+    <p><strong>Den Coach testen.</strong> Wo die App einen Test anbietet – den Coach einmal kostenlos testen, im Tarif
+      Kostenlos oder Pro –, gibt es einen pro Konto und einen pro Smartphone. Damit wir das feststellen können, sendet
+      die App, wenn du den Test startest, die zufällige Kennung, die sie bei der Installation erzeugt hat (<em>Dein
+      Training</em>, oben), an unseren Server, und zu deinem Test speichern wir dein Konto, einen mit einem geheimen
+      Schlüssel berechneten nicht umkehrbaren Hashwert dieser Kennung – nie die Kennung selbst –, die Plattform des
+      Smartphones und wann der Test gestartet wurde. Der Hashwert wird zwölf Monate ab diesem Tag gespeichert, auch wenn
+      dein Konto inzwischen gelöscht wird, damit ein Konto, das gelöscht und auf demselben Smartphone erneut erstellt
+      wird, keinen zweiten Test bekommt; nach der Löschung deines Kontos verknüpft nichts, was wir speichern, den
+      Hashwert mit dir. Dass dein Konto seinen Test hatte, wird bis zur Löschung deines Kontos gespeichert, und die
+      Credits des Tests werden wie alle anderen gespeichert (oben). Wir verwenden diese Daten, um pro Konto und pro
+      Smartphone einen Test zu vergeben – <em>Erfüllung unseres Vertrags</em> und, für den Hashwert, der nach der
+      Löschung eines Kontos gespeichert bleibt, unser <em>berechtigtes Interesse</em> daran, dass ein kostenloser Test
+      nicht zweimal genutzt wird (Art. 6 Abs. 1 lit. f DSGVO).</p>
+    <p><strong>Was dein Coach weiß.</strong> Wo die App es anbietet, beginnt der Coach jede Unterhaltung mit einer
+      kurzen Liste von Angaben dazu, wie du trainierst, die du unter Einstellungen → Dein Coach sehen und ändern kannst:
+      zu vermeidende Übungen und Arten von Bewegungen, die Ausrüstung und die Stangen, die du hast, wie lange und an wie
+      vielen Tagen pro Woche du trainierst, der Stil, den du bevorzugst, ein zusätzlicher Schwerpunkt und Übungen, die
+      du magst. Jede Angabe ist eine Auswahl aus einer Liste oder eine Zahl, nie eine Notiz und nie ein Grund: Die App
+      fragt nicht, warum du etwas vermeidest, und der Coach ist angewiesen, die Liste als deine Anweisungen zu lesen,
+      nicht als Aussage über deine Gesundheit. Eine Angabe stammt aus dem, was du auf dieser Seite festlegst, aus den
+      Antworten, die du gegeben hast, als die App deinen neuesten Plan erstellt hat, oder aus den Stangen, die du in der
+      App eingerichtet hast; wo der Coach anbietet, sich etwas zu merken, zeigt er die Änderung auf einer Karte und
+      speichert sie erst, wenn du sie bestätigst. Die Liste ist Teil deiner Einstellungen: in deinem Konto gespeichert,
+      mit deinen Geräten synchronisiert und in deinem Export enthalten. Was darin steht, wird mit jeder Nachricht an
+      unseren KI-Anbieter gesendet, zusammen mit den übrigen Trainingsdaten, die der Coach liest, und mit der
+      Unterhaltung gespeichert. <em>Alles vergessen</em> auf dieser Seite löscht, was du festgelegt hast und was aus den
+      Antworten zu deinem Plan stammt – deine Stangen bleiben, und Unterhaltungen, die du schon geführt hast, behalten,
+      was der Coach damals gelesen hat. Die Rechtsgrundlage ist die des Coachs – <em>Erfüllung unseres Vertrags</em>
+      und, soweit die Liste etwas über deine Gesundheit aussagt, deine <em>ausdrückliche Einwilligung</em>, die du
+      erteilst, wenn du dem Hinweis zustimmst.</p>
+    <p><strong>Eine Antwort bewerten.</strong> Unter einer Antwort des Coachs kannst du sie bewerten – hilfreich oder
+      nicht hilfreich – und im zweiten Fall einen Grund aus einer kurzen Liste wählen. Wir speichern die Bewertung zu
+      dieser Antwort in deinem Konto – welche Antwort, die Bewertung, den Grund, den du gewählt hast, und wann – und
+      nichts, was du eingegeben hast; die Bewertung wird nicht an unseren KI-Anbieter gesendet. Du kannst sie ändern
+      oder zurücknehmen, und sie wird mit ihrer Unterhaltung oder mit deinem Konto gelöscht; dein Smartphone merkt sich
+      außerdem deine letzten Bewertungen, um sie wieder anzuzeigen. Wir zählen die Bewertungen nach der Art der Anfrage,
+      um zu sehen, wo die Antworten des Coachs nicht gut genug sind, und um sie zu verbessern – unser <em>berechtigtes
+      Interesse</em> (Art. 6 Abs. 1 lit. f DSGVO).</p>
     <p><strong>Ein Plan aus einem Foto oder einem PDF.</strong> Wo die App es anbietet, kannst du den Coach bitten,
       einen Trainingsplan zu lesen, den du schon hast: Du wählst Fotos, Screenshots oder ein PDF aus, und die App sendet
       sie über unseren Server an unseren KI-Anbieter Anthropic (Abschnitt 4), der sie liest, damit die App dir den Plan
@@ -1537,7 +1667,11 @@
         konnte, wie es war, warum – aus einer festen Liste von Gründen. Wenn du Apple Health oder Health Connect nutzt,
         sagen sie, dass du es verbunden hast, nie etwas von dem, was es enthält. Wenn du Strava, ein persönliches Token
         oder einen Assistenten verbindest, sagen sie, dass du das getan hast, und bei Strava, dass ein Workout gepostet
-        wurde und ob automatisch, nie, was gepostet oder gelesen wurde. Sie enthalten nie deine Notizen, von dir
+        wurde und ob automatisch, nie, was gepostet oder gelesen wurde.
+        Wenn du den KI-Coach testest oder änderst, was dein Coach weiß, sagen sie, dass ein Test gestartet wurde oder
+        warum er abgelehnt wurde, und dass die Liste geändert wurde und ob von dir oder über den Coach, nie, was die
+        Liste enthält.
+        Sie enthalten nie deine Notizen, von dir
         eingegebene Namen oder deine Körperdaten. Wir verwenden sie, um WK Workouts zu verstehen und zu verbessern –
         unser <em>berechtigtes Interesse</em> (Art. 6 Abs. 1 lit. f DSGVO).</li>
       <li><strong>Absturzberichte.</strong> Wenn in der App ein Fehler auftritt, sendet sie uns, was schiefgelaufen ist:
@@ -1556,7 +1690,11 @@
         einer mit der App verbundenen Apple Watch oder Wear-OS-Watch. Das Protokoll einer Garmin-Watch wird nur
         hinzugefügt, solange du <em>Protokolle der Smartwatches mitsenden</em> eingeschaltet hast (Einstellungen →
         Smartwatch), und erreicht dein Smartphone über das Relay. Das Protokoll einer Watch enthält nie von dir
-        eingegebene Namen, die erfassten Werte oder deine Herzfrequenz. Was du geschrieben hast, geht zusammen mit den
+        eingegebene Namen, die erfassten Werte oder deine Herzfrequenz.
+        Wenn du eine Antwort des KI-Coachs meldest (Melden, unter der Antwort), enthält die Meldung diese Antwort, die
+        Frage, auf die sie antwortet, den Grund, den du gewählt hast, und alles, was du ergänzt hast, mit den Angaben zu
+        Gerät und App und ohne Protokoll, und sie nennt die Unterhaltung und die Antwort, damit wir sie finden können.
+        Was du geschrieben hast, geht zusammen mit den
         Angaben zu Gerät und App und mit deinem Konto außerdem per E-Mail an unser Support-Postfach. Wir verwenden die
         Meldung, um dir per E-Mail an die Adresse deines Kontos zu antworten, wobei wir unsere Antwort zusammen mit
         deiner Meldung speichern – <em>Erfüllung unseres Vertrags</em> –, und um das Problem zu finden und zu beheben –
@@ -1595,6 +1733,12 @@
           <tr><td>Deine Credits für den KI-Coach</td>
             <td>Bis zur Löschung deines Kontos. Abgelaufene, aufgebrauchte oder zurückgenommene Credits werden 400 Tage
               danach gelöscht; Credits, die du gekauft und nicht genutzt hast, verfallen nie.</td></tr>
+          <tr><td>Der Test des KI-Coachs</td>
+            <td>Dass dein Konto einen hatte: bis zur Löschung deines Kontos. Der Hashwert der Kennung des Smartphones,
+              auf dem er gestartet wurde: zwölf Monate ab dem Tag seines Starts, auch nach der Löschung deines
+              Kontos</td></tr>
+          <tr><td>Deine Bewertungen der Antworten des KI-Coachs</td>
+            <td>Bis du eine Bewertung zurücknimmst, ihre Unterhaltung löschst oder dein Konto gelöscht wird</td></tr>
           <tr><td>Anmeldesitzungen</td><td>Jede gilt bis zu 90 Tage; ihr Datensatz wird gespeichert, bis du dich abmeldest
             oder dein Konto gelöscht wird</td></tr>
           <tr><td>Eine von dir gekoppelte Garmin-Watch</td>
@@ -1655,7 +1799,10 @@
       deines App-Store- oder Google-Play-Kontos. Unser Administrationsprotokoll speichert unter der Nummer des Kontos,
       was wir mit dem Konto gemacht haben – die Tarife, die wir ihm gegeben haben, und die Kaufdaten, die wir erneut bei
       den Stores abgerufen haben, mit ihren Transaktionskennungen; nach der Löschung des Kontos verknüpft nichts
-      anderes, was wir speichern, diese Nummer mit dir. Was auf deinem Smartphone gespeichert ist, bleibt dort, bis du
+      anderes, was wir speichern, diese Nummer mit dir.
+      Der für einen Test des KI-Coachs gespeicherte Hashwert bleibt für seine zwölf Monate erhalten, mit keinem Konto
+      verknüpft.
+      Was auf deinem Smartphone gespeichert ist, bleibt dort, bis du
       die App deinstallierst. Workouts, die von der App oder über deine Watch in Apple Health oder Health Connect
       gespeichert wurden, die Aktivitäten, die eine Garmin-Watch in Garmin Connect gespeichert hat, und was auf Strava
       gepostet wurde, bleiben dort, bis du sie dort löschst. Siehe <a href="delete-account.html">Dein Konto und deine
@@ -1753,7 +1900,7 @@
   <!-- ==================== SPANISH (LATIN AMERICA) ==================== -->
   <section class="lang hidden" lang="es-419">
     <h1>Política de privacidad</h1>
-    <p class="updated">Última actualización: 7 de diciembre de 2026</p>
+    <p class="updated">Última actualización: 8 de diciembre de 2026</p>
 
     <p>Esta política explica qué datos personales tratan la app <strong>WK Workouts</strong> y sus servicios, con qué fin,
       sobre qué base jurídica, quién más los trata, durante cuánto tiempo los conservamos y qué
@@ -2005,6 +2152,41 @@
       dentro de tu límite de uso y de sus costos, y para mostrarte en la app, en la tarjeta Entrenador
       IA de su página de suscripción (Configuración → WK Workouts Pro o, en el plan Gratis, Mejorar plan), cuánto te queda
       y en qué se usó – <em>ejecución de nuestro contrato</em>.</p>
+    <p><strong>Probar el Entrenador.</strong> Cuando la app ofrece una prueba del Entrenador – probar el Entrenador una
+      sola vez, sin costo, en el plan Gratis o Pro –, hay una por cada cuenta y una por cada teléfono. Para poder
+      comprobarlo, cuando inicias la prueba, la app envía a nuestro servidor el identificador aleatorio que creó al
+      instalarse (<em>Tu entrenamiento</em>, más arriba), y con tu prueba conservamos tu cuenta, un hash unidireccional
+      de ese identificador, generado con una clave secreta – nunca el identificador en sí –, la plataforma del teléfono
+      y cuándo se inició la prueba. El hash se conserva durante doce meses a partir de ese día, también si tu cuenta se
+      elimina mientras tanto, para que una cuenta eliminada y creada de nuevo en el mismo teléfono no reciba una segunda
+      prueba; una vez eliminada tu cuenta, nada de lo que conservamos vincula el hash contigo. Que tu cuenta ya tuvo su
+      prueba se conserva hasta que se elimine tu cuenta, y los créditos de la prueba, como cualquier otro crédito (más
+      arriba). Usamos estos datos para dar una sola prueba a cada cuenta y a cada teléfono – <em>ejecución de nuestro
+      contrato</em> y, para el hash que se conserva una vez eliminada una cuenta, nuestro <em>interés legítimo</em> en
+      que una prueba sin costo no se obtenga dos veces (artículo 6.1.f) del RGPD).</p>
+    <p><strong>Lo que sabe tu entrenador.</strong> Cuando la app lo ofrece, el Entrenador empieza cada conversación a
+      partir de una lista breve de datos sobre cómo entrenas, que puedes ver y cambiar en Configuración → Tu entrenador:
+      ejercicios y tipos de movimiento que evitar, el equipo y las barras que tienes, cuánto duran tus sesiones y
+      cuántos días por semana entrenas, el estilo que prefieres, un enfoque secundario y ejercicios que te gustan. Cada
+      uno es una opción elegida de una lista o un número, nunca una nota y nunca un motivo: la app no pregunta por qué
+      evitas algo, y el Entrenador tiene instrucciones de leer la lista como indicaciones tuyas, no como algo sobre tu
+      salud. Un dato proviene de lo que definiste en esa página, de las respuestas que diste cuando la app creó tu plan
+      de entrenamiento más reciente o de las barras que configuraste en la app; cuando el Entrenador ofrece recordar
+      algo, muestra el cambio en una tarjeta y solo lo guarda cuando lo confirmas. La lista forma parte de tu
+      configuración: se guarda en tu cuenta, se sincroniza con tus dispositivos y se incluye en tu exportación. Lo que
+      dice se envía a nuestro proveedor de IA con cada mensaje, junto con el resto de los datos de entrenamiento que lee
+      el Entrenador, y se guarda con la conversación. <em>Olvidar todo</em>, en esa página, borra lo que definiste y lo
+      que provino de las respuestas de tu plan – tus barras se quedan, y las conversaciones que ya tuviste conservan lo
+      que el Entrenador leyó entonces. La base jurídica es la del Entrenador – <em>ejecución de nuestro contrato</em> y,
+      en la medida en que la lista diga algo sobre tu salud, tu <em>consentimiento explícito</em>, que das al aceptar el
+      aviso.</p>
+    <p><strong>Calificar una respuesta.</strong> Debajo de una respuesta del Entrenador puedes calificarla – fue útil o
+      no fue útil – y, en el segundo caso, elegir un motivo de una lista breve. Conservamos la calificación junto con
+      esa respuesta en tu cuenta – qué respuesta, la calificación, el motivo que elegiste y cuándo – y nada de lo que
+      escribiste; no se envía a nuestro proveedor de IA. Puedes cambiarla o retirarla, y se elimina con su conversación
+      o con tu cuenta; tu teléfono también recuerda tus calificaciones más recientes, para volver a mostrártelas.
+      Contamos las calificaciones por tipo de solicitud, para ver dónde se quedan cortas las respuestas del Entrenador y
+      mejorarlas – nuestro <em>interés legítimo</em> (artículo 6.1.f) del RGPD).</p>
     <p><strong>Un plan a partir de una foto o un PDF.</strong> Cuando la app lo ofrece, puedes pedirle al Entrenador que
       lea un plan de entrenamiento que ya tienes: eliges fotos, capturas de pantalla o un PDF, y la app los envía a
       través de nuestro servidor a nuestro proveedor de IA, Anthropic (sección 4), que los lee para que la app pueda
@@ -2133,7 +2315,11 @@
         tal como estaba, por qué, de una lista cerrada de motivos. Si usas Salud o Health Connect, indican que lo
         conectaste, nunca nada de lo que guarda. Si conectas Strava, un token personal o un asistente, indican que lo
         hiciste y, en el caso de Strava, que se publicó un entrenamiento y si fue automáticamente, nunca qué se publicó
-        ni qué se leyó. Nunca contienen tus notas, los nombres que escribiste ni tus datos corporales. Los usamos para
+        ni qué se leyó.
+        Si pruebas el Entrenador IA o cambias lo que sabe tu entrenador, indican que se inició una prueba del Entrenador
+        o por qué se rechazó, y que se cambió la lista y si lo hiciste tú o fue a través del Entrenador, nunca qué
+        contiene la lista.
+        Nunca contienen tus notas, los nombres que escribiste ni tus datos corporales. Los usamos para
         entender y mejorar WK Workouts – nuestro <em>interés legítimo</em> (artículo 6.1.f) del RGPD).</li>
       <li><strong>Reportes de fallos.</strong> Cuando la app falla, nos envía información sobre lo que salió mal: el
         error y dónde ocurrió, los últimos pasos antes del fallo (pantallas abiertas, solicitudes realizadas, eventos de
@@ -2152,7 +2338,12 @@
         activado <em>Incluir registros de los relojes</em> (Configuración → Reloj), y llega a tu teléfono a través del
         servicio de retransmisión. El registro de un reloj nunca contiene los nombres que escribiste, los valores que
         registraste ni tu
-        frecuencia cardíaca. Lo que escribiste, junto con los datos de tu dispositivo y de la app y tu cuenta, también
+        frecuencia cardíaca.
+        Cuando reportas una respuesta del Entrenador IA (Reportar, debajo de la respuesta), el reporte contiene esa
+        respuesta, la pregunta a la que respondió, el motivo que elegiste y lo que hayas agregado, con los datos de tu
+        dispositivo y de la app y sin ningún registro, e identifica la conversación y la respuesta para que podamos
+        encontrarlas.
+        Lo que escribiste, junto con los datos de tu dispositivo y de la app y tu cuenta, también
         llega por correo electrónico a nuestra bandeja de soporte. Lo usamos para responderte por correo electrónico, a
         la dirección de tu cuenta, conservando nuestra respuesta junto con tu reporte – <em>ejecución de nuestro
         contrato</em> –, y para encontrar y resolver el problema – nuestro <em>interés legítimo</em>.</li>
@@ -2189,6 +2380,12 @@
           <tr><td>Tus créditos del Entrenador IA</td>
             <td>Hasta que se elimine tu cuenta. Los créditos que vencieron, se agotaron o se retiraron se borran 400 días
               después; los créditos que compraste y no usaste nunca vencen.</td></tr>
+          <tr><td>La prueba del Entrenador IA</td>
+            <td>Que tu cuenta ya tuvo una: hasta que se elimine tu cuenta. El hash del identificador del teléfono en el
+              que se inició: doce meses a partir del día en que se inició, también después de que se elimine tu
+              cuenta</td></tr>
+          <tr><td>Tus calificaciones de las respuestas del Entrenador IA</td>
+            <td>Hasta que retires una calificación, elimines su conversación o se elimine tu cuenta</td></tr>
           <tr><td>Sesiones iniciadas</td><td>Cada una funciona hasta 90 días; su registro se conserva hasta que cierras
             sesión o se elimina tu cuenta</td></tr>
           <tr><td>Un reloj Garmin que vinculaste</td>
@@ -2247,7 +2444,10 @@
       cancela una suscripción: para que dejen de cobrarte, cancélala en la configuración de App Store o de Google Play.
       Nuestro registro de administración conserva, con el número de la cuenta, lo que hicimos con ella – los planes que
       le otorgamos y los registros de compras que volvimos a consultar en las tiendas, con sus identificadores de
-      transacción –; una vez eliminada la cuenta, nada más de lo que conservamos vincula ese número contigo. Lo que está
+      transacción –; una vez eliminada la cuenta, nada más de lo que conservamos vincula ese número contigo.
+      El hash que se conserva por una prueba del Entrenador IA permanece durante sus doce meses, sin estar vinculado a
+      ninguna cuenta.
+      Lo que está
       guardado en tu teléfono permanece allí hasta que desinstales la app. Los entrenamientos guardados en Salud o en
       Health Connect, por la app o a través de tu reloj, las actividades que un reloj Garmin guardó en Garmin Connect y
       lo que se publicó en Strava permanecen allí hasta que los elimines allí. Consulta <a
@@ -2343,7 +2543,7 @@
   <!-- ==================== FRENCH ==================== -->
   <section class="lang hidden" lang="fr">
     <h1>Politique de confidentialité</h1>
-    <p class="updated">Dernière mise à jour : 7 décembre 2026</p>
+    <p class="updated">Dernière mise à jour : 8 décembre 2026</p>
 
     <p>Cette politique explique quelles données personnelles l’application <strong>WK Workouts</strong> et ses services
       traitent, dans quel but, sur quelle base juridique, qui d’autre les traite, combien de temps nous
@@ -2617,6 +2817,44 @@
       utilisons ces données pour maintenir le Coach dans les limites de ton quota et de ses coûts, et pour te montrer
       dans l’application, sur la carte Coach IA de sa page d’abonnement (Paramètres → WK Workouts Pro ou, avec l’offre
       Gratuit, Passer à Pro), ce qu’il te reste et à quoi tes crédits ont servi – <em>exécution du contrat</em>.</p>
+    <p><strong>Essayer le Coach.</strong> Là où l’application propose un essai découverte – le Coach essayé une fois,
+      gratuitement, avec l’offre Gratuit ou Pro –, il y en a un par compte et un par téléphone. Pour que nous puissions
+      le vérifier, lorsque tu commences l’essai découverte, l’application envoie à notre serveur l’identifiant aléatoire
+      qu’elle a créé lors de son installation (<em>Ton entraînement</em>, plus haut), et, avec ton essai découverte,
+      nous conservons ton compte, un hachage irréversible de cet identifiant, calculé avec une clé secrète – jamais
+      l’identifiant lui-même –, la plateforme du téléphone et le moment où l’essai découverte a commencé. Ce hachage est
+      conservé pendant douze mois à compter de ce jour, y compris si ton compte est supprimé entre-temps, afin qu’un
+      compte supprimé puis créé de nouveau sur le même téléphone n’obtienne pas de second essai découverte ; une fois
+      ton compte supprimé, plus rien de ce que nous conservons ne relie ce hachage à toi. Le fait que ton compte a eu
+      son essai découverte est conservé jusqu’à la suppression de ton compte, et les crédits de l’essai découverte le
+      sont comme tous les autres (plus haut). Nous utilisons ces données pour attribuer un seul essai découverte à
+      chaque compte et à chaque téléphone – <em>exécution du contrat</em> et, pour le hachage conservé après la
+      suppression d’un compte, notre <em>intérêt légitime</em> à ce qu’un essai découverte gratuit ne soit pas obtenu
+      deux fois (article 6, paragraphe 1, point f), du RGPD).</p>
+    <p><strong>Ce que sait ton coach.</strong> Là où l’application le propose, le Coach part, à chaque conversation,
+      d’une courte liste d’informations sur ta façon de t’entraîner, que tu peux consulter et modifier dans Paramètres →
+      Ton coach : les exercices et les types de mouvements à éviter, l’équipement et les barres dont tu disposes, la
+      durée de tes séances et le nombre de jours par semaine où tu t’entraînes, le style que tu préfères, une priorité
+      secondaire et les exercices que tu aimes. Chaque information est un choix dans une liste ou un nombre, jamais une
+      note, jamais un motif : l’application ne te demande pas pourquoi tu évites quelque chose, et le Coach a pour
+      instruction de lire cette liste comme tes instructions, et non comme quoi que ce soit concernant ta santé. Une
+      information provient de ce que tu as défini sur cette page, des réponses que tu as données lorsque l’application a
+      créé ton plan le plus récent, ou des barres que tu as définies dans l’application ; lorsque le Coach propose de
+      retenir quelque chose, il présente la modification sur une carte et ne la conserve qu’une fois que tu l’as
+      confirmée. Cette liste fait partie de tes paramètres : elle est conservée sur ton compte, synchronisée sur tes
+      appareils et incluse dans ton export. Ce qu’elle indique est envoyé à notre fournisseur d’IA avec chaque message,
+      avec le reste des données d’entraînement que le Coach lit, et conservé avec la conversation. <em>Tout
+      oublier</em>, sur cette page, efface ce que tu as défini et ce qui provenait de tes réponses pour ton plan – tes
+      barres restent, et les conversations que tu as déjà eues conservent ce que le Coach a lu à ce moment-là. La base
+      juridique est celle du Coach – <em>exécution du contrat</em> et, dans la mesure où la liste dit quelque chose de
+      ta santé, ton <em>consentement explicite</em>, donné lorsque tu acceptes la notice.</p>
+    <p><strong>Évaluer une réponse.</strong> Sous une réponse du Coach, tu peux l’évaluer – utile ou pas utile – et,
+      dans le second cas, choisir un motif dans une courte liste. Nous conservons l’évaluation avec cette réponse sur
+      ton compte – quelle réponse, l’évaluation, le motif que tu as choisi et quand – et rien de ce que tu as saisi ;
+      elle n’est pas envoyée à notre fournisseur d’IA. Tu peux la modifier ou la retirer, et elle est supprimée avec sa
+      conversation ou avec ton compte ; ton téléphone retient aussi tes dernières évaluations, pour les afficher de
+      nouveau. Nous comptons les évaluations par type de requête, pour voir où les réponses du Coach sont insuffisantes
+      et pour les améliorer – notre <em>intérêt légitime</em> (article 6, paragraphe 1, point f), du RGPD).</p>
     <p><strong>Un plan à partir d’une photo ou d’un PDF.</strong> Là où l’application le propose, tu peux demander au
       Coach de lire un plan d’entraînement que tu as déjà : tu choisis des photos, des captures d’écran ou un PDF, et
       l’application les envoie, via notre serveur, à notre fournisseur d’IA, Anthropic (section 4), qui les lit pour que
@@ -2756,7 +2994,11 @@
         enregistré tel quel, pourquoi, parmi une liste fermée de motifs. Si tu utilises Santé ou Health Connect, ils
         indiquent que tu l’as connecté, jamais rien de ce qu’il contient. Si tu connectes Strava, un jeton personnel ou
         un assistant, ils indiquent que tu l’as fait et, pour Strava, qu’un entraînement a été publié et s’il l’a été
-        automatiquement, jamais ce qui a été publié ou lu. Ils ne contiennent jamais tes notes, les noms que tu as
+        automatiquement, jamais ce qui a été publié ou lu.
+        Si tu essaies le Coach IA ou modifies ce que sait ton coach, ils indiquent qu’un essai découverte a été commencé
+        ou pourquoi il a été refusé, et que la liste a été modifiée et si elle l’a été par toi ou par l’intermédiaire du
+        Coach, jamais ce que contient la liste.
+        Ils ne contiennent jamais tes notes, les noms que tu as
         saisis ni tes mesures corporelles. Nous les utilisons pour comprendre et améliorer WK Workouts – notre
         <em>intérêt légitime</em> (article 6, paragraphe 1, point f), du RGPD).</li>
       <li><strong>Rapports de plantage.</strong> Lorsque l’application rencontre une défaillance, elle nous envoie ce
@@ -2776,7 +3018,12 @@
         celui d’une Apple Watch ou d’une montre Wear OS connectée à l’application. Le journal d’une montre Garmin n’est
         ajouté que tant que <em>Inclure les journaux des montres</em> est activé (Paramètres → Montre), et parvient à
         ton téléphone par le relais. Le journal d’une montre ne contient jamais les noms que tu as saisis, les valeurs
-        que tu as enregistrées ni ta fréquence cardiaque. Ce que tu as écrit, avec les informations sur ton appareil et
+        que tu as enregistrées ni ta fréquence cardiaque.
+        Lorsque tu signales une réponse du Coach IA (Signaler, sous la réponse), le signalement contient cette réponse,
+        la question à laquelle elle répondait, le motif que tu as choisi et tout ce que tu as ajouté, avec les
+        informations sur ton appareil et l’application, sans aucun journal, et il désigne la conversation et la réponse
+        afin que nous puissions les retrouver.
+        Ce que tu as écrit, avec les informations sur ton appareil et
         l’application et ton compte, parvient aussi par e-mail à notre boîte d’assistance. Nous l’utilisons pour te
         répondre par e-mail, à l’adresse de ton compte, en conservant notre réponse avec ton signalement – <em>exécution
         du contrat</em> – et pour trouver et corriger le problème – notre <em>intérêt légitime</em>.</li>
@@ -2814,6 +3061,13 @@
           <tr><td>Tes crédits du Coach IA</td>
             <td>Jusqu’à la suppression de ton compte. Les crédits expirés, épuisés ou repris sont effacés 400 jours
               après ; les crédits que tu as achetés et pas encore utilisés n’expirent jamais.</td></tr>
+          <tr><td>L’essai découverte du Coach IA</td>
+            <td>Le fait que ton compte en a eu un : jusqu’à la suppression de ton compte. Le hachage de l’identifiant du
+              téléphone sur lequel il a été commencé : douze mois à compter du jour où il a commencé, y compris après la
+              suppression de ton compte</td></tr>
+          <tr><td>Tes évaluations des réponses du Coach IA</td>
+            <td>Jusqu’à ce que tu retires une évaluation, que tu supprimes sa conversation, ou que ton compte soit
+              supprimé</td></tr>
           <tr><td>Sessions de connexion</td><td>Chacune fonctionne jusqu’à 90 jours ; sa trace est conservée jusqu’à ce
             que tu te déconnectes ou que ton compte soit supprimé</td></tr>
           <tr><td>Une montre Garmin que tu as associée</td>
@@ -2880,7 +3134,10 @@
       dans les réglages de ton compte App Store ou Google Play. Notre journal d’administration conserve, sous le numéro
       du compte, ce que nous avons fait du compte – les offres que nous lui avons attribuées et les données d’achat que
       nous avons relues auprès des boutiques, avec leurs identifiants de transaction ; une fois le compte supprimé, plus
-      rien de ce que nous conservons ne relie ce numéro à toi. Ce qui est stocké sur ton téléphone y reste jusqu’à ce
+      rien de ce que nous conservons ne relie ce numéro à toi.
+      Le hachage conservé pour un essai découverte du Coach IA reste en place pendant ses douze mois, sans lien avec
+      aucun compte.
+      Ce qui est stocké sur ton téléphone y reste jusqu’à ce
       que tu désinstalles l’application. Les entraînements enregistrés dans Santé ou dans Health Connect, par
       l’application ou par l’intermédiaire de ta montre, les activités qu’une montre Garmin a enregistrées dans Garmin
       Connect et ce qui a été publié sur Strava y restent jusqu’à ce que tu les y supprimes. Voir <a
@@ -2983,7 +3240,7 @@
   <!-- ==================== ITALIAN ==================== -->
   <section class="lang hidden" lang="it">
     <h1>Informativa sulla privacy</h1>
-    <p class="updated">Ultimo aggiornamento: 7 dicembre 2026</p>
+    <p class="updated">Ultimo aggiornamento: 8 dicembre 2026</p>
 
     <p>Questa informativa spiega quali dati personali trattano l’app <strong>WK Workouts</strong> e i servizi collegati,
       perché, su quale base giuridica, chi altro li tratta, per quanto tempo li conserviamo e quali sono
@@ -3240,6 +3497,42 @@
       l’uso del Coach entro la tua quota e contenerne i costi, e per mostrarti nell’app, nella scheda Coach AI della sua
       pagina dell’abbonamento (Impostazioni → WK Workouts Pro o, con il piano Gratuito, Passa a Pro), quanti crediti ti
       restano e come li hai usati – <em>esecuzione del contratto</em>.</p>
+    <p><strong>Provare il Coach.</strong> Dove l’app offre una prova del Coach – il Coach provato una volta,
+      gratuitamente, con il piano Gratuito o Pro – ce n’è una per ogni account e una per ogni telefono. Per poterlo
+      verificare, quando avvii la prova l’app invia al nostro server l’identificativo casuale che ha creato al momento
+      dell’installazione (<em>Il tuo allenamento</em>, sopra), e con la tua prova conserviamo il tuo account, un hash
+      unidirezionale di quell’identificativo calcolato con una chiave segreta – mai l’identificativo stesso –, la
+      piattaforma del telefono e quando la prova è stata avviata. L’hash viene conservato per dodici mesi da quel
+      giorno, anche se nel frattempo il tuo account viene eliminato, così che un account eliminato e creato di nuovo
+      sullo stesso telefono non riceva una seconda prova; una volta eliminato il tuo account, nulla di ciò che
+      conserviamo collega l’hash a te. Il fatto che il tuo account ha avuto la sua prova viene conservato fino
+      all’eliminazione del tuo account, e i crediti della prova come tutti gli altri (sopra). Usiamo questi dati per
+      dare una sola prova a ogni account e a ogni telefono – <em>esecuzione del contratto</em> e, per l’hash conservato
+      dopo l’eliminazione di un account, il nostro <em>legittimo interesse</em> a che una prova del Coach gratuita non
+      venga ottenuta due volte (art. 6, par. 1, lett. f), GDPR).</p>
+    <p><strong>Cosa sa il tuo coach.</strong> Dove l’app lo offre, in ogni conversazione il Coach parte da un breve
+      elenco di informazioni su come ti alleni, che puoi vedere e modificare in Impostazioni → Il tuo coach: esercizi e
+      tipi di movimento da evitare, l’attrezzatura e i bilancieri che hai, per quanto tempo e quanti giorni a settimana
+      ti alleni, lo stile che preferisci, un focus secondario ed esercizi che ti piacciono. Ciascuna è una scelta da un
+      elenco o un numero, mai una nota e mai un motivo: l’app non chiede perché eviti qualcosa, e il Coach ha
+      l’istruzione di leggere l’elenco come tue istruzioni, non come qualcosa che riguardi la tua salute.
+      Un’informazione proviene da ciò che hai impostato in quella pagina, dalle risposte che hai dato quando l’app ha
+      creato il tuo piano più recente, o dai bilancieri che hai impostato nell’app; quando il Coach propone di ricordare
+      qualcosa, mostra la modifica in un riquadro e la conserva solo dopo che l’hai confermata. L’elenco fa parte delle
+      tue impostazioni: è conservato nel tuo account, sincronizzato sui tuoi dispositivi e incluso nella tua
+      esportazione. Ciò che dice viene inviato al nostro fornitore di AI con ogni messaggio, con il resto dei dati di
+      allenamento che il Coach legge, e conservato con la conversazione. <em>Dimentica tutto</em> in quella pagina
+      cancella ciò che hai impostato e ciò che proveniva dalle risposte che hai dato per il tuo piano – i tuoi
+      bilancieri restano, e le conversazioni che hai già avuto conservano ciò che il Coach ha letto allora. La base
+      giuridica è quella del Coach – <em>esecuzione del contratto</em> e, nella misura in cui l’elenco dice qualcosa
+      sulla tua salute, il tuo <em>consenso esplicito</em>, espresso quando accetti l’avviso.</p>
+    <p><strong>Valutare una risposta.</strong> Sotto una risposta del Coach puoi valutarla – utile o non utile – e, nel
+      secondo caso, scegliere un motivo da un breve elenco. Conserviamo la valutazione con quella risposta nel tuo
+      account – quale risposta, la valutazione, il motivo che hai scelto e quando – e nulla di ciò che hai digitato; non
+      viene inviata al nostro fornitore di AI. Puoi modificarla o ritirarla, e viene eliminata con la sua conversazione
+      o con il tuo account; anche il tuo telefono ricorda le tue ultime valutazioni, per mostrarle di nuovo. Contiamo le
+      valutazioni per tipo di richiesta, per capire dove le risposte del Coach non sono all’altezza e per migliorarle –
+      il nostro <em>legittimo interesse</em> (art. 6, par. 1, lett. f), GDPR).</p>
     <p><strong>Un piano da una foto o da un PDF.</strong> Dove l’app lo offre, puoi chiedere al Coach di leggere un
       piano di allenamento che hai già: scegli foto, screenshot o un PDF, e l’app li invia tramite il nostro server al
       nostro fornitore di AI, Anthropic (sezione 4), che li legge perché l’app possa mostrarti il piano come bozza da
@@ -3369,7 +3662,11 @@
         connesso un tipo di orologio e, quando un allenamento da un orologio non ha potuto essere salvato così com’era,
         perché, da un elenco chiuso di motivi. Se usi Salute o Health Connect, indicano che l’hai collegato, mai nulla
         di ciò che contiene. Se colleghi Strava, un token personale o un assistente, indicano che l’hai fatto e, per
-        Strava, che un allenamento è stato pubblicato e se in automatico, mai cosa è stato pubblicato o letto. Non
+        Strava, che un allenamento è stato pubblicato e se in automatico, mai cosa è stato pubblicato o letto.
+        Se provi il Coach AI o modifichi ciò che sa il tuo Coach, indicano che una prova del Coach è stata avviata o
+        perché è stata rifiutata, e che l’elenco è stato modificato e se da te o tramite il Coach, mai cosa contiene
+        l’elenco.
+        Non
         contengono mai le tue note, i nomi che hai digitato né le tue misure corporee. Li usiamo per capire e migliorare
         WK Workouts – il nostro <em>legittimo interesse</em> (art. 6, par. 1, lett. f), GDPR).</li>
       <li><strong>Rapporti sugli arresti anomali.</strong> Quando l’app va in errore, ci invia informazioni su cosa è
@@ -3390,6 +3687,9 @@
         <em>Includi i log degli orologi</em> (Impostazioni → Smartwatch), e arriva al tuo telefono tramite il relay. Il
         log di un orologio non contiene mai i nomi che hai digitato, i valori che hai registrato né la tua frequenza
         cardiaca.
+        Quando segnali una risposta del Coach AI (Segnala, sotto la risposta), la segnalazione contiene quella risposta,
+        la domanda a cui rispondeva, il motivo che hai scelto e ciò che hai eventualmente aggiunto, con i dettagli del
+        tuo dispositivo e dell’app e senza log, e indica la conversazione e la risposta, così che possiamo trovarle.
         Ciò che hai scritto, con i dettagli del dispositivo e dell’app e il tuo account, arriva anche via e-mail alla
         casella di posta della nostra assistenza. Usiamo la segnalazione per risponderti via e-mail, all’indirizzo del
         tuo account, conservando la nostra risposta insieme alla tua segnalazione – <em>esecuzione del contratto</em> –
@@ -3424,6 +3724,13 @@
           <tr><td>I tuoi crediti del Coach AI</td>
             <td>Fino all’eliminazione del tuo account. I crediti scaduti, esauriti o revocati vengono cancellati 400 giorni
               dopo; i crediti che hai acquistato e non hai usato non scadono mai.</td></tr>
+          <tr><td>La prova del Coach AI</td>
+            <td>Il fatto che il tuo account ne ha avuta una: fino all’eliminazione del tuo account. L’hash
+              dell’identificativo del telefono su cui è stata avviata: dodici mesi dal giorno del suo avvio, anche dopo
+              l’eliminazione del tuo account</td></tr>
+          <tr><td>Le tue valutazioni delle risposte del Coach AI</td>
+            <td>Finché non ritiri una valutazione, non elimini la sua conversazione o il tuo account non viene
+              eliminato</td></tr>
           <tr><td>Sessioni di accesso</td><td>Ciascuna è valida fino a 90 giorni; i suoi dati vengono conservati finché non
             esci dall’account o finché il tuo account non viene eliminato</td></tr>
           <tr><td>Un orologio Garmin che hai associato</td>
@@ -3487,7 +3794,9 @@
       impostazioni di App Store o di Google Play. Il nostro registro di amministrazione conserva, sotto il numero
       dell’account, ciò che abbiamo fatto con l’account – i piani che gli abbiamo assegnato e i dati degli acquisti che
       abbiamo riletto dagli store, con i relativi identificativi di transazione; una volta eliminato l’account,
-      nient’altro di ciò che conserviamo collega quel numero a te. Ciò che è memorizzato sul tuo telefono vi rimane
+      nient’altro di ciò che conserviamo collega quel numero a te.
+      L’hash conservato per una prova del Coach AI resta per i suoi dodici mesi, non collegato ad alcun account.
+      Ciò che è memorizzato sul tuo telefono vi rimane
       finché non disinstalli l’app. Gli allenamenti salvati in Salute o in Health Connect, dall’app o tramite il tuo
       orologio, le attività che un orologio Garmin ha salvato in Garmin Connect e ciò che è stato pubblicato su Strava
       vi rimangono finché non li elimini lì. Vedi <a href="delete-account.html">Elimina il tuo account e i tuoi
@@ -3584,7 +3893,7 @@
   <!-- ==================== PORTUGUESE (BRAZIL) ==================== -->
   <section class="lang hidden" lang="pt-BR">
     <h1>Política de privacidade</h1>
-    <p class="updated">Última atualização: 7 de dezembro de 2026</p>
+    <p class="updated">Última atualização: 8 de dezembro de 2026</p>
 
     <p>Esta política explica quais dados pessoais o aplicativo <strong>WK Workouts</strong> e os serviços dele tratam, por
       quê, com qual base legal, quem mais os trata, por quanto tempo os guardamos e quais são os seus direitos.
@@ -3836,6 +4145,41 @@
       dos custos dele, e para mostrar a você no aplicativo, no cartão Treinador IA da página de assinatura (Configurações → WK Workouts Pro
       ou, no plano Gratuito, Fazer upgrade), quanto você ainda
       tem e com o que os créditos foram usados – <em>execução do nosso contrato</em>.</p>
+    <p><strong>Experimentar o Treinador.</strong> Quando o aplicativo oferece um teste do Treinador – o Treinador
+      experimentado uma vez, sem custo, no plano Gratuito ou no Pro –, há um para cada conta e um para cada celular.
+      Para podermos verificar isso, quando você inicia o teste, o aplicativo envia ao nosso servidor o identificador
+      aleatório que ele criou ao ser instalado (<em>Seus treinos</em>, acima), e, junto com o seu teste, guardamos a sua
+      conta, um hash irreversível gerado com uma chave secreta a partir desse identificador – nunca o identificador em
+      si –, a plataforma do celular e quando o teste começou. O hash é guardado por doze meses a partir desse dia,
+      inclusive se a sua conta for excluída nesse meio-tempo, para que uma conta excluída e criada de novo no mesmo
+      celular não receba um segundo teste; depois que a sua conta é excluída, nada do que guardamos liga o hash a você.
+      O fato de a sua conta já ter tido o teste dela é guardado até a exclusão da sua conta, e os créditos do teste são
+      guardados como quaisquer outros (acima). Usamos esses dados para dar um único teste a cada conta e a cada celular
+      – <em>execução do nosso contrato</em> e, para o hash guardado depois que uma conta é excluída, o nosso
+      <em>legítimo interesse</em> em que um teste sem custo não seja obtido duas vezes (art. 6º, nº 1, alínea f).</p>
+    <p><strong>O que seu treinador sabe.</strong> Quando o aplicativo oferece esse recurso, o Treinador começa cada
+      conversa a partir de uma lista curta de fatos sobre como você treina, que você pode ver e alterar em Configurações
+      → Seu treinador: exercícios e tipos de movimento a evitar, os equipamentos e as barras que você tem, por quanto
+      tempo e em quantos dias por semana você treina, o estilo que você prefere, um foco secundário e exercícios de que
+      você gosta. Cada um é uma escolha feita em uma lista ou então um número, nunca uma nota e nunca um motivo: o
+      aplicativo não pergunta por que você evita algo, e o Treinador é instruído a ler a lista como instruções suas, não
+      como algo sobre a sua saúde. Um fato vem do que você definiu nessa página, das respostas que você deu quando o
+      aplicativo montou o seu plano mais recente ou das barras que você configurou no aplicativo; quando o Treinador se
+      oferece para lembrar algo, ele mostra a alteração em um cartão e só a guarda depois que você a confirma. A lista
+      faz parte das suas configurações: fica guardada na sua conta, é sincronizada com os seus dispositivos e é incluída
+      na sua exportação. O que ela diz é enviado ao nosso provedor de IA a cada mensagem, junto com o restante dos dados
+      de treino que o Treinador lê, e fica guardado com a conversa. <em>Esquecer tudo</em>, nessa página, apaga o que
+      você definiu e o que veio das respostas do seu plano – as suas barras ficam, e as conversas que você já teve
+      mantêm o que o Treinador leu naquele momento. A base legal é a do Treinador – <em>execução do nosso contrato</em>
+      e, na medida em que a lista disser algo sobre a sua saúde, o seu <em>consentimento explícito</em>, dado quando
+      você concorda com o aviso.</p>
+    <p><strong>Avaliar uma resposta.</strong> Abaixo de uma resposta do Treinador, você pode avaliá-la – foi útil ou não
+      foi útil – e, no segundo caso, escolher um motivo em uma lista curta. Guardamos a avaliação junto com essa
+      resposta na sua conta – qual resposta, a avaliação, o motivo que você escolheu e quando – e nada do que você
+      digitou; ela não é enviada ao nosso provedor de IA. Você pode alterá-la ou retirá-la, e ela é excluída com a
+      conversa dela ou com a sua conta; o seu celular também se lembra das suas avaliações mais recentes, para
+      mostrá-las de novo. Contamos as avaliações por tipo de solicitação, para ver onde as respostas do Treinador deixam
+      a desejar e para melhorá-las – o nosso <em>legítimo interesse</em> (art. 6º, nº 1, alínea f).</p>
     <p><strong>Um plano a partir de uma foto ou de um PDF.</strong> Quando o aplicativo oferece esse recurso, você pode
       pedir ao Treinador que leia um plano de treino que você já tem: você escolhe fotos, capturas de tela ou um PDF, e
       o aplicativo os envia, pelo nosso servidor, ao nosso provedor de IA, a Anthropic (seção 4), que os lê para que o
@@ -3963,7 +4307,11 @@
         relógio não pôde ser salvo como estava, por quê, a partir de uma lista fechada de motivos. Se você usa o Saúde
         ou o Health Connect, eles dizem que você o conectou, nunca nada do que ele guarda. Se você conecta o Strava, um
         token pessoal ou um assistente, eles dizem que você fez isso e, no caso do Strava, que um treino foi publicado e
-        se foi automaticamente, nunca o que foi publicado ou lido. Eles nunca contêm as suas notas, os nomes que você
+        se foi automaticamente, nunca o que foi publicado ou lido.
+        Se você experimenta o Treinador IA ou altera o que o seu Treinador sabe, eles dizem que um teste do Treinador
+        foi iniciado ou por que ele foi recusado, e que a lista foi alterada e se foi por você ou por meio do Treinador,
+        nunca o que a lista contém.
+        Eles nunca contêm as suas notas, os nomes que você
         digitou nem as suas medidas corporais. Usamos esses eventos para entender e melhorar o WK Workouts – o nosso
         <em>legítimo interesse</em> (art. 6º, nº 1, alínea f).</li>
       <li><strong>Relatórios de falhas.</strong> Quando o aplicativo falha, ele nos envia o que deu errado: o erro e
@@ -3982,7 +4330,11 @@
         ou de um relógio Wear OS conectado ao aplicativo. O log de um relógio Garmin só é adicionado enquanto você
         mantém <em>Incluir os logs dos relógios</em> ativado (Configurações → Relógio), e chega ao seu celular pelo
         retransmissor. O log de um relógio nunca contém os nomes que você digitou, os valores que você registrou nem a
-        sua frequência cardíaca. O que você escreveu, com os dados do seu dispositivo e do aplicativo e a sua conta,
+        sua frequência cardíaca.
+        Quando você relata uma resposta do Treinador IA (Relatar, abaixo da resposta), o relato contém essa resposta, a
+        pergunta que ela respondeu, o motivo que você escolheu e o que você tiver acrescentado, com os dados do seu
+        dispositivo e do aplicativo e sem nenhum log, e indica a conversa e a resposta, para que possamos encontrá-las.
+        O que você escreveu, com os dados do seu dispositivo e do aplicativo e a sua conta,
         também chega por e-mail à nossa caixa de suporte. Usamos isso para responder a você por e-mail, no endereço da
         sua conta, guardando a nossa resposta junto com o seu relato – <em>execução do nosso contrato</em> – e para
         encontrar e corrigir o problema – o nosso <em>legítimo interesse</em>.</li>
@@ -4017,6 +4369,12 @@
           <tr><td>Seus créditos do Treinador IA</td>
             <td>Até a exclusão da sua conta. Créditos que expiraram, foram usados por completo ou foram retirados são
               apagados 400 dias depois disso; créditos que você comprou e não usou nunca expiram.</td></tr>
+          <tr><td>O teste do Treinador IA</td>
+            <td>Que a sua conta já teve um: até a exclusão da sua conta. O hash do identificador do celular em que ele
+              foi iniciado: doze meses a partir do dia em que o teste começou, inclusive depois da exclusão da sua
+              conta</td></tr>
+          <tr><td>Suas avaliações das respostas do Treinador IA</td>
+            <td>Até você retirar uma avaliação, excluir a conversa dela ou até a exclusão da sua conta</td></tr>
           <tr><td>Sessões de login</td><td>Cada uma funciona por até 90 dias; o registro dela é mantido até você sair da
             conta ou até a exclusão da sua conta</td></tr>
           <tr><td>Um relógio Garmin que você pareou</td>
@@ -4075,7 +4433,9 @@
       sua conta não cancela uma assinatura: para que as cobranças parem, cancele-a nos ajustes da App Store ou nas
       configurações do Google Play. O nosso log administrativo mantém, sob o número da conta, o que fizemos com a conta
       – os planos que demos a ela e os registros de compra que relemos nas lojas, com os identificadores de transação
-      deles; depois que a conta é excluída, nada mais que guardamos liga esse número a você. O que está armazenado no
+      deles; depois que a conta é excluída, nada mais que guardamos liga esse número a você.
+      O hash guardado para um teste do Treinador IA permanece pelos doze meses dele, sem vínculo com nenhuma conta.
+      O que está armazenado no
       seu celular continua lá até você desinstalar o aplicativo. Os treinos salvos no Saúde ou no Health Connect, pelo
       aplicativo ou por meio do seu relógio, as atividades que um relógio Garmin salvou no Garmin Connect e o que foi
       publicado no Strava ficam lá até você excluí-los lá. Veja <a href="delete-account.html">Excluir
@@ -4199,7 +4559,7 @@
   <!-- ==================== UKRAINIAN ==================== -->
   <section class="lang hidden" lang="uk">
     <h1>Політика конфіденційності</h1>
-    <p class="updated">Останнє оновлення: 7 грудня 2026 р.</p>
+    <p class="updated">Останнє оновлення: 8 грудня 2026 р.</p>
 
     <p>Ця політика пояснює, які персональні дані обробляють застосунок <strong>WK Workouts</strong> і пов’язані з ним
       послуги, навіщо, на якій правовій підставі, хто ще їх обробляє, як довго ми їх зберігаємо і які у вас
@@ -4455,6 +4815,42 @@
       та витрат на нього, і щоб показувати вам у застосунку, на картці ШІ-тренера на сторінці підписки (Налаштування → WK Workouts Pro,
       а в Безкоштовному тарифі – Покращити тариф), скільки у вас
       залишилося і на що це витрачено, – <em>виконання нашого договору</em>.</p>
+    <p><strong>Проба тренера.</strong> Якщо застосунок пропонує пробу – можливість один раз безкоштовно спробувати
+      тренера в Безкоштовному тарифі або в тарифі Pro, – вона одна на кожен обліковий запис і одна на кожен телефон. Щоб
+      ми могли це визначити, у момент запуску проби застосунок надсилає нашому серверу випадковий ідентифікатор, який
+      він створив під час встановлення (<em>Ваші тренування</em>, вище), а разом із вашою пробою ми зберігаємо ваш
+      обліковий запис, односторонній хеш цього ідентифікатора, створений за допомогою секретного ключа, – але ніколи не
+      сам ідентифікатор, – платформу телефону й час запуску проби. Хеш зберігається дванадцять місяців від того дня,
+      зокрема якщо ваш обліковий запис тим часом буде видалено, щоб обліковий запис, видалений і створений знову на тому
+      самому телефоні, не отримав другої проби; після видалення вашого облікового запису ніщо з того, що ми зберігаємо,
+      не пов’язує цього хешу з вами. Відомість про те, що ваш обліковий запис уже отримав свою пробу, зберігається до
+      видалення вашого облікового запису, а кредити проби – так само, як і будь-які інші (вище). Ми використовуємо ці
+      дані, щоб надавати одну пробу кожному обліковому запису й кожному телефону, – <em>виконання нашого договору</em>,
+      а щодо хешу, який зберігається після видалення облікового запису, – наш <em>законний інтерес</em> у тому, щоб
+      безкоштовну пробу не отримували двічі (стаття 6(1)(f)).</p>
+    <p><strong>Що знає ваш тренер.</strong> Якщо застосунок це пропонує, тренер починає кожну розмову з короткого
+      переліку фактів про те, як ви тренуєтеся, який ви можете переглянути й змінити в розділі Налаштування → Ваш
+      тренер: небажані вправи й види рухів, обладнання й грифи, які у вас є, тривалість ваших занять і те, скільки днів
+      на тиждень ви тренуєтеся, бажаний стиль, додатковий акцент і вправи, які вам подобаються. Кожен факт – це вибір зі
+      списку або число, ніколи не нотатка й ніколи не причина: застосунок не запитує, чому ви чогось уникаєте, а тренер
+      має інструкцію читати цей перелік як ваші вказівки, а не як будь-які відомості про ваше здоров’я. Факт походить із
+      того, що ви задали на цій сторінці, з відповідей, які ви дали, коли застосунок складав ваш найновіший план, або з
+      грифів, які ви налаштували в застосунку; коли тренер пропонує щось запам’ятати, зміну показано на картці, і вона
+      зберігається лише після вашого підтвердження. Перелік є частиною ваших налаштувань: він зберігається у вашому
+      обліковому записі, синхронізується з вашими пристроями й входить до вашого експорту. Його зміст надсилається
+      нашому постачальнику ШІ з кожним повідомленням разом із рештою тренувальних даних, які читає тренер, і
+      зберігається разом із розмовою. <em>Забути все</em> на цій сторінці очищає те, що ви задали, і те, що походить із
+      ваших відповідей під час складання плану, – ваші грифи залишаються, а розмови, які у вас уже були, зберігають
+      дані, прочитані тренером тоді. Правова підстава та сама, що й для тренера, – <em>виконання нашого договору</em>, а
+      тією мірою, якою перелік щось каже про ваше здоров’я, – ваша <em>явна згода</em>, яку ви надаєте, погоджуючись із
+      приміткою.</p>
+    <p><strong>Оцінка відповіді.</strong> Під відповіддю тренера ви можете оцінити її – допомогла вона чи не допомогла –
+      і в другому випадку обрати причину з короткого переліку. Ми зберігаємо оцінку разом із цією відповіддю у вашому
+      обліковому записі – яку відповідь оцінено, саму оцінку, обрану вами причину й час – і не зберігаємо нічого з того,
+      що ви ввели; нашому постачальнику ШІ оцінка не надсилається. Ви можете змінити її або відкликати, і вона
+      видаляється разом зі своєю розмовою або з вашим обліковим записом; ваш телефон також запам’ятовує ваші останні
+      оцінки, щоб показати їх знову. Ми рахуємо оцінки за типом запиту, щоб бачити, де відповіді тренера недостатньо
+      добрі, і покращувати їх, – наш <em>законний інтерес</em> (стаття 6(1)(f)).</p>
     <p><strong>План із фото або PDF.</strong> Якщо застосунок це пропонує, ви можете попросити тренера прочитати
       тренувальний план, який у вас уже є: ви вибираєте фото, знімки екрана або PDF-файл, і застосунок надсилає їх через
       наш сервер нашому постачальнику ШІ, компанії Anthropic (розділ 4), яка читає їх, щоб застосунок міг показати вам
@@ -4584,7 +4980,11 @@
         годинника не вдалося зберегти таким, яким воно було, – чому, із закритого переліку причин. Якщо ви користуєтеся
         Здоров’ям чи Health Connect, вони вказують, що ви його під’єднали, але ніколи нічого з того, що в ньому
         зберігається. Якщо ви підключаєте Strava, особистий токен чи асистента, вони вказують, що ви це зробили, а щодо
-        Strava – що тренування опубліковано й чи автоматично, але ніколи – що саме було опубліковано чи прочитано. Вони
+        Strava – що тренування опубліковано й чи автоматично, але ніколи – що саме було опубліковано чи прочитано.
+        Якщо ви пробуєте ШІ-тренера або змінюєте те, що знає ваш тренер, вони вказують, що пробу запущено або чому в ній
+        відмовлено, а також що перелік змінено й чи зроблено це вами, чи через тренера, але ніколи – що саме містить
+        перелік.
+        Вони
         ніколи не містять ваших нотаток, введених вами назв чи ваших параметрів тіла. Ми використовуємо їх, щоб
         розуміти й покращувати WK Workouts, – наш <em>законний інтерес</em> (стаття 6(1)(f)).</li>
       <li><strong>Звіти про збої.</strong> Коли застосунок дає збій, він надсилає нам відомості про те, що пішло не так:
@@ -4602,7 +5002,11 @@
         активності застосунку, який застосунок спершу вам показує. Цей журнал містить і журнал під’єднаного до
         застосунку Apple Watch або годинника Wear OS. Журнал годинника Garmin додається, лише поки у вас увімкнено
         <em>Додавати журнали годинників</em> (Налаштування → Годинник), і потрапляє на ваш телефон через ретранслятор.
-        Журнал годинника ніколи не містить введених вами назв, записаних значень чи вашого пульсу. Те, що ви
+        Журнал годинника ніколи не містить введених вами назв, записаних значень чи вашого пульсу.
+        Коли ви скаржитеся на відповідь ШІ-тренера («Поскаржитися» під відповіддю), звіт містить цю відповідь,
+        запитання, на яке вона відповідає, обрану вами причину й усе, що ви додали, разом із даними про ваш пристрій і
+        застосунок, але без журналу, і в ньому зазначено розмову й відповідь, щоб ми могли їх знайти.
+        Те, що ви
         написали, разом із даними про ваш пристрій і застосунок та вашим обліковим записом, також надходить електронною
         поштою до нашої скриньки підтримки. Ми використовуємо це, щоб відповісти вам електронною поштою на адресу вашого
         облікового запису, зберігаючи нашу відповідь разом із вашим звітом, – <em>виконання нашого договору</em>, – і
@@ -4640,6 +5044,12 @@
           <tr><td>Ваші кредити ШІ-тренера</td>
             <td>До видалення вашого облікового запису. Кредити, строк дії яких сплив, які використано або анульовано,
               стираються через 400 днів після цього; куплені вами й не використані кредити діють безстроково.</td></tr>
+          <tr><td>Проба ШІ-тренера</td>
+            <td>Відомість про те, що ваш обліковий запис уже отримав пробу: до видалення вашого облікового запису. Хеш
+              ідентифікатора телефону, на якому її запущено: дванадцять місяців від дня її запуску, зокрема після
+              видалення вашого облікового запису</td></tr>
+          <tr><td>Ваші оцінки відповідей ШІ-тренера</td>
+            <td>Доки ви не відкличете оцінку, не видалите її розмову або ваш обліковий запис не буде видалено</td></tr>
           <tr><td>Сеанси входу</td><td>Кожен діє до 90 днів; запис про нього зберігається до вашого виходу з облікового
             запису або до видалення облікового запису</td></tr>
           <tr><td>Годинник Garmin, який ви під’єднали</td>
@@ -4704,7 +5114,10 @@
       налаштуваннях App Store або Google Play. Наш адміністративний журнал зберігає під номером облікового запису те, що
       ми робили з цим обліковим записом, – надані йому тарифи та записи про покупки, які ми повторно отримали з
       магазинів, разом з їхніми ідентифікаторами транзакцій; після видалення облікового запису ніщо інше з того, що ми
-      зберігаємо, не пов’язує цей номер із вами. Те, що зберігається на вашому телефоні, залишається там, доки ви не
+      зберігаємо, не пов’язує цей номер із вами.
+      Хеш, який зберігається для проби ШІ-тренера, залишається до кінця своїх дванадцяти місяців, не пов’язаний із
+      жодним обліковим записом.
+      Те, що зберігається на вашому телефоні, залишається там, доки ви не
       видалите застосунок. Тренування, збережені у Здоров’ї чи Health Connect застосунком або через ваш годинник,
       активності, які годинник Garmin зберіг у Garmin Connect, і те, що було опубліковано в Strava, залишаються там,
       доки ви їх там не видалите. Див. <a href="delete-account.html">Видалення облікового запису й

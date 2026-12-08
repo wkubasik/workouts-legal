@@ -142,6 +142,44 @@ and nothing else holds a copy:
   the product owner reads the English and the Polish and merges, which publishes it, the pages dated the day the
   text was written – before Google Play's declaration of a Wear OS watch's heart rate and calories is filed against
   it (workouts-frontend `docs/roadmap/MANUAL.md`, M-40) and before the January release is submitted.
+  On 8 December 2026 the pages gained what the AI Coach's taster, its memory and its ratings keep, in every language
+  (workouts-frontend `docs/roadmap/CHECKLIST.md`, OPS-04; `docs/roadmap/coach-plan.md`, §B.1, §B.2, §B.5, §G.6). The
+  Terms' section 7 has a point of its own, **"Trying the coach"**: a taster on the Free or Pro plan, started by the
+  first message, free and no purchase, one for each account and one for each phone, its credits used first and gone
+  30 days after it started – subscribing meanwhile changes nothing –, never carried over or extended, with no weekly
+  check-ins and, like every credit, no cash value; and that the taster may stop being offered. The 30 days are the
+  backend's `ai.credits.taster-days` (`AI_CREDITS_TASTER_DAYS`), which the app shows nowhere: a change of that
+  setting is a change of this point. The Privacy Policy's AI Coach part has three paragraphs before *A plan from a
+  photo or a PDF*: **"Trying the coach"** – the app's installation identifier sent with the claim, kept only as a
+  keyed one-way hash with the account, the platform and the day, for twelve months from the claim and past the
+  account's deletion (the backend's `ai_taster_claim`, `AiTasterService.INSTALL_KEPT`), on the contract and, past a
+  deletion, on our legitimate interest; **"What your coach knows"** – the list on Settings → Your coach, picks and
+  numbers and never a reason, where each fact comes from, kept with the settings, sent with each message and kept
+  with the conversation, and what *Forget everything* clears; **"Rating an answer"** – the rating and its reason from
+  a list, kept with the answer, never sent to the AI provider, gone with its conversation or the account, counted by
+  kind of request on our legitimate interest. With them: a sentence each in section 2's usage events and problem
+  reports (a report of an answer, which the page had not named), two rows in section 3 and a sentence under its
+  table; and the account-deletion page's two sentences – what can be cleared in the app, and the hash that outlives
+  the account. The pages say "hash", never "fingerprint": section 2 says we do no fingerprinting, which stays true –
+  a hash of the app's own random identifier identifies no device to anyone else. French therefore writes « hachage
+  irréversible » here, and keeps « empreinte irréversible », its word for a password's hash, where it stood. The
+  taster is the app's word in each language, kept apart from the stores' free trial: *próba Trenera* beside
+  *bezpłatny okres próbny*, *Test* beside *Testphase*, *prueba del Entrenador* beside *prueba gratuita*, *essai
+  découverte* beside *essai gratuit*, *prova del Coach* beside *prova gratuita*, *teste do Treinador* beside *teste
+  gratuito*, *проба* beside *пробний період*. And the Polish Terms' section 22 now names a personal trainer's row
+  *Ustawienia → Twój trener personalny*: *Twój trener* is the row of the coach's page in the app, which the Privacy
+  Policy now names, and the trainer's row is not built (SOC-21). Each fact was read from the code –
+  the backend's `ai/taster` and `ai/feedback` packages and `AiContextRenderer`, the app's `coach-memory.util.ts`,
+  `AiAnswerRatingService` and `ai-answer-report.util.ts` – but the coach asking to remember, which is not built
+  (CCH-15) and is held to the sentence: a card, kept only once confirmed. Every part is worded by feature ("Where the
+  app offers…"), so the pages are true of the app before the January release, which brings the memory's page, and
+  before the taster is switched on (coach-plan §G.4). The Terms' point takes nothing away from any plan and adds
+  nothing to what anyone pays (section 16); it is a commit of its own, so that it can wait for a notice if the
+  product owner sends one – OPS-05's change of the Terms may share it (workouts-frontend
+  `docs/roadmap/monetisation-plan.md`, MON-23). No lawyer reads it (O-11): the product owner reads the English and
+  the Polish and merges, which publishes it, the pages dated the day the text was written – by 14 December
+  (workouts-frontend `docs/roadmap/MANUAL.md`, M-48), before the taster is switched on and before the January
+  release is submitted.
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, and `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole.
