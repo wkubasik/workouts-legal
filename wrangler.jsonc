@@ -1,10 +1,35 @@
-// Cloudflare Workers deploy of the static legal pages: no Worker script, only the files at the
-// repo root served as static assets. What is kept out of the upload is listed in .assetsignore.
+// Cloudflare Workers deploy of the legal pages: the files at the repo root served as static assets, behind one small
+// script, worker.js, which sends the old domain's every address to its twin on the app's own (workouts-frontend
+// docs/roadmap/social-plan.md, SOC-30). What is kept out of the upload is listed in .assetsignore.
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "workouts-legal",
   "compatibility_date": "2026-10-01",
+  "main": "worker.js",
   "assets": {
-    "directory": "./"
-  }
+    "directory": "./",
+    "binding": "ASSETS",
+    // Every request reaches worker.js first, so that the old host's are redirected rather than served.
+    "run_worker_first": true
+  },
+  // The deploy publishes exactly these, and takes away any other it finds: a host or a page added in the dashboard,
+  // and not here, is gone at the next merge.
+  "routes": [
+    // The site's address until SOC-30: the Worker is its origin, and worker.js answers every path with a redirect.
+    { "pattern": "wkubasik.pl", "custom_domain": true },
+    // The app's own domain, whose other paths are the backend's (the links, the API, the root): the site's pages, each
+    // with and without its .html and with any query, and the two files every page loads. A file added to the site's
+    // root that a page links to needs its route here too, or the backend answers it.
+    { "pattern": "wkworkouts.com/index.html*", "zone_name": "wkworkouts.com" },
+    { "pattern": "wkworkouts.com/company*", "zone_name": "wkworkouts.com" },
+    { "pattern": "wkworkouts.com/privacy-policy*", "zone_name": "wkworkouts.com" },
+    { "pattern": "wkworkouts.com/terms-of-service*", "zone_name": "wkworkouts.com" },
+    { "pattern": "wkworkouts.com/delete-account*", "zone_name": "wkworkouts.com" },
+    { "pattern": "wkworkouts.com/support*", "zone_name": "wkworkouts.com" },
+    { "pattern": "wkworkouts.com/styles.css*", "zone_name": "wkworkouts.com" },
+    { "pattern": "wkworkouts.com/lang.js*", "zone_name": "wkworkouts.com" }
+  ],
+  // As before the routes were written here: the Worker's own workers.dev address and its previews stay on.
+  "workers_dev": true,
+  "preview_urls": true
 }
