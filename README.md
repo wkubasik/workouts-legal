@@ -39,8 +39,12 @@ App Privacy label in `app-store/app-privacy.md`. They follow these pages.
 
 The pages use only relative links, so they work under any domain or subpath without edits.
 
-**This repo is the only source of the legal texts.** They are published at `https://wkubasik.pl`,
-and nothing else holds a copy:
+**This repo is the only source of the legal texts.** They are published at `https://wkworkouts.com`,
+the app's own domain, since SOC-30 (workouts-frontend `docs/roadmap/social-plan.md`), and nothing else
+holds a copy. Their address until then, `https://wkubasik.pl`, answers every path with a permanent
+redirect to its twin there – `https://wkubasik.pl/privacy-policy.html?lang=pl` to
+`https://wkworkouts.com/privacy-policy.html?lang=pl` – so an older app, a store's field and an e-mail
+already sent still land (`worker.js`, below):
 
 - The app links to them (`billing.legal` in `workouts-frontend/src/environments/`): the paywall and
   the Settings hub open `…/terms-of-service.html?lang=<the app's language>` and
@@ -180,9 +184,20 @@ and nothing else holds a copy:
   the Polish and merges, which publishes it, the pages dated the day the text was written – by 14 December
   (workouts-frontend `docs/roadmap/MANUAL.md`, M-48), before the taster is switched on and before the January
   release is submitted.
+  On 11 December 2026 the site moved to the app's own domain, `wkworkouts.com` (workouts-frontend
+  `docs/roadmap/social-plan.md`, SOC-30; `docs/roadmap/README.md`, O-14, D-08): the pages are served there by routes
+  of this Worker beside the backend's links, `wkubasik.pl` redirects every path to its twin there, and every page
+  names the support address on that domain, `support@wkworkouts.com`, in every language, where it named
+  `support@wkubasik.pl`. An address changes none of the Terms' rights or duties, so no notice is sent for it (section
+  16; O-11) and no page's *Last updated* moved. The support address is a commit of its own: merge only once
+  `support@wkworkouts.com` reaches the support inbox (workouts-frontend `docs/roadmap/MANUAL.md`, M-92's first step,
+  Cloudflare Email Routing), or the pages name an address that bounces. Merging publishes both: the product owner's
+  step, before the backend's deploy that sends its old `/legal/…` URLs here and the app release that links here
+  (12-18).
 - Moving the site to another address means changing `billing.legal` in the app,
-  `LEGAL_SITE_URL` in the backend's `.env`, and `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
-  which the pages' `hreflang` alternates name whole.
+  `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
+  which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
+  `worker.js`, so that the old address leads to the new.
 
 ## Languages
 
@@ -223,17 +238,40 @@ its `data-title` — and the check.
 
 ## Publish with Cloudflare Workers (recommended)
 
-The site is deployed as a Worker with static assets only, no Worker script. `wrangler.jsonc`
-serves the repo root; `.assetsignore` keeps this README, the reference docs, and the config files
-out of the upload. A new file added to the root is published unless it is listed there.
+The site is deployed as a Worker with static assets and one small script, `worker.js` (SOC-30).
+`wrangler.jsonc` serves the repo root; `.assetsignore` keeps this README, the reference docs, the
+script and the config files out of the upload. A new file added to the root is published unless it is
+listed there.
+
+**Where it answers** is `wrangler.jsonc`'s `routes`, which every deploy publishes exactly – one
+added in the dashboard and not there is taken away at the next merge:
+
+- `wkubasik.pl`, a custom domain (the Worker is its origin): `worker.js` answers every path with a
+  301 to the same path and query on `https://wkworkouts.com` (`MOVED`). `www.wkubasik.pl` and the
+  domain's mail are at OVH, and not the Worker's.
+- `wkworkouts.com`, the app's own domain, by a route per page – `/company*`, `/privacy-policy*`,
+  `/terms-of-service*`, `/delete-account*`, `/support*`, `/index.html*` – and the two files every page
+  loads, `/styles.css*` and `/lang.js*`. Every other path of that domain is the backend's (its
+  `deploy/README.md`, *Links*): the links' pages, the association files, the API and the root, which
+  shows the app's own page (`/r/app`) to a person who types the domain. So the site's own home,
+  `index.html`, leads there on this domain (Cloudflare answers `/index.html` with a 307 to `/`). A
+  file added to the root that a page loads or links to needs a route of its own, or the backend
+  answers it.
+- the Worker's own `*.workers.dev` address and its previews, as before.
+
+`assets.run_worker_first` hands every request to `worker.js` first, which serves the files
+(`env.ASSETS`) on any host but the old one. Adding or changing a route needs **Workers Routes:
+Edit** on its zone in the build's API token: the token Workers Builds makes has it for every zone of
+the account.
 
 1. In the Cloudflare dashboard, go to **Workers & Pages → Create → Import a repository** and
    select this repo (`wkubasik/workouts-legal`).
 2. Build settings: leave the **build command** empty. The **deploy command** is
    `npx wrangler deploy`; the non-production branch command is `npx wrangler versions upload`.
 3. Deploy. Cloudflare gives you a `*.workers.dev` URL immediately.
-4. Go to the Worker's **Settings → Domains & Routes** and add your own domain (it must already be
-   on Cloudflare DNS). Cloudflare issues the certificate and routes the domain to the Worker.
+4. The domains are `wrangler.jsonc`'s `routes` (above), published by the deploy: a custom domain
+   must be on Cloudflare DNS, and a route's host needs a proxied DNS record of its own
+   (`wkworkouts.com`'s A record to the backend's server). Cloudflare issues the certificates.
 
 Cloudflare serves every page without its `.html`: `/privacy-policy.html?lang=pl` answers with a
 307 to `/privacy-policy?lang=pl`, which keeps the language, so links ending in `.html` keep

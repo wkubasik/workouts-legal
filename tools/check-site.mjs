@@ -23,7 +23,7 @@ const site = createRequire(import.meta.url)(join(root, 'lang.js'));
 const fix = process.argv.includes('--fix');
 
 /** The site's address, which an hreflang alternate must name whole. Cloudflare serves a page without its `.html`. */
-const ORIGIN = 'https://wkubasik.pl';
+const ORIGIN = 'https://wkworkouts.com';
 const PAGES = ['index.html', 'privacy-policy.html', 'terms-of-service.html', 'delete-account.html', 'support.html', 'company.html'];
 const FOOTER_WORDS = ['home', 'company', 'privacy', 'terms', 'delete', 'support'];
 
