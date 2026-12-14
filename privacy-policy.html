@@ -194,9 +194,9 @@
         exercise, its repetitions, its weight and, for a timed set, its duration. With <em>Include weights</em> off, no
         weight is sent. Your notes, your heart rate and your body measurements are never sent.</li>
       <li><strong>What our server keeps of a post.</strong> What the app sent is kept only until Strava has taken it,
-        and for 48 hours at most. After that we keep, for each workout, its identifier in the app, whether it was posted
-        or why it was not, and Strava’s number for the activity, so that the app can show you a link to it and the same
-        workout is never posted twice.</li>
+        and for 48 hours at most. After that we keep, for each workout, its identifier in the app and whether it was
+        posted or why it was not, so that the same workout is never posted twice, and, until the connection ends,
+        Strava’s number for the activity, so that the app can show you a link to it.</li>
       <li><strong>On Strava.</strong> What is posted becomes an activity in your Strava account, kept by Strava under
         its own terms and privacy policy; who can see it there is decided by your settings on Strava. Changing or
         deleting a workout in the app afterwards does not change it on Strava, and disconnecting, or deleting your
@@ -204,9 +204,10 @@
       <li><strong>What Strava sees of our use of it.</strong> Strava may monitor how the app and our server use its
         service, collect data about that use, and use that data for any business purpose, inside Strava or outside it –
         for example to improve its service, to give support, or to check that we keep to its terms.</li>
-      <li><strong>Disconnecting.</strong> When you disconnect in the app, we ask Strava to withdraw the app’s access and
-        delete the tokens. If you withdraw the access on Strava instead, we delete them once Strava tells us, or the
-        next time it refuses them. Anything else Strava tells our server about your account, we discard unread.</li>
+      <li><strong>Disconnecting.</strong> When you disconnect in the app, we ask Strava to withdraw the app’s access,
+        and we delete the tokens, Strava’s numbers for the workouts you posted and the data of any post still waiting.
+        If you withdraw the access on Strava instead, we delete all of this once Strava tells us, or the next time it
+        refuses the tokens. Anything else Strava tells our server about your account, we discard unread.</li>
     </ul>
     <p>We do this because you asked the app to – <em>performance of our contract</em> (Article 6(1)(b)). What a post
       reveals about your health we process on your <em>explicit consent</em> (Articles 6(1)(a) and 9(2)(a)), which you
@@ -488,8 +489,8 @@
             <td>Until you disconnect, Strava tells us you withdrew the access or refuses the tokens, or your account is
               deleted</td></tr>
           <tr><td>A workout handed over for Strava</td>
-            <td>What the app sent: until Strava has taken it, 48 hours at most. That it was posted, with Strava’s number
-              for the activity: until your account is deleted</td></tr>
+            <td>What the app sent: until Strava has taken it, 48 hours at most. Strava’s number for the activity: until
+              the connection ends. Whether it was posted: until your account is deleted</td></tr>
           <tr><td>Personal tokens and assistants you gave access to</td>
             <td>Their record, until your account is deleted; revoking or disconnecting one ends its access at
               once</td></tr>
@@ -796,9 +797,9 @@
         tętno i pomiary ciała nigdy nie są wysyłane.</li>
       <li><strong>Co nasz serwer przechowuje z publikacji.</strong> To, co wysłała aplikacja, jest przechowywane tylko
         do chwili przyjęcia przez Stravę, najwyżej 48 godzin. Potem przechowujemy dla każdego treningu jego
-        identyfikator w aplikacji, informację, czy został opublikowany albo dlaczego nie, oraz numer aktywności w
-        Stravie – aby aplikacja mogła pokazać Ci do niej link i aby ten sam trening nigdy nie został opublikowany dwa
-        razy.</li>
+        identyfikator w aplikacji i informację, czy został opublikowany albo dlaczego nie – aby ten sam trening nigdy
+        nie został opublikowany dwa razy – a do zakończenia połączenia także numer aktywności w Stravie, aby aplikacja
+        mogła pokazać Ci do niej link.</li>
       <li><strong>Na Stravie.</strong> To, co zostało opublikowane, staje się aktywnością na Twoim koncie Strava,
         przechowywaną przez Stravę na podstawie jej własnego regulaminu i polityki prywatności; o tym, kto ją tam widzi,
         decydują Twoje ustawienia w Stravie. Późniejsza zmiana lub usunięcie treningu w aplikacji nie zmienia go na
@@ -809,9 +810,10 @@
         wewnątrz Stravy lub poza nią – na przykład po to, by ulepszać swoją usługę, udzielać wsparcia albo sprawdzać,
         czy przestrzegamy jej warunków.</li>
       <li><strong>Odłączanie.</strong> Gdy odłączasz Stravę w aplikacji, prosimy Stravę o cofnięcie dostępu aplikacji i
-        usuwamy tokeny. Jeśli zamiast tego cofniesz dostęp w Stravie, usuwamy je, gdy Strava nas o tym powiadomi albo
-        gdy następnym razem je odrzuci. Wszystko inne, co Strava przekazuje naszemu serwerowi o Twoim koncie, odrzucamy
-        bez czytania.</li>
+        usuwamy tokeny, numery, które Strava nadała opublikowanym treningom, oraz dane publikacji, które jeszcze czekały
+        na wysłanie. Jeśli zamiast tego cofniesz dostęp w Stravie, usuwamy to wszystko, gdy Strava nas o tym powiadomi
+        albo gdy następnym razem odrzuci tokeny. Wszystko inne, co Strava przekazuje naszemu serwerowi o Twoim koncie,
+        odrzucamy bez czytania.</li>
     </ul>
     <p>Robimy to, ponieważ prosisz o to aplikację – <em>wykonanie umowy</em> (art. 6 ust. 1 lit. b). To, co publikacja
       mówi o Twoim zdrowiu, przetwarzamy na podstawie Twojej <em>wyraźnej zgody</em> (art. 6 ust. 1 lit. a i art. 9
@@ -1121,8 +1123,8 @@
             <td>Do odłączenia, do informacji Stravy o cofnięciu dostępu lub odrzucenia przez nią tokenów albo do
               usunięcia konta</td></tr>
           <tr><td>Trening przekazany do publikacji na Stravie</td>
-            <td>To, co wysłała aplikacja – do przyjęcia przez Stravę, najwyżej 48 godzin. Informacja o publikacji z
-              numerem aktywności w Stravie – do usunięcia konta</td></tr>
+            <td>To, co wysłała aplikacja – do przyjęcia przez Stravę, najwyżej 48 godzin. Numer aktywności w Stravie –
+              do zakończenia połączenia. Informacja, czy trening został opublikowany – do usunięcia konta</td></tr>
           <tr><td>Tokeny osobiste i asystenci z udzielonym dostępem</td>
             <td>Ich zapis – do usunięcia konta; unieważnienie lub odłączenie od razu kończy dostęp</td></tr>
           <tr><td>Zdarzenia użycia</td><td>400 dni albo do usunięcia konta</td></tr>
@@ -1454,8 +1456,8 @@
         gesendet.</li>
       <li><strong>Was unser Server von einem Post speichert.</strong> Was die App gesendet hat, wird nur gespeichert,
         bis Strava es übernommen hat, und höchstens 48 Stunden. Danach speichern wir zu jedem Workout seine Kennung in
-        der App, ob es gepostet wurde oder warum nicht, und Stravas Nummer für die Aktivität, damit die App dir einen
-        Link dazu zeigen kann und dasselbe Workout nie doppelt gepostet wird.</li>
+        der App und ob es gepostet wurde oder warum nicht, damit dasselbe Workout nie doppelt gepostet wird, und bis zum
+        Ende der Verbindung auch Stravas Nummer für die Aktivität, damit die App dir einen Link dazu zeigen kann.</li>
       <li><strong>Auf Strava.</strong> Was gepostet wird, wird zu einer Aktivität in deinem Strava-Konto, die Strava
         nach seinen eigenen Bedingungen und seiner eigenen Datenschutzrichtlinie speichert; wer sie dort sehen kann,
         bestimmen deine Einstellungen auf Strava. Wenn du ein Workout danach in der App änderst oder löschst, ändert
@@ -1466,8 +1468,9 @@
         geschäftliche Zwecke verwenden, innerhalb oder außerhalb von Strava – zum Beispiel, um seinen Dienst zu
         verbessern, Support zu leisten oder zu prüfen, ob wir seine Bedingungen einhalten.</li>
       <li><strong>Trennen.</strong> Wenn du die Verbindung in der App trennst, bitten wir Strava, der App den Zugriff zu
-        entziehen, und löschen die Tokens. Wenn du den Zugriff stattdessen auf Strava entziehst, löschen wir sie, sobald
-        Strava es uns mitteilt oder sie das nächste Mal ablehnt. Alles andere, was Strava unserem Server über dein Konto
+        entziehen, und löschen die Tokens, Stravas Nummern für deine geposteten Workouts und die Daten von Posts, die
+        noch warten. Wenn du den Zugriff stattdessen auf Strava entziehst, löschen wir all das, sobald Strava es uns
+        mitteilt oder die Tokens das nächste Mal ablehnt. Alles andere, was Strava unserem Server über dein Konto
         mitteilt, verwerfen wir ungelesen.</li>
     </ul>
     <p>Wir tun das, weil du die App darum gebeten hast – <em>Erfüllung unseres Vertrags</em> (Art. 6 Abs. 1 lit. b
@@ -1803,8 +1806,8 @@
             <td>Bis du die Verbindung trennst, Strava uns mitteilt, dass du den Zugriff entzogen hast, oder die Tokens
               ablehnt oder dein Konto gelöscht wird</td></tr>
           <tr><td>Ein für Strava übergebenes Workout</td>
-            <td>Was die App gesendet hat: bis Strava es übernommen hat, höchstens 48 Stunden. Dass es gepostet wurde,
-              mit Stravas Nummer für die Aktivität: bis zur Löschung deines Kontos</td></tr>
+            <td>Was die App gesendet hat: bis Strava es übernommen hat, höchstens 48 Stunden. Stravas Nummer für die
+              Aktivität: bis zum Ende der Verbindung. Ob es gepostet wurde: bis zur Löschung deines Kontos</td></tr>
           <tr><td>Persönliche Tokens und Assistenten, denen du Zugriff gegeben hast</td>
             <td>Ihr Datensatz bis zur Löschung deines Kontos; Widerrufen oder Trennen beendet den jeweiligen Zugriff
               sofort</td></tr>
@@ -2131,8 +2134,9 @@
         peso. Tus notas, tu frecuencia cardíaca y tus datos corporales nunca se envían.</li>
       <li><strong>Qué conserva nuestro servidor de una publicación.</strong> Lo que envió la app se conserva solo hasta
         que Strava lo haya recibido, y durante 48 horas como máximo. Después conservamos, por cada entrenamiento, su
-        identificador en la app, si se publicó o por qué no, y el número de Strava para la actividad, para que la app
-        pueda mostrarte un enlace a ella y el mismo entrenamiento nunca se publique dos veces.</li>
+        identificador en la app y si se publicó o por qué no, para que el mismo entrenamiento nunca se publique dos
+        veces, y, hasta que termine la conexión, el número de Strava para la actividad, para que la app pueda mostrarte
+        un enlace a ella.</li>
       <li><strong>En Strava.</strong> Lo que se publica pasa a ser una actividad en tu cuenta de Strava, que Strava
         conserva conforme a sus propias condiciones y su política de privacidad; quién puede verla allí lo decide tu
         configuración en Strava. Cambiar o eliminar después un entrenamiento en la app no lo cambia en Strava, y
@@ -2142,10 +2146,11 @@
         nuestro servidor usan su servicio, recopilar datos sobre ese uso y utilizarlos para cualquier fin relacionado
         con su negocio, dentro o fuera de Strava; por ejemplo, para mejorar su servicio, dar soporte o comprobar que
         cumplimos sus condiciones.</li>
-      <li><strong>Desconectar.</strong> Cuando desconectas en la app, le pedimos a Strava que retire el acceso de la
-        app y eliminamos los tokens. Si, en cambio, retiras el acceso en Strava, los eliminamos en cuanto Strava nos lo
-        comunica, o la próxima vez que los rechaza. Cualquier otra cosa que Strava le comunique a nuestro servidor
-        sobre tu cuenta, la descartamos sin leerla.</li>
+      <li><strong>Desconectar.</strong> Cuando desconectas en la app, le pedimos a Strava que retire el acceso de la app
+        y eliminamos los tokens, los números de Strava para los entrenamientos que publicaste y los datos de las
+        publicaciones que aún estaban pendientes. Si, en cambio, retiras el acceso en Strava, eliminamos todo esto en
+        cuanto Strava nos lo comunica, o la próxima vez que rechaza los tokens. Cualquier otra cosa que Strava le
+        comunique a nuestro servidor sobre tu cuenta, la descartamos sin leerla.</li>
     </ul>
     <p>Lo hacemos porque se lo pediste a la app – <em>ejecución de nuestro contrato</em> (artículo 6.1.b) del RGPD). Lo
       que una publicación revela sobre tu salud lo tratamos sobre la base de tu <em>consentimiento explícito</em>
@@ -2465,8 +2470,8 @@
             <td>Hasta que desconectes, Strava nos comunique que retiraste el acceso o rechace los tokens, o se elimine tu
               cuenta</td></tr>
           <tr><td>Un entrenamiento entregado para Strava</td>
-            <td>Lo que envió la app: hasta que Strava lo haya recibido, 48 horas como máximo. Que se publicó, con el
-              número de Strava para la actividad: hasta que se elimine tu cuenta</td></tr>
+            <td>Lo que envió la app: hasta que Strava lo haya recibido, 48 horas como máximo. El número de Strava para
+              la actividad: hasta que termine la conexión. Si se publicó o no: hasta que se elimine tu cuenta</td></tr>
           <tr><td>Tokens personales y asistentes a los que diste acceso</td>
             <td>Su registro, hasta que se elimine tu cuenta; revocar o desconectar uno pone fin a su acceso de
               inmediato</td></tr>
@@ -2805,9 +2810,9 @@
         corporelles ne sont jamais envoyées.</li>
       <li><strong>Ce que notre serveur conserve d’une publication.</strong> Ce que l’application a envoyé n’est conservé
         que jusqu’à ce que Strava l’ait accepté, et 48 heures au plus. Après cela, nous conservons, pour chaque
-        entraînement, son identifiant dans l’application, s’il a été publié ou pourquoi il ne l’a pas été, et le numéro
-        de Strava pour l’activité, afin que l’application puisse t’afficher un lien vers elle et que le même
-        entraînement ne soit jamais publié deux fois.</li>
+        entraînement, son identifiant dans l’application et s’il a été publié ou pourquoi il ne l’a pas été, afin que le
+        même entraînement ne soit jamais publié deux fois, ainsi que, jusqu’à la fin de la connexion, le numéro de
+        Strava pour l’activité, afin que l’application puisse t’afficher un lien vers elle.</li>
       <li><strong>Sur Strava.</strong> Ce qui est publié devient une activité dans ton compte Strava, conservée par
         Strava selon ses propres conditions et sa propre politique de confidentialité ; ce sont tes réglages sur Strava
         qui déterminent qui peut l’y voir. Modifier ou supprimer ensuite un entraînement dans l’application ne le
@@ -2818,9 +2823,10 @@
         servir à toute fin liée à son activité, au sein de Strava ou en dehors – par exemple pour améliorer son service,
         fournir une assistance ou vérifier que nous respectons ses conditions.</li>
       <li><strong>La déconnexion.</strong> Lorsque tu déconnectes Strava dans l’application, nous demandons à Strava de
-        retirer l’accès de l’application et nous supprimons les jetons. Si tu retires plutôt l’accès sur Strava, nous
-        les supprimons dès que Strava nous en informe, ou la prochaine fois qu’il les refuse. Tout ce que Strava
-        indique d’autre à notre serveur au sujet de ton compte, nous l’écartons sans le lire.</li>
+        retirer l’accès de l’application et nous supprimons les jetons, les numéros de Strava pour les entraînements que
+        tu as publiés et les données des publications encore en attente. Si tu retires plutôt l’accès sur Strava, nous
+        supprimons tout cela dès que Strava nous en informe, ou la prochaine fois qu’il refuse les jetons. Tout ce que
+        Strava indique d’autre à notre serveur au sujet de ton compte, nous l’écartons sans le lire.</li>
     </ul>
     <p>Nous le faisons parce que tu l’as demandé à l’application – <em>exécution du contrat</em> (article 6, paragraphe
       1, point b), du RGPD). Ce qu’une publication révèle de ta santé, nous le traitons sur la base de ton
@@ -3165,8 +3171,9 @@
             <td>Jusqu’à ce que tu déconnectes Strava, que Strava nous indique que tu as retiré l’accès ou refuse les
               jetons, ou que ton compte soit supprimé</td></tr>
           <tr><td>Un entraînement transmis pour Strava</td>
-            <td>Ce que l’application a envoyé : jusqu’à ce que Strava l’ait accepté, 48 heures au plus. Le fait qu’il a
-              été publié, avec le numéro de Strava pour l’activité : jusqu’à la suppression de ton compte</td></tr>
+            <td>Ce que l’application a envoyé : jusqu’à ce que Strava l’ait accepté, 48 heures au plus. Le numéro de
+              Strava pour l’activité : jusqu’à la fin de la connexion. Le fait qu’il a été publié ou non : jusqu’à la
+              suppression de ton compte</td></tr>
           <tr><td>Les jetons personnels et les assistants auxquels tu as donné accès</td>
             <td>Leur trace, jusqu’à la suppression de ton compte ; en révoquer ou en déconnecter un met fin à son accès
               immédiatement</td></tr>
@@ -3505,9 +3512,9 @@
         frequenza cardiaca e le tue misure corporee non vengono mai inviate.</li>
       <li><strong>Cosa conserva il nostro server di una pubblicazione.</strong> Ciò che l’app ha inviato viene
         conservato solo finché Strava non l’ha ricevuto, e al massimo per 48 ore. In seguito conserviamo, per ogni
-        allenamento, il suo identificativo nell’app, se è stato pubblicato o perché non lo è stato, e il numero che
-        Strava assegna all’attività, così che l’app possa mostrarti un link a essa e che lo stesso allenamento non venga
-        mai pubblicato due volte.</li>
+        allenamento, il suo identificativo nell’app e se è stato pubblicato o perché non lo è stato, così che lo stesso
+        allenamento non venga mai pubblicato due volte, e, fino alla fine del collegamento, il numero che Strava assegna
+        all’attività, così che l’app possa mostrarti un link a essa.</li>
       <li><strong>Su Strava.</strong> Ciò che viene pubblicato diventa un’attività nel tuo account Strava, conservata da
         Strava secondo i propri termini e la propria informativa sulla privacy; chi può vederla lì lo decidono le tue
         impostazioni su Strava. Modificare o eliminare in seguito un allenamento nell’app non lo modifica su Strava, e
@@ -3518,9 +3525,10 @@
         finalità legata alla propria attività, all’interno o all’esterno di Strava – ad esempio per migliorare il suo
         servizio, fornire assistenza o verificare che rispettiamo i suoi termini.</li>
       <li><strong>Scollegamento.</strong> Quando scolleghi Strava nell’app, chiediamo a Strava di revocare l’accesso
-        dell’app e cancelliamo i token. Se invece revochi l’accesso su Strava, li cancelliamo non appena Strava ce lo
-        comunica, o la prossima volta che li rifiuta. Qualsiasi altra cosa Strava comunichi al nostro server sul tuo
-        account, la scartiamo senza leggerla.</li>
+        dell’app e cancelliamo i token, i numeri che Strava ha assegnato agli allenamenti che hai pubblicato e i dati
+        delle pubblicazioni ancora in attesa. Se invece revochi l’accesso su Strava, cancelliamo tutto questo non appena
+        Strava ce lo comunica, o la prossima volta che rifiuta i token. Qualsiasi altra cosa Strava comunichi al nostro
+        server sul tuo account, la scartiamo senza leggerla.</li>
     </ul>
     <p>Lo facciamo perché l’hai chiesto all’app – <em>esecuzione del contratto</em> (art. 6, par. 1, lett. b), GDPR).
       Ciò che una pubblicazione rivela sulla tua salute lo trattiamo sulla base del tuo <em>consenso esplicito</em>
@@ -3844,8 +3852,9 @@
             <td>Finché non scolleghi Strava, Strava non ci comunica che hai revocato l’accesso o non rifiuta i token, o
               il tuo account non viene eliminato</td></tr>
           <tr><td>Un allenamento consegnato per Strava</td>
-            <td>Ciò che l’app ha inviato: finché Strava non l’ha ricevuto, al massimo 48 ore. Il fatto che è stato
-              pubblicato, con il numero che Strava assegna all’attività: fino all’eliminazione del tuo account</td></tr>
+            <td>Ciò che l’app ha inviato: finché Strava non l’ha ricevuto, al massimo 48 ore. Il numero che Strava
+              assegna all’attività: fino alla fine del collegamento. Se è stato pubblicato o no: fino all’eliminazione
+              del tuo account</td></tr>
           <tr><td>Token personali e assistenti a cui hai concesso l’accesso</td>
             <td>I loro dati, fino all’eliminazione del tuo account; revocarne o scollegarne uno pone subito fine al suo
               accesso</td></tr>
@@ -4174,8 +4183,9 @@
         enviadas.</li>
       <li><strong>O que o nosso servidor guarda de uma publicação.</strong> O que o aplicativo enviou só é guardado até
         o Strava recebê-lo, e por 48 horas no máximo. Depois disso guardamos, para cada treino, o identificador dele no
-        aplicativo, se ele foi publicado ou por que não foi, e o número que o Strava atribui à atividade, para que o
-        aplicativo possa mostrar a você um link para ela e o mesmo treino nunca seja publicado duas vezes.</li>
+        aplicativo e se ele foi publicado ou por que não foi, para que o mesmo treino nunca seja publicado duas vezes,
+        e, até o fim da conexão, o número que o Strava atribui à atividade, para que o aplicativo possa mostrar a você
+        um link para ela.</li>
       <li><strong>No Strava.</strong> O que é publicado passa a ser uma atividade na sua conta do Strava, guardada pelo
         Strava de acordo com os próprios termos e a própria política de privacidade; quem pode vê-la lá é definido pelas
         suas configurações no Strava. Alterar ou excluir depois um treino no aplicativo não o altera no Strava, e
@@ -4185,9 +4195,10 @@
         finalidade empresarial, dentro ou fora do Strava – por exemplo, para melhorar o serviço, dar suporte ou
         verificar se cumprimos os termos dele.</li>
       <li><strong>Desconectar.</strong> Quando você desconecta no aplicativo, pedimos ao Strava que revogue o acesso do
-        aplicativo e excluímos os tokens. Se, em vez disso, você revogar o acesso no Strava, nós os excluímos assim que
-        o Strava nos avisa, ou na próxima vez que ele os recusa. Qualquer outra coisa que o Strava informe ao nosso
-        servidor sobre a sua conta, nós descartamos sem ler.</li>
+        aplicativo e excluímos os tokens, os números que o Strava atribuiu aos treinos que você publicou e os dados das
+        publicações que ainda estavam na fila. Se, em vez disso, você revogar o acesso no Strava, excluímos tudo isso
+        assim que o Strava nos avisa, ou na próxima vez que ele recusa os tokens. Qualquer outra coisa que o Strava
+        informe ao nosso servidor sobre a sua conta, nós descartamos sem ler.</li>
     </ul>
     <p>Fazemos isso porque você pediu ao aplicativo – <em>execução do nosso contrato</em> (art. 6º, nº 1, alínea b). O
       que uma publicação revela sobre a sua saúde tratamos com base no seu <em>consentimento explícito</em> (art. 6º, nº
@@ -4504,8 +4515,8 @@
             <td>Até você desconectar, o Strava nos avisar que você revogou o acesso ou recusar os tokens, ou até a
               exclusão da sua conta</td></tr>
           <tr><td>Um treino entregue para o Strava</td>
-            <td>O que o aplicativo enviou: até o Strava recebê-lo, 48 horas no máximo. Que ele foi publicado, com o
-              número que o Strava atribui à atividade: até a exclusão da sua conta</td></tr>
+            <td>O que o aplicativo enviou: até o Strava recebê-lo, 48 horas no máximo. O número que o Strava atribui à
+              atividade: até o fim da conexão. Se ele foi publicado ou não: até a exclusão da sua conta</td></tr>
           <tr><td>Tokens pessoais e assistentes aos quais você deu acesso</td>
             <td>O registro deles, até a exclusão da sua conta; revogar ou desconectar um deles encerra o acesso dele na
               hora</td></tr>
@@ -4856,9 +4867,9 @@
         надсилається. Ваші нотатки, пульс і параметри тіла ніколи не надсилаються.</li>
       <li><strong>Що наш сервер зберігає з публікації.</strong> Те, що надіслав застосунок, зберігається лише доти, доки
         Strava цього не прийме, і щонайбільше 48 годин. Після цього ми зберігаємо для кожного тренування його
-        ідентифікатор у застосунку, відомість про те, чи його опубліковано або чому ні, і номер цієї активності в
-        Strava, щоб застосунок міг показати вам посилання на неї і щоб те саме тренування ніколи не публікувалося
-        двічі.</li>
+        ідентифікатор у застосунку й відомість про те, чи його опубліковано або чому ні, щоб те саме тренування ніколи
+        не публікувалося двічі, а до завершення підключення – ще й номер цієї активності в Strava, щоб застосунок міг
+        показати вам посилання на неї.</li>
       <li><strong>У Strava.</strong> Те, що опубліковано, стає активністю у вашому обліковому записі Strava, яку Strava
         зберігає за власними умовами та політикою конфіденційності; хто може бачити її там, визначають ваші
         налаштування в Strava. Якщо згодом змінити чи видалити тренування в застосунку, у Strava воно не зміниться, а
@@ -4869,9 +4880,10 @@
         будь-яких цілей, пов’язаних з її бізнесом, усередині Strava чи поза нею – наприклад, щоб поліпшувати свій
         сервіс, надавати підтримку або перевіряти, чи дотримуємося ми її умов.</li>
       <li><strong>Відключення.</strong> Коли ви відключаєтеся в застосунку, ми просимо Strava відкликати доступ
-        застосунку й видаляємо токени. Якщо натомість ви відкликаєте доступ у Strava, ми видаляємо їх, щойно Strava
-        повідомить нам про це, або коли вона наступного разу їх відхилить. Усе інше, що Strava повідомляє нашому серверу
-        про ваш обліковий запис, ми відкидаємо, не читаючи.</li>
+        застосунку й видаляємо токени, номери, які Strava присвоїла опублікованим тренуванням, і дані публікацій, які ще
+        чекали на надсилання. Якщо натомість ви відкликаєте доступ у Strava, ми видаляємо все це, щойно Strava нас
+        повідомить, або коли вона наступного разу відхилить токени. Усе інше, що Strava повідомляє нашому серверу про
+        ваш обліковий запис, ми відкидаємо, не читаючи.</li>
     </ul>
     <p>Ми робимо це, бо ви попросили про це застосунок, – <em>виконання нашого договору</em> (стаття 6(1)(b)). Те, що
       публікація розкриває про ваше здоров’я, ми обробляємо на підставі вашої <em>явної згоди</em> (статті 6(1)(a) і
@@ -5196,8 +5208,9 @@
             <td>Доки ви не відключитеся, Strava не повідомить нам, що ви відкликали доступ, або не відхилить токенів,
               або ваш обліковий запис не буде видалено</td></tr>
           <tr><td>Тренування, передане для Strava</td>
-            <td>Те, що надіслав застосунок: доки Strava цього не прийме, щонайбільше 48 годин. Відомість про те, що його
-              опубліковано, з номером активності в Strava: до видалення вашого облікового запису</td></tr>
+            <td>Те, що надіслав застосунок: доки Strava цього не прийме, щонайбільше 48 годин. Номер активності в
+              Strava: до завершення підключення. Відомість про те, чи його опубліковано: до видалення вашого облікового
+              запису</td></tr>
           <tr><td>Особисті токени й асистенти, яким ви надали доступ</td>
             <td>Запис про них – до видалення вашого облікового запису; анулювання чи відключення будь-якого з них одразу
               припиняє його доступ</td></tr>

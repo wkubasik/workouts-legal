@@ -215,9 +215,8 @@ already sent still land (`worker.js`, below):
   the app and our server use its service and use that data for any business purpose. Strava's API Policy (section 6.5,
   in force since 1 June 2026) has every app's privacy policy say it, and the form that asks Strava to review the app
   has us confirm that we keep to that policy. It says what Strava may do with our requests to it, and changes nothing
-  of what we send or keep. Section 3's row still says that Strava's number for an activity is kept until the
-  account is deleted, which is what the backend does: ECO-45 ends it with the connection, and changes that row, and adds
-  the end to the part on Strava, once it is deployed.
+  of what we send or keep. Section 3's row still said that Strava's number for an activity is kept until the
+  account is deleted, which is what the backend did then: ECO-45 ends it with the connection (the end of this list).
   And the Terms' section 15 gained a paragraph on **the services of other companies** the app works with, in every
   language (the same task): they are no party to the Terms, we disclaim their warranties on their behalf and they are
   not liable in connection with the app for indirect, consequential, special or punitive damages – as far as the law
@@ -248,6 +247,16 @@ already sent still land (`worker.js`, below):
   No lawyer reads either text (O-11), and no notice is sent, by M-83's precedent: the product owner reads the English
   and the Polish and merges, which publishes them (workouts-frontend `docs/roadmap/MANUAL.md`, M-55), before the
   release that sells Lifetime Pro is submitted (M-58).
+  The same day **what Strava gives us of a post ends with the connection**, in every language (workouts-frontend
+  `docs/roadmap/ecosystem-plan.md`, ECO-45). Its number for the activity is kept until the connection ends, and no
+  longer until the account is deleted: in *What our server keeps of a post*, in *Disconnecting*, which now lists what
+  is deleted, and in section 3's row. That a workout was posted, with the app's own identifier for it, is still kept
+  until the account is deleted, so that connecting again posts nothing twice. Strava's API Policy (sections 2.5 and
+  7.4) has an app delete what it got from Strava when the person disconnects. The text is true from the deploy that
+  brings the backend's migration V70, so **merge it only after that deploy**; a shorter time is kinder to the reader,
+  and needs no notice. No lawyer reads it (O-11): the product owner reads the English and the Polish and merges, which
+  publishes it (workouts-frontend `docs/roadmap/MANUAL.md`, M-106), before Strava is opened to anyone beyond the
+  testers (M-105).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
