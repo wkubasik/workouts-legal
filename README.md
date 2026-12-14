@@ -228,6 +228,26 @@ already sent still land (`worker.js`, below):
   one (M-83 sent none, with about one active account). No lawyer reads either text (O-11): the product owner reads the
   English and the Polish and merges, which publishes them (workouts-frontend `docs/roadmap/MANUAL.md`, M-104), before
   Strava's form is sent (M-52).
+  The same day the Terms gained **Lifetime Pro, the free days of Pro and the Coach plan**, in every language, ahead of
+  their sale (workouts-frontend `docs/roadmap/monetisation-plan.md`, §G.8, OPS-05): four points under section 4 – Pro
+  bought once, what becomes of it with the account, the days of Pro we may give a new account, the Coach plan – and
+  two in section 22, the Pro a trainer's clients have and when it ends, and what the Coach plan covers. With them,
+  sections 4, 5, 11, 14 and 19 name the new plans, or a purchase that is no subscription, where they list the old
+  ones; sections 5 and 6 no longer send everyone whose subscription ends to the Free plan, since an owner of Lifetime
+  Pro goes back to Pro; and section 7 no longer says that the AI Coach is part of Pro + AI Coach's free trial: none
+  has been sold since 6 October 2026. Lifetime Pro lasts as long as we provide the app and the agreement lasts
+  (sections 13 and 16). No section changed its number. Each fact was read from the backend (`ReverseTrialService`,
+  `store_lifetime`, `ReferralRewardService`, `billing.coach`), but two: that restoring Lifetime Pro on another account
+  can move it there is RevenueCat's documented behaviour, checked in a sandbox by M-49, and the clients' Pro is
+  SOC-21's, not built yet and held to section 22. They are worded by feature ("Where the app offers it"), so they are
+  true before each is sold, and name no number that is a setting: the days of Pro, the clients of a Coach plan and the
+  prices are what the app shows.
+  The Privacy Policy names Lifetime Pro with them, a commit of its own, where it names the subscriptions and the
+  top-ups (*Purchases and subscriptions*, and section 4's RevenueCat, Apple and Google): the stores sell it, and we keep
+  the day it was bought and the store's transaction identifier with the account (`store_lifetime`).
+  No lawyer reads either text (O-11), and no notice is sent, by M-83's precedent: the product owner reads the English
+  and the Polish and merges, which publishes them (workouts-frontend `docs/roadmap/MANUAL.md`, M-55), before the
+  release that sells Lifetime Pro is submitted (M-58).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
