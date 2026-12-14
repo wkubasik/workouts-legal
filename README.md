@@ -218,6 +218,16 @@ already sent still land (`worker.js`, below):
   of what we send or keep. Section 3's row still says that Strava's number for an activity is kept until the
   account is deleted, which is what the backend does: ECO-45 ends it with the connection, and changes that row, and adds
   the end to the part on Strava, once it is deployed.
+  And the Terms' section 15 gained a paragraph on **the services of other companies** the app works with, in every
+  language (the same task): they are no party to the Terms, we disclaim their warranties on their behalf and they are
+  not liable in connection with the app for indirect, consequential, special or punitive damages – as far as the law
+  allows, with nothing changed in what we answer for ourselves nor in what such a company owes the person under its own
+  terms.
+  Strava's API Policy (section 9.2) has an app's terms say so. It takes nothing away from any plan and adds nothing to
+  what anyone pays (section 16); it is a commit of its own, so that it can wait for a notice if the product owner sends
+  one (M-83 sent none, with about one active account). No lawyer reads either text (O-11): the product owner reads the
+  English and the Polish and merges, which publishes them (workouts-frontend `docs/roadmap/MANUAL.md`, M-104), before
+  Strava's form is sent (M-52).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
