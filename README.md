@@ -205,6 +205,11 @@ already sent still land (`worker.js`, below):
   `ReverseTrialService`. It is worded by feature ("Where the app offers them"), so it is true while the experiment is
   off, and it has to be published before it is switched on (§G.6). The Terms' side – free Pro from us, its end – is
   OPS-05's.
+  The same day section 3's row *Usage events* became **400 days, or until your account is deleted**, where it said 180
+  days, in every language: the backend keeps them at least 400 days since RET-06 (`RETENTION_ANALYTICS_DAYS`, its
+  `deploy/README.md`, "Growth on the dashboard"; workouts-backend #245), so that a January's new accounts can be
+  compared with the next January's. An account's events went with it before, and the row now says so too. A longer
+  time is a change for the reader, not a correction of the words: section 8 says how a change that matters is told.
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
