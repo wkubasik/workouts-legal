@@ -210,6 +210,14 @@ already sent still land (`worker.js`, below):
   `deploy/README.md`, "Growth on the dashboard"; workouts-backend #245), so that a January's new accounts can be
   compared with the next January's. An account's events went with it before, and the row now says so too. A longer
   time is a change for the reader, not a correction of the words: section 8 says how a change that matters is told.
+  The same day the Privacy Policy's part on Strava gained **"What Strava sees of our use of it"**, in every language
+  (workouts-frontend `docs/strava-review.md`, `docs/roadmap/ecosystem-plan.md`, ECO-09): that Strava may monitor how
+  the app and our server use its service and use that data for any business purpose. Strava's API Policy (section 6.5,
+  in force since 1 June 2026) has every app's privacy policy say it, and the form that asks Strava to review the app
+  has us confirm that we keep to that policy. It says what Strava may do with our requests to it, and changes nothing
+  of what we send or keep. Section 3's row still says that Strava's number for an activity is kept until the
+  account is deleted, which is what the backend does: ECO-45 ends it with the connection, and changes that row, and adds
+  the end to the part on Strava, once it is deployed.
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
