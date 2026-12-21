@@ -288,6 +288,24 @@ already sent still land (`worker.js`, below):
   consent the app asks for before anything is logged, so no notice is sent (section 8; M-83's precedent). No lawyer
   reads it (O-11): the product owner reads the English and the Polish and merges, which publishes it
   (workouts-frontend `docs/roadmap/MANUAL.md`, M-69), before that release is submitted (M-71).
+  The same day the Privacy Policy named **the stores' age range as the age question's answer**, in every language
+  (workouts-frontend `docs/roadmap/social-plan.md`, SOC-37, §G.13; `docs/roadmap/MANUAL.md`, M-45): where the phone's
+  store shares a person's age range with the app – the App Store from the Apple Account, on iOS or iPadOS 26 or later
+  (Apple's Declared Age Range), or Google Play from the Google Account (Play's Age Signals API) – the app reads it on
+  the phone and sends it in place of the year, and the server keeps only the result, its date and where it came from
+  (the backend's `social_profile.age_check_source`, V77), never the range. Where the law makes the store share it –
+  Brazil's ECA Digital, which the product owner decided on 2026-12-17 asks the app to read it (M-45), Google Play
+  sending a range for every user in Brazil from January 2027 – it also takes the place of a result from the year, at
+  the next use of groups or trainers. With it: the legal basis (the same legitimate interest, which now names the age
+  rules of the countries the app is offered in), section 3's row, section 4's Apple and Google and section 7's point.
+  Each fact was read from the code – the app's `AgeSignalsService` and its `AgeSignals` plugin, the backend's
+  `SocialAgeService` – so **merge it only once the backend's SOC-37 (workouts-backend #275) is deployed and the app's
+  (workouts-frontend #1112) is in the build of 23 December**; M-69 waits for it. It is a new way to answer a question
+  the app already asked, kept as long and on the same basis, so no notice is sent (section 8; M-83's precedent). The
+  Brazilian text's *LGPD* block names no new basis for it: whether ECA Digital makes the store's range a *legal
+  obligation* there (LGPD art. 7º, II) is the product owner's to decide. No lawyer reads it (O-11): the product owner
+  reads the English and the Polish and merges, which publishes it (workouts-frontend `docs/roadmap/MANUAL.md`, M-69),
+  before that release is submitted (M-71).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
