@@ -317,6 +317,19 @@ already sent still land (`worker.js`, below):
   account), and like the Privacy Policy's paragraph it is merged only once SOC-37 is deployed and in the build of
   23 December. No lawyer reads it (O-11): the product owner reads the English and the Polish and merges, which
   publishes it (workouts-frontend `docs/roadmap/MANUAL.md`, M-69).
+  The same day the Privacy Policy named **the identifier of a store subscription**, in every language (workouts-frontend
+  `docs/roadmap/monetisation-plan.md`, MON-20, §G.8; `docs/roadmap/MANUAL.md`, M-114): a purchase keeps its
+  subscription's identifier – RevenueCat's own, the same in every period – and an invited account's reward keeps it
+  beside the store's transaction identifier of the period it was given in, so that one purchase brings one invited
+  friend's reward, whether or not it renews; a transaction identifier changes at every renewal, which let a renewed
+  subscription restored onto a new account bring a second one. With it: the purchases paragraph and the point under
+  *Invitations*. Each fact was read from the code – the backend's `RevenueCatMapper`, `StoreSubscription`
+  (`store_subscription.subscription_id`) and `ReferralRewardService` (`referral_reward.store_subscription`), V79 – so
+  **merge it before the backend's MON-20 (workouts-backend #279) is deployed, or the same day**: from the deploy the
+  server keeps the identifier; no app release is involved. It is one more identifier of a purchase the policy already
+  names, kept as long and for the same purpose, so no notice is sent (section 8; M-83's precedent). No lawyer reads it
+  (O-11): the product owner reads the English and the Polish and merges, which publishes it (workouts-frontend
+  `docs/roadmap/MANUAL.md`, M-114).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in

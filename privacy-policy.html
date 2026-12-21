@@ -336,8 +336,9 @@
         it, how it was claimed, the random identifier of that installation, and whether that person has finished a first
         workout, so that an invitation counts once. Once that person has trained, we also keep what the invitation gave
         each of you – a month of Pro, a month saved for when a plan ends, or nothing, and why – and, for the invited
-        account, the store’s transaction identifier of its subscription’s current period, if it has one, so that each
-        person brings a month only once and nobody earns more than six months within 365 days by inviting.</li>
+        account, the identifier of its store subscription, which stays the same when it renews, and the store’s
+        transaction identifier of its current period, if it has one, so that each person brings a month only once and
+        nobody earns more than six months within 365 days by inviting.</li>
       <li><strong>Community challenges.</strong> If you join one, we keep that you joined and that you finished. It is
         scored on your phone. Others see only a rounded total of those taking part; nobody is named or ranked.</li>
       <li><strong>Your name and your age.</strong> Before you first use groups or trainers, we keep the display name and
@@ -392,15 +393,15 @@
       privacy policies. To know what your account has bought, we use RevenueCat, which receives the stores’ records of
       your purchases – the product, its dates, its price and currency, your country and the store’s transaction
       identifiers – under a random identifier we give your account, never your e-mail address.</p>
-    <p>We keep your plan, whether it is a free trial, the store and product you bought it with, when its current period
-      began and ends and whether it has been paid for, whether it renews and whether a payment failed, the store’s
-      transaction identifier of that period, of Lifetime Pro (with the day you bought it) and of each top-up you bought,
-      and the stores’ notifications about your purchases. If we give your account a plan at no charge – for example to
-      the accounts that already existed when the paid plans began, as founding members – we record it, with the reason
-      and, where it was given in our administration console, who gave it. We use this to give your account the plan and
-      the credits it bought or was given, and to take back what a refunded purchase brought – <em>performance of our
-      contract</em> – and to see how our subscriptions sell – our <em>legitimate interest</em> in running our business
-      (Article 6(1)(f)).</p>
+    <p>We keep your plan, whether it is a free trial, the store and product you bought it with, the subscription’s
+      identifier, when its current period began and ends and whether it has been paid for, whether it renews and whether
+      a payment failed, the store’s transaction identifier of that period, of Lifetime Pro (with the day you bought it)
+      and of each top-up you bought, and the stores’ notifications about your purchases. If we give your account a plan
+      at no charge – for example to the accounts that already existed when the paid plans began, as founding members –
+      we record it, with the reason and, where it was given in our administration console, who gave it. We use this to
+      give your account the plan and the credits it bought or was given, and to take back what a refunded purchase
+      brought – <em>performance of our contract</em> – and to see how our subscriptions sell – our <em>legitimate
+      interest</em> in running our business (Article 6(1)(f)).</p>
     <p><strong>Free days of Pro.</strong> Where the app offers them, a new account may get free days of Pro, without
       your asking and with nothing to cancel – once for each account and once for each phone. So that we can tell, when
       you close the offer of Pro shown to a new account, the app sends our server the random identifier it created when
@@ -994,9 +995,10 @@
         niego skorzystało, sposób skorzystania, losowy identyfikator tej instalacji oraz informację, czy ta osoba
         ukończyła pierwszy trening – aby zaproszenie liczyło się raz. Gdy ta osoba odbędzie trening, przechowujemy też,
         co zaproszenie dało każdemu z Was – miesiąc planu Pro, miesiąc odłożony do końca innego planu albo nic i z
-        jakiego powodu – a w przypadku zaproszonego konta także identyfikator transakcji sklepu dla bieżącego okresu
-        jego subskrypcji, jeśli ją ma, aby każda osoba przyniosła miesiąc tylko raz i aby nikt nie zdobył, zapraszając,
-        więcej niż sześciu miesięcy w ciągu 365 dni.</li>
+        jakiego powodu – a w przypadku zaproszonego konta także identyfikator jego subskrypcji w sklepie, który nie
+        zmienia się przy odnowieniu, oraz identyfikator transakcji sklepu dla jej bieżącego okresu, jeśli ją ma, aby
+        każda osoba przyniosła miesiąc tylko raz i aby nikt nie zdobył, zapraszając, więcej niż sześciu miesięcy w ciągu
+        365 dni.</li>
       <li><strong>Wyzwania społeczności.</strong> Jeśli dołączysz do wyzwania, przechowujemy informację, że dołączono
         i że je ukończono. Wynik jest liczony na telefonie. Inni widzą tylko zaokrągloną łączną liczbę uczestników; nikt
         nie jest wymieniany z nazwy ani klasyfikowany.</li>
@@ -1059,15 +1061,15 @@
       identyfikatory transakcji sklepu – pod losowym identyfikatorem, który nadajemy Twojemu kontu, nigdy pod Twoim
       adresem e-mail.</p>
     <p>Przechowujemy Twój plan, informację, czy jest to bezpłatny okres próbny, sklep i produkt, w ramach którego go
-      kupiono, daty początku i końca bieżącego okresu oraz informację, czy został opłacony, czy subskrypcja się odnawia
-      i czy płatność się nie powiodła, identyfikator transakcji sklepu dla tego okresu, dla zakupu Pro na zawsze (wraz z
-      jego datą) i dla każdego kupionego doładowania, a także powiadomienia sklepów o Twoich zakupach. Jeśli przyznamy
-      Twojemu kontu plan bezpłatnie – np. kontom, które istniały już w chwili wprowadzenia płatnych planów, jako
-      członkom-założycielom – zapisujemy to wraz z powodem oraz, jeśli przyznano go w naszym panelu administracyjnym, z
-      informacją, kto go przyznał. Te dane służą do zapewnienia Twojemu kontu planu i kredytów, które kupiło albo które
-      mu przyznaliśmy, oraz do cofnięcia tego, co przyniósł zakup, za który zwrócono pieniądze – <em>wykonanie
-      umowy</em> – a także do analizy sprzedaży naszych subskrypcji – nasz <em>prawnie uzasadniony interes</em> w
-      prowadzeniu działalności (art. 6 ust. 1 lit. f).</p>
+      kupiono, identyfikator subskrypcji, daty początku i końca bieżącego okresu oraz informację, czy został opłacony,
+      czy subskrypcja się odnawia i czy płatność się nie powiodła, identyfikator transakcji sklepu dla tego okresu, dla
+      zakupu Pro na zawsze (wraz z jego datą) i dla każdego kupionego doładowania, a także powiadomienia sklepów o
+      Twoich zakupach. Jeśli przyznamy Twojemu kontu plan bezpłatnie – np. kontom, które istniały już w chwili
+      wprowadzenia płatnych planów, jako członkom-założycielom – zapisujemy to wraz z powodem oraz, jeśli przyznano go w
+      naszym panelu administracyjnym, z informacją, kto go przyznał. Te dane służą do zapewnienia Twojemu kontu planu i
+      kredytów, które kupiło albo które mu przyznaliśmy, oraz do cofnięcia tego, co przyniósł zakup, za który zwrócono
+      pieniądze – <em>wykonanie umowy</em> – a także do analizy sprzedaży naszych subskrypcji – nasz <em>prawnie
+      uzasadniony interes</em> w prowadzeniu działalności (art. 6 ust. 1 lit. f).</p>
     <p><strong>Bezpłatne dni planu Pro.</strong> Tam, gdzie aplikacja je oferuje, nowe konto może otrzymać bezpłatne dni
       planu Pro: nie trzeba o nie prosić ani niczego potem anulować. Przyznajemy je najwyżej raz na konto i najwyżej raz
       na telefon. Abyśmy mogli to sprawdzić, gdy zamykasz ofertę planu Pro pokazywaną nowym kontom, aplikacja wysyła
@@ -1706,9 +1708,10 @@
         eingelöst hat, wie sie eingelöst wurde, die zufällige Kennung dieser Installation und ob diese Person ein erstes
         Workout beendet hat, damit eine Einladung nur einmal zählt. Hat diese Person trainiert, speichern wir außerdem,
         was die Einladung jedem von euch gebracht hat – einen Monat Pro, einen Monat, der bis zum Ende eines Tarifs
-        aufgehoben wird, oder nichts und warum – und für das eingeladene Konto die Transaktionskennung des Stores für
-        den aktuellen Zeitraum seines Abos, falls es eins hat, damit jede Person nur einmal einen Monat einbringt und
-        niemand innerhalb von 365 Tagen mehr als sechs Monate durch Einladungen verdient.</li>
+        aufgehoben wird, oder nichts und warum – und für das eingeladene Konto die Kennung seines Store-Abos, die bei
+        jeder Verlängerung gleich bleibt, und die Transaktionskennung des Stores für dessen aktuellen Zeitraum, falls es
+        eins hat, damit jede Person nur einmal einen Monat einbringt und niemand innerhalb von 365 Tagen mehr als sechs
+        Monate durch Einladungen verdient.</li>
       <li><strong>Community-Challenges.</strong> Wenn du an einer teilnimmst, speichern wir, dass du teilgenommen und
         dass du sie abgeschlossen hast. Ausgewertet wird sie auf deinem Smartphone. Andere sehen nur eine gerundete
         Gesamtzahl der Teilnehmenden; niemand wird namentlich genannt oder in einer Rangliste geführt.</li>
@@ -1775,16 +1778,16 @@
       Datumsangaben, Preis und Währung, dein Land und die Transaktionskennungen des Stores – unter einer zufälligen
       Kennung, die wir deinem Konto zuweisen, nie unter deiner E-Mail-Adresse.</p>
     <p>Wir speichern deinen Tarif, ob es sich um eine kostenlose Testphase handelt, den Store und das Produkt, über die
-      du ihn gekauft hast, wann sein aktueller Abrechnungszeitraum begann und endet und ob er bezahlt ist, ob er sich
-      verlängert und ob eine Zahlung fehlgeschlagen ist, die Transaktionskennung des Stores für diesen Zeitraum, für Pro
-      lebenslang (mit dem Kaufdatum) und für jede von dir gekaufte Aufladung sowie die Benachrichtigungen der Stores
-      über deine Käufe. Wenn wir deinem Konto einen Tarif kostenlos geben – zum Beispiel den Konten, die bei Einführung
-      der kostenpflichtigen Tarife bereits bestanden, als Gründungsmitgliedern –, halten wir das fest, mit dem Grund
-      und, wenn der Tarif in unserer Administrationskonsole vergeben wurde, wer ihn vergeben hat. Wir verwenden diese
-      Daten, um deinem Konto den Tarif und die Credits zu geben, die es gekauft oder erhalten hat, und um
-      zurückzunehmen, was ein erstatteter Kauf gebracht hat – <em>Erfüllung unseres Vertrags</em> –, und um zu sehen,
-      wie sich unsere Abos verkaufen – unser <em>berechtigtes Interesse</em> am Betrieb unseres Unternehmens (Art. 6
-      Abs. 1 lit. f DSGVO).</p>
+      du ihn gekauft hast, die Kennung des Abos, wann sein aktueller Abrechnungszeitraum begann und endet und ob er
+      bezahlt ist, ob er sich verlängert und ob eine Zahlung fehlgeschlagen ist, die Transaktionskennung des Stores für
+      diesen Zeitraum, für Pro lebenslang (mit dem Kaufdatum) und für jede von dir gekaufte Aufladung sowie die
+      Benachrichtigungen der Stores über deine Käufe. Wenn wir deinem Konto einen Tarif kostenlos geben – zum Beispiel
+      den Konten, die bei Einführung der kostenpflichtigen Tarife bereits bestanden, als Gründungsmitgliedern –, halten
+      wir das fest, mit dem Grund und, wenn der Tarif in unserer Administrationskonsole vergeben wurde, wer ihn vergeben
+      hat. Wir verwenden diese Daten, um deinem Konto den Tarif und die Credits zu geben, die es gekauft oder erhalten
+      hat, und um zurückzunehmen, was ein erstatteter Kauf gebracht hat – <em>Erfüllung unseres Vertrags</em> –, und um
+      zu sehen, wie sich unsere Abos verkaufen – unser <em>berechtigtes Interesse</em> am Betrieb unseres Unternehmens
+      (Art. 6 Abs. 1 lit. f DSGVO).</p>
     <p><strong>Kostenlose Tage mit Pro.</strong> Wo die App sie anbietet, kann ein neues Konto kostenlose Tage mit Pro
       erhalten, ohne dass du darum bittest und ohne dass du etwas kündigen musst – einmal pro Konto und einmal pro
       Smartphone. Damit wir das feststellen können, sendet die App, wenn du das Angebot für Pro schließt, das sie einem
@@ -2419,9 +2422,9 @@
         aceptó, cómo se aceptó, el identificador aleatorio de esa instalación y si esa persona ya terminó un primer
         entrenamiento, para que una invitación cuente una sola vez. Una vez que esa persona entrena, también conservamos
         lo que la invitación le dio a cada una de las dos – un mes de Pro, un mes guardado hasta que termine un plan, o
-        nada y por qué – y, para la cuenta invitada, el identificador de transacción de la tienda del periodo actual de
-        su suscripción, si tiene una, para que cada persona aporte un mes una sola vez y nadie gane más de seis meses en
-        365 días con sus invitaciones.</li>
+        nada y por qué – y, para la cuenta invitada, el identificador de su suscripción de la tienda, que no cambia al
+        renovarse, y el identificador de transacción de la tienda de su periodo actual, si tiene una, para que cada
+        persona aporte un mes una sola vez y nadie gane más de seis meses en 365 días con sus invitaciones.</li>
       <li><strong>Retos de la comunidad.</strong> Si te unes a uno, conservamos que te uniste y que lo terminaste. La
         puntuación se calcula en tu teléfono. Otras personas solo ven un total redondeado de participantes; no se nombra
         ni se clasifica a nadie.</li>
@@ -2485,15 +2488,16 @@
       usamos RevenueCat, que recibe de las tiendas los registros de tus compras – el producto, sus fechas, su precio y
       moneda, tu país y los identificadores de transacción de la tienda – bajo un identificador aleatorio que asignamos
       a tu cuenta, nunca bajo tu dirección de correo electrónico.</p>
-    <p>Conservamos tu plan, si se trata de una prueba gratuita, la tienda y el producto con que lo compraste, cuándo
-      empezó y cuándo termina su periodo actual y si está pagado, si se renueva y si falló algún pago, el identificador
-      de transacción de la tienda de ese periodo, de Pro de por vida (con la fecha en que lo compraste) y de cada
-      recarga que compraste, y las notificaciones de las tiendas sobre tus compras. Si otorgamos a tu cuenta un plan sin
-      costo – por ejemplo, a las cuentas que ya existían cuando empezaron los planes de pago, como miembros fundadores
-      –, lo registramos con el motivo y, si se otorgó en nuestra consola de administración, quién lo otorgó. Usamos
-      estos datos para dar a tu cuenta el plan y los créditos que compró o recibió, y para retirar lo que aportó una
-      compra reembolsada – <em>ejecución de nuestro contrato</em> – y para ver cómo se venden nuestras suscripciones –
-      nuestro <em>interés legítimo</em> en la gestión de nuestro negocio (artículo 6.1.f) del RGPD).</p>
+    <p>Conservamos tu plan, si se trata de una prueba gratuita, la tienda y el producto con que lo compraste, el
+      identificador de la suscripción, cuándo empezó y cuándo termina su periodo actual y si está pagado, si se renueva
+      y si falló algún pago, el identificador de transacción de la tienda de ese periodo, de Pro de por vida (con la
+      fecha en que lo compraste) y de cada recarga que compraste, y las notificaciones de las tiendas sobre tus compras.
+      Si otorgamos a tu cuenta un plan sin costo – por ejemplo, a las cuentas que ya existían cuando empezaron los
+      planes de pago, como miembros fundadores –, lo registramos con el motivo y, si se otorgó en nuestra consola de
+      administración, quién lo otorgó. Usamos estos datos para dar a tu cuenta el plan y los créditos que compró o
+      recibió, y para retirar lo que aportó una compra reembolsada – <em>ejecución de nuestro contrato</em> – y para ver
+      cómo se venden nuestras suscripciones – nuestro <em>interés legítimo</em> en la gestión de nuestro negocio
+      (artículo 6.1.f) del RGPD).</p>
     <p><strong>Días gratis de Pro.</strong> Cuando la app los ofrece, una cuenta nueva puede recibir días gratis de Pro,
       sin que los pidas y sin nada que cancelar, una vez por cada cuenta y una vez por cada teléfono. Para poder
       comprobarlo, cuando cierras la oferta de Pro que la app muestra a una cuenta nueva, la app envía a nuestro
@@ -3151,9 +3155,9 @@
         cette personne a terminé ou non un premier entraînement, afin qu’une invitation ne compte qu’une seule fois. Une
         fois que cette personne s’est entraînée, nous conservons aussi ce que l’invitation a apporté à chacun de vous –
         un mois de Pro, un mois mis de côté jusqu’à la fin d’une offre, ou rien, et pourquoi – ainsi que, pour le compte
-        invité, l’identifiant de transaction de la boutique pour la période en cours de son abonnement, s’il en a un,
-        afin que chaque personne n’apporte un mois qu’une seule fois et que personne ne gagne plus de six mois sur 365
-        jours en invitant.</li>
+        invité, l’identifiant de son abonnement à la boutique, qui reste le même à chaque renouvellement, et
+        l’identifiant de transaction de la boutique pour sa période en cours, s’il en a un, afin que chaque personne
+        n’apporte un mois qu’une seule fois et que personne ne gagne plus de six mois sur 365 jours en invitant.</li>
       <li><strong>Défis de la communauté.</strong> Si tu en rejoins un, nous conservons le fait que tu l’as rejoint et que
         tu l’as terminé. Son résultat est calculé sur ton téléphone. Les autres ne voient qu’un total arrondi des personnes
         qui y participent ; aucun nom n’apparaît et il n’y a aucun classement.</li>
@@ -3223,16 +3227,16 @@
       à tes achats – le produit, ses dates, son prix et sa devise, ton pays et les identifiants de transaction de la
       boutique – sous un identifiant aléatoire que nous attribuons à ton compte, jamais sous ton adresse e-mail.</p>
     <p>Nous conservons ton offre, s’il s’agit d’un essai gratuit, la boutique et le produit avec lesquels tu l’as
-      achetée, les dates de début et de fin de sa période en cours et si celle-ci a été payée, si elle se renouvelle et
-      si un paiement a échoué, l’identifiant de transaction de la boutique pour cette période, pour Pro à vie (avec la
-      date d’achat) et pour chaque recharge que tu as achetée, ainsi que les notifications des boutiques concernant tes
-      achats. Si nous attribuons gratuitement une offre à ton compte – par exemple aux comptes qui existaient déjà lors
-      du lancement des offres payantes, en tant que membres fondateurs –, nous l’enregistrons, avec le motif et,
-      lorsqu’elle a été attribuée depuis notre console d’administration, la personne qui l’a attribuée. Nous utilisons
-      ces données pour donner à ton compte l’offre et les crédits qu’il a achetés ou reçus, et pour reprendre ce qu’un
-      achat remboursé avait apporté – <em>exécution du contrat</em> – ainsi que pour suivre les ventes de nos
-      abonnements – notre <em>intérêt légitime</em> à exploiter notre activité (article 6, paragraphe 1, point f), du
-      RGPD).</p>
+      achetée, l’identifiant de l’abonnement, les dates de début et de fin de sa période en cours et si celle-ci a été
+      payée, si elle se renouvelle et si un paiement a échoué, l’identifiant de transaction de la boutique pour cette
+      période, pour Pro à vie (avec la date d’achat) et pour chaque recharge que tu as achetée, ainsi que les
+      notifications des boutiques concernant tes achats. Si nous attribuons gratuitement une offre à ton compte – par
+      exemple aux comptes qui existaient déjà lors du lancement des offres payantes, en tant que membres fondateurs –,
+      nous l’enregistrons, avec le motif et, lorsqu’elle a été attribuée depuis notre console d’administration, la
+      personne qui l’a attribuée. Nous utilisons ces données pour donner à ton compte l’offre et les crédits qu’il a
+      achetés ou reçus, et pour reprendre ce qu’un achat remboursé avait apporté – <em>exécution du contrat</em> – ainsi
+      que pour suivre les ventes de nos abonnements – notre <em>intérêt légitime</em> à exploiter notre activité
+      (article 6, paragraphe 1, point f), du RGPD).</p>
     <p><strong>Jours gratuits avec Pro.</strong> Là où l’application en propose, un nouveau compte peut recevoir des
       jours gratuits avec Pro, sans que tu les demandes et sans rien à résilier, une fois par compte et une fois par
       téléphone. Pour que nous puissions le vérifier, lorsque tu fermes l’écran qui présente l’offre Pro à un nouveau
@@ -3889,9 +3893,10 @@
         accettato, il modo in cui è stato accettato, l’identificativo casuale di quell’installazione e se quella persona
         ha terminato un primo allenamento, così che un invito conti una sola volta. Quando quella persona si è allenata,
         conserviamo anche ciò che l’invito ha portato a ciascuno di voi – un mese di Pro, un mese messo da parte fino
-        alla fine di un piano, oppure nulla e il motivo – e, per l’account invitato, l’identificativo di transazione
-        dello store relativo al periodo in corso del suo abbonamento, se ne ha uno, così che ogni persona porti un mese
-        una sola volta e nessuno ottenga più di sei mesi in 365 giorni con gli inviti.</li>
+        alla fine di un piano, oppure nulla e il motivo – e, per l’account invitato, l’identificativo del suo
+        abbonamento allo store, che resta lo stesso a ogni rinnovo, e l’identificativo di transazione dello store
+        relativo al suo periodo in corso, se ne ha uno, così che ogni persona porti un mese una sola volta e nessuno
+        ottenga più di sei mesi in 365 giorni con gli inviti.</li>
       <li><strong>Sfide della community.</strong> Se partecipi a una sfida, conserviamo il fatto che vi hai partecipato e
         che l’hai terminata. Il punteggio viene calcolato sul tuo telefono. Gli altri vedono solo un totale arrotondato di
         chi partecipa; nessuno viene nominato né messo in classifica.</li>
@@ -3957,15 +3962,15 @@
       e la valuta, il tuo Paese e gli identificativi di transazione dello store – associati a un identificativo casuale
       che assegniamo al tuo account, mai al tuo indirizzo e-mail.</p>
     <p>Conserviamo il tuo piano, se si tratta di una prova gratuita, lo store e il prodotto con cui l’hai acquistato,
-      quando è iniziato e quando termina il periodo in corso e se è stato pagato, se si rinnova e se un pagamento non è
-      andato a buon fine, l’identificativo di transazione dello store relativo a quel periodo, a Pro a vita (con la data
-      dell’acquisto) e a ogni ricarica che hai acquistato, e le notifiche degli store sui tuoi acquisti. Se assegniamo
-      al tuo account un piano senza costi – ad esempio agli account che esistevano già quando sono stati introdotti i
-      piani a pagamento, in qualità di membri fondatori – lo registriamo, con il motivo e, se è stato assegnato dalla
-      nostra console di amministrazione, con chi lo ha assegnato. Usiamo questi dati per dare al tuo account il piano e
-      i crediti che ha acquistato o ricevuto, e per revocare ciò che ha portato un acquisto rimborsato – <em>esecuzione
-      del contratto</em> – e per capire come si vendono i nostri abbonamenti – il nostro <em>legittimo interesse</em> a
-      gestire la nostra attività (art. 6, par. 1, lett. f), GDPR).</p>
+      l’identificativo dell’abbonamento, quando è iniziato e quando termina il periodo in corso e se è stato pagato, se
+      si rinnova e se un pagamento non è andato a buon fine, l’identificativo di transazione dello store relativo a quel
+      periodo, a Pro a vita (con la data dell’acquisto) e a ogni ricarica che hai acquistato, e le notifiche degli store
+      sui tuoi acquisti. Se assegniamo al tuo account un piano senza costi – ad esempio agli account che esistevano già
+      quando sono stati introdotti i piani a pagamento, in qualità di membri fondatori – lo registriamo, con il motivo
+      e, se è stato assegnato dalla nostra console di amministrazione, con chi lo ha assegnato. Usiamo questi dati per
+      dare al tuo account il piano e i crediti che ha acquistato o ricevuto, e per revocare ciò che ha portato un
+      acquisto rimborsato – <em>esecuzione del contratto</em> – e per capire come si vendono i nostri abbonamenti – il
+      nostro <em>legittimo interesse</em> a gestire la nostra attività (art. 6, par. 1, lett. f), GDPR).</p>
     <p><strong>Giorni gratuiti del piano Pro.</strong> Dove l’app li offre, un nuovo account può ricevere giorni
       gratuiti del piano Pro, senza che tu li chieda e senza nulla da annullare, una volta per ogni account e una volta
       per ogni telefono. Per poterlo verificare, quando chiudi l’offerta del piano Pro che l’app mostra a un nuovo
@@ -4599,9 +4604,9 @@
         como ele foi resgatado, o identificador aleatório dessa instalação e se essa pessoa já finalizou um primeiro
         treino, para que um convite conte uma única vez. Depois que essa pessoa treinar, guardamos também o que o
         convite deu a cada um de vocês – um mês de Pro, um mês guardado até o fim de um plano, ou nada e o motivo – e,
-        para a conta convidada, o identificador de transação da loja referente ao período atual da assinatura dela, se
-        ela tiver uma, para que cada pessoa traga um mês uma única vez e ninguém ganhe mais de seis meses em 365 dias
-        convidando.</li>
+        para a conta convidada, o identificador da assinatura dela na loja, que não muda na renovação, e o identificador
+        de transação da loja referente ao período atual dessa assinatura, se ela tiver uma, para que cada pessoa traga
+        um mês uma única vez e ninguém ganhe mais de seis meses em 365 dias convidando.</li>
       <li><strong>Desafios da comunidade.</strong> Se você entrar em um, guardamos que você entrou e que o concluiu. A
         pontuação é feita no seu celular. As outras pessoas veem apenas um total arredondado de quem participa; ninguém é
         nomeado nem classificado.</li>
@@ -4665,15 +4670,15 @@
       a RevenueCat, que recebe os registros das lojas sobre as suas compras – o produto, as datas dele, o preço e a
       moeda, o seu país e os identificadores de transação da loja – sob um identificador aleatório que atribuímos à sua
       conta, nunca sob o seu endereço de e-mail.</p>
-    <p>Guardamos o seu plano, se ele é um teste gratuito, a loja e o produto com que você o comprou, quando o período
-      atual dele começou e quando termina e se foi pago, se ele é renovado e se algum pagamento falhou, o identificador
-      de transação da loja referente a esse período, ao Pro vitalício (com a data da compra) e a cada recarga que você
-      comprou, e as notificações das lojas sobre as suas compras. Se damos à sua conta um plano sem custo – por exemplo,
-      às contas que já existiam quando os planos pagos começaram, como membros fundadores –, registramos isso, com o
-      motivo e, quando ele foi dado no nosso painel administrativo, quem o deu. Usamos esses dados para dar à sua conta
-      o plano e os créditos que ela comprou ou recebeu e para retirar o que uma compra reembolsada trouxe – <em>execução
-      do nosso contrato</em> – e para ver como as nossas assinaturas vendem – o nosso <em>legítimo interesse</em> em
-      administrar o nosso negócio (art. 6º, nº 1, alínea f).</p>
+    <p>Guardamos o seu plano, se ele é um teste gratuito, a loja e o produto com que você o comprou, o identificador da
+      assinatura, quando o período atual dele começou e quando termina e se foi pago, se ele é renovado e se algum
+      pagamento falhou, o identificador de transação da loja referente a esse período, ao Pro vitalício (com a data da
+      compra) e a cada recarga que você comprou, e as notificações das lojas sobre as suas compras. Se damos à sua conta
+      um plano sem custo – por exemplo, às contas que já existiam quando os planos pagos começaram, como membros
+      fundadores –, registramos isso, com o motivo e, quando ele foi dado no nosso painel administrativo, quem o deu.
+      Usamos esses dados para dar à sua conta o plano e os créditos que ela comprou ou recebeu e para retirar o que uma
+      compra reembolsada trouxe – <em>execução do nosso contrato</em> – e para ver como as nossas assinaturas vendem – o
+      nosso <em>legítimo interesse</em> em administrar o nosso negócio (art. 6º, nº 1, alínea f).</p>
     <p><strong>Dias grátis do plano Pro.</strong> Quando o aplicativo os oferece, uma conta nova pode receber dias
       grátis do plano Pro, sem que você peça e sem nada para cancelar, uma vez para cada conta e uma vez para cada
       celular. Para podermos verificar isso, quando você fecha a oferta do plano Pro que o aplicativo mostra a uma conta
@@ -5330,9 +5335,10 @@
         який ним скористався, спосіб, у який це зроблено, випадковий ідентифікатор цього встановлення, а також відомість
         про те, чи ця особа завершила перше тренування, щоб запрошення зараховувалося один раз. Коли ця особа
         потренується, ми також зберігаємо, що запрошення дало кожному з вас, – місяць тарифу Pro, місяць, відкладений до
-        закінчення іншого тарифу, або нічого й чому, – а для запрошеного облікового запису ще й ідентифікатор транзакції
-        магазину для поточного періоду його підписки, якщо вона є, щоб кожна людина приносила місяць лише один раз і
-        ніхто не заробив запрошеннями більше шести місяців за 365 днів.</li>
+        закінчення іншого тарифу, або нічого й чому, – а для запрошеного облікового запису ще й ідентифікатор його
+        підписки в магазині, який не змінюється під час поновлення, та ідентифікатор транзакції магазину для її
+        поточного періоду, якщо вона є, щоб кожна людина приносила місяць лише один раз і ніхто не заробив запрошеннями
+        більше шести місяців за 365 днів.</li>
       <li><strong>Виклики спільноти.</strong> Якщо ви приєднуєтеся до виклику, ми зберігаємо відомість про те, що ви
         приєдналися, і про те, що завершили його. Результат обчислюється на вашому телефоні. Інші бачать лише округлену
         загальну кількість учасників; нікого не називають і не ранжують.</li>
@@ -5396,15 +5402,15 @@
       країну та ідентифікатори транзакцій магазину – під випадковим ідентифікатором, який ми присвоюємо вашому
       обліковому запису, і ніколи не під вашою адресою електронної пошти.</p>
     <p>Ми зберігаємо ваш тариф, відомість про те, чи це безкоштовний пробний період, магазин і продукт, через які ви
-      його придбали, коли почався й коли закінчується його поточний період і чи його оплачено, чи він поновлюється і чи
-      не було невдалої оплати, ідентифікатор транзакції магазину для цього періоду, для Pro назавжди (з датою покупки) й
-      для кожного придбаного вами поповнення, а також сповіщення магазинів про ваші покупки. Якщо ми надаємо вашому
-      обліковому запису тариф безкоштовно – наприклад, обліковим записам, які вже існували, коли з’явилися платні
-      тарифи, зі статусом «З нами від початку», – ми записуємо це із зазначенням причини, а якщо тариф надано в нашій
-      адміністративній консолі, – і те, хто його надав. Ми використовуємо ці дані, щоб надати вашому обліковому запису
-      тариф і кредити, які він придбав або отримав, та анулювати те, що принесла покупка, за яку повернуто кошти, –
-      <em>виконання нашого договору</em>, – а також щоб бачити, як продаються наші підписки, – наш <em>законний
-      інтерес</em> у веденні нашої господарської діяльності (стаття 6(1)(f)).</p>
+      його придбали, ідентифікатор підписки, коли почався й коли закінчується його поточний період і чи його оплачено,
+      чи він поновлюється і чи не було невдалої оплати, ідентифікатор транзакції магазину для цього періоду, для Pro
+      назавжди (з датою покупки) й для кожного придбаного вами поповнення, а також сповіщення магазинів про ваші
+      покупки. Якщо ми надаємо вашому обліковому запису тариф безкоштовно – наприклад, обліковим записам, які вже
+      існували, коли з’явилися платні тарифи, зі статусом «З нами від початку», – ми записуємо це із зазначенням
+      причини, а якщо тариф надано в нашій адміністративній консолі, – і те, хто його надав. Ми використовуємо ці дані,
+      щоб надати вашому обліковому запису тариф і кредити, які він придбав або отримав, та анулювати те, що принесла
+      покупка, за яку повернуто кошти, – <em>виконання нашого договору</em>, – а також щоб бачити, як продаються наші
+      підписки, – наш <em>законний інтерес</em> у веденні нашої господарської діяльності (стаття 6(1)(f)).</p>
     <p><strong>Безкоштовні дні тарифу Pro.</strong> Якщо застосунок їх пропонує, новий обліковий запис може отримати
       безкоштовні дні тарифу Pro: просити про них не потрібно, а потім нічого не треба скасовувати. Ми надаємо їх не
       більше одного разу на обліковий запис і не більше одного разу на телефон. Щоб ми могли це визначити, коли ви
