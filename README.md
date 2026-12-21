@@ -257,6 +257,17 @@ already sent still land (`worker.js`, below):
   and needs no notice. No lawyer reads it (O-11): the product owner reads the English and the Polish and merges, which
   publishes it (workouts-frontend `docs/roadmap/MANUAL.md`, M-106), before Strava is opened to anyone beyond the
   testers (M-105).
+  On 21 December 2026 the Privacy Policy named **the calories and the training blocks another app can read**, in every
+  language (workouts-frontend `docs/roadmap/ecosystem-plan.md`, ECO-44): *Your data in other apps*, *What can be
+  read*, names a set's calories beside its times and distances, and the training blocks beside the plans, as the read
+  API serves them (the backend's `PersonalApiModel`: a set's and a session's `kcal`, and `/blocks`). They are the
+  calories of a set, typed, planned or imported with the training; what a watch measures never reaches our server
+  (*Watches*). With it, *Your training*'s list of what a session holds names its distances and calories, which it did
+  not. The read API has served them since ECO-23, but nobody can make a token before the release of 23 December, whose
+  *Your data in other apps* (ECO-24) is the first way to, so no notice is sent. No lawyer reads it (O-11): the product
+  owner reads the English and the Polish and merges, which publishes it (workouts-frontend `docs/roadmap/MANUAL.md`,
+  M-69), before that release is submitted (M-71). It waits for nothing else: OPS-10's text, which waits for PRG-40, is
+  written on top of it.
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
