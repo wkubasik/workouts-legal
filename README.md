@@ -306,6 +306,17 @@ already sent still land (`worker.js`, below):
   obligation* there (LGPD art. 7º, II) is the product owner's to decide. No lawyer reads it (O-11): the product owner
   reads the English and the Polish and merges, which publishes it (workouts-frontend `docs/roadmap/MANUAL.md`, M-69),
   before that release is submitted (M-71).
+  And the Terms' section 20, **"The age question"**, says the same, in every language, the Terms dated 21 December
+  2026: where the phone's store shares the age range, the range is the answer, and the year is asked otherwise; where
+  the law makes the store share it, it takes the place of an earlier answer from the year; a wrong range is corrected
+  in the store, which the app reads again at the next use of groups or trainers or, for an account being closed,
+  once, at a sign-in within the 30 days (the backend's `SocialAgeService`, with the sign-in refusal's token); and the
+  result is kept with where it came from. The section said only that the app asks the year, which the store's range
+  makes untrue. It takes nothing away from any plan and adds nothing to what anyone pays (section 16); it is a commit
+  of its own, so that it can wait for a notice if the product owner sends one (M-83 sent none, with about one active
+  account), and like the Privacy Policy's paragraph it is merged only once SOC-37 is deployed and in the build of
+  23 December. No lawyer reads it (O-11): the product owner reads the English and the Polish and merges, which
+  publishes it (workouts-frontend `docs/roadmap/MANUAL.md`, M-69).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
