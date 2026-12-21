@@ -268,6 +268,26 @@ already sent still land (`worker.js`, below):
   owner reads the English and the Polish and merges, which publishes it (workouts-frontend `docs/roadmap/MANUAL.md`,
   M-69), before that release is submitted (M-71). It waits for nothing else: OPS-10's text, which waits for PRG-40, is
   written on top of it.
+  The same day the Privacy Policy gained **"Weigh-ins and measurements"**, in every language (workouts-frontend
+  `docs/roadmap/CHECKLIST.md`, OPS-10; `docs/roadmap/progress-plan.md`, §G.8, PRG-21, PRG-22, PRG-40;
+  `docs/roadmap/ecosystem-plan.md`, ECO-04): a point under *Your training* for the body log of Progress → Body – the
+  weight, the waist, hips, chest, arm, thigh, neck and body fat, each for a day, typed or read from Apple Health or
+  Health Connect – kept with its day, its value and how it came, on the consent of *Use my body measurements*, and
+  backed up, synced and exported like the training; the newest weigh-in becomes the bodyweight; nothing of it goes to
+  the AI Coach but that bodyweight, nor to Strava, the people one trains with, a trainer or a service given access,
+  and the app writes none of it to Apple Health or Health Connect. A weigh-in or a measurement removed – every one,
+  when the consent is withdrawn – keeps no value on our server: only what was removed and for which day, until the
+  account is deleted, so that the other devices remove it too. With it: a sentence in section 2's usage events
+  (`body_logged`, its kind and its source, never a value), a row in section 3, and on the account-deletion page *In
+  the app*'s weigh-ins and measurements and the value a removed one loses. Each fact was read from the code – the
+  app's `BodyEntryDbService`, `BodyLogService`, `BackupDbService` and `HealthWeightService`, the backend's
+  `SyncService` and V75 – but the last: the code of 21 December still keeps a removed entry's value in its tombstone,
+  on the phone (`writeTombstone`) and on the server (`SyncService`'s push). PRG-40 drops it there, in the rows already
+  deleted too, so **merge it only once PRG-40 is deployed and in the build of 23 December**; M-69 waits for it.
+  Progress photos and the comeback reminder are OPS-13's, in January. It describes what a new feature keeps, under a
+  consent the app asks for before anything is logged, so no notice is sent (section 8; M-83's precedent). No lawyer
+  reads it (O-11): the product owner reads the English and the Polish and merges, which publishes it
+  (workouts-frontend `docs/roadmap/MANUAL.md`, M-69), before that release is submitted (M-71).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
