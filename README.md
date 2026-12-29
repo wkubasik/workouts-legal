@@ -343,6 +343,31 @@ already sent still land (`worker.js`, below):
   the text too. It describes what a new feature keeps, under a consent given before anything is kept, so no notice is
   sent (section 8; M-83's precedent). No lawyer reads it (O-11): the product owner reads the English and the Polish and
   merges, which publishes it (M-115).
+  The same day the Privacy Policy gained **"Progress photos"** and **"The reminder after a break"**, in every language
+  (workouts-frontend `docs/roadmap/CHECKLIST.md`, OPS-13; `docs/roadmap/progress-plan.md`, PRG-23, §G.8;
+  `docs/roadmap/retention-plan.md`, RET-14, §G.6; `docs/roadmap/MANUAL.md`, M-112). Both are **written from the plans,
+  before either feature is built**, each behind "where the app offers it".
+  - *Progress photos*, a point under *Your training* after the weigh-ins: kept on the phone they were added on, with
+    their day, pose and plan's week, under *Use my body measurements*; never sent to the account, the server or the AI
+    Coach, and in neither the export nor the phone's own backups; deleted one by one, all by switching that off (on the
+    other phones once they sync), with the account when it is deleted in the app on that phone, or with the app. With
+    it: a sentence under *Usage events* (`body_logged { kind: 'photo' }`), a row and a sentence in section 3, and the
+    account-deletion page's *In the app* and *On your phone*, which said that nothing on the phone goes before the app
+    does.
+  - *The reminder after a break*, a paragraph under *Notifications*: a push from our server 8 to 21 days after the last
+    sync and once more 22 to 35 days after it, after 18:00 and never between 21:00 and 08:00; what it uses (the time of
+    the last sync, the push token with its language, zone and choices, the record of what was sent), who delivers it,
+    how it is switched off, and its legal basis. With it: *Reminders … we do not send them from our server* names the
+    exception, the push token's point its second use, section 4's Apple and Google the reminder, and section 3 a row.
+    Three things the plan leaves open are the product owner's to confirm: the legal basis (written: legitimate
+    interest), how long the record of a sent reminder is kept (written: until the account is deleted) and the switch's
+    name in the seven other languages, which RET-14 gives the catalogues.
+
+  **Merge it before the first release of 2027** (2027-01-13). The photos' text is true from the build that carries
+  PRG-23, the reminder's from the backend and the build that carry RET-14: whoever builds either holds it to this text,
+  or changes the text. It describes what new features keep, one of them nothing at all on our side, so no notice is sent
+  (section 8; M-83's precedent). No lawyer reads it (O-11): the product owner reads the English and the Polish and
+  merges, which publishes it (M-112).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
