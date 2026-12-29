@@ -330,6 +330,19 @@ already sent still land (`worker.js`, below):
   names, kept as long and for the same purpose, so no notice is sent (section 8; M-83's precedent). No lawyer reads it
   (O-11): the product owner reads the English and the Polish and merges, which publishes it (workouts-frontend
   `docs/roadmap/MANUAL.md`, M-114).
+  On 29 December 2026 the Privacy Policy gained **"How an exercise felt"**, in every language (workouts-frontend
+  `docs/roadmap/smart-training-plan.md`, §B.4, SMT-17; `docs/roadmap/MANUAL.md`, M-115): a point under *Your training*
+  for the question a plan with weeks on *Volume ramp* asks after an exercise – a low or a great pump, still sore, achy
+  joints – kept with the exercise in its workout, backed up, synced and exported with it, and used only to hold back the
+  set the next week was due; the AI Coach reads it, and nothing else outside the app does: not Strava, a group, a
+  trainer or a service given access, nor our logs, usage events or crash reports. The legal basis is the explicit
+  consent of picking an answer. Each fact was read from the code (`ExerciseDto.feedback`, `lift-feedback.util.ts`, the
+  coach's `felt`). **Merge it before the first release of 2027**, which carries SMT-17: its question is in no release
+  before that one. An answer cannot be taken back in the app once its workout is finished, and a deleted workout keeps
+  it until the account is deleted: the text sends the person to us meanwhile, and SMT-35, which changes both, changes
+  the text too. It describes what a new feature keeps, under a consent given before anything is kept, so no notice is
+  sent (section 8; M-83's precedent). No lawyer reads it (O-11): the product owner reads the English and the Polish and
+  merges, which publishes it (M-115).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
