@@ -80,6 +80,17 @@
         weigh-in or a measurement, or all of them by switching off <em>Use my body measurements</em>, it is deleted
         from your devices and from our server, which keeps only what was removed and for which day – never its value –
         until your account is deleted, so that your other devices remove it too.</li>
+      <li><strong>Progress photos.</strong> Where the app offers it, you can keep photos of yourself in Progress → Body
+        and compare them side by side, while <em>Use my body measurements</em> is on. The app keeps each photo on the
+        phone you added it on, with its day, its pose and the week of your plan, if you were on one, and nowhere else:
+        it never sends the photo to your account, to our server, to the AI Coach or to anyone else, and leaves it out of
+        your export and of your phone’s own backups. So we never receive your progress photos and cannot restore them,
+        and they do not move to a new phone. The app keeps a copy of its own: a photo you pick from your phone’s photo
+        library stays there too, and may be in that library’s backups. You can delete progress photos one by one;
+        switching off <em>Use my body measurements</em> deletes them all, on your other phones too once the app there
+        syncs; and deleting your account in the app deletes those on that phone. Otherwise they stay on the phone, also
+        after you sign out, until you uninstall the app; the app does not show them to anyone who signs in there with
+        another account.</li>
       <li><strong>How an exercise felt.</strong> In a plan with weeks that uses <em>Volume ramp</em>, the app may ask
         after an exercise how it felt: a low or a great pump, still sore from last time, achy joints. You choose whether
         to answer; you can simply close the question. What you pick is kept with that exercise in that workout – on your
@@ -376,7 +387,8 @@
         the identifier of that installation, your platform, your language, your time zone and which kinds you left on.
         The language is for the words of the notification, and the time zone is to hold notifications back at night. A
         notification holds a name, a fixed sentence and the place in the app it opens, and no training data. It reaches
-        your phone through Apple on an iPhone and through Firebase Cloud Messaging on Android (section 4).</li>
+        your phone through Apple on an iPhone and through Firebase Cloud Messaging on Android (section 4).
+        The same token is used for the reminder after a break (<em>Notifications</em>, below).</li>
       <li><strong>A trainer.</strong> Only if you choose <em>Share with my trainer</em>, your phone reports to your
         trainer, for each session you finish of the workouts in the plan they sent you: its date and duration, its
         exercises (for your own exercises, their name), each set’s type, repetitions, load, the effort you felt and
@@ -447,6 +459,7 @@
         If you log a set by voice, they say what kind of command it was and whether it was understood, never what you said.
         If you log your weight or measurements, they say that you did and whether they were typed or read from Apple
         Health or Health Connect, never a value.
+        If you add a progress photo, they say that you did, never anything about the photo.
         They never contain
         your notes, names you typed or your body measurements. We use them to understand and improve
         WK Workouts – our <em>legitimate interest</em> (Article 6(1)(f)).</li>
@@ -485,10 +498,24 @@
     <h3>Notifications</h3>
     <p>Reminders – including the one before a free trial ends – the rest timer and the workout in progress on your lock
       screen are notifications the app shows on your phone, with your phone’s permission; we do not send them from our
-      server. Your notification choices are part of your settings.</p>
+      server, except the reminder after a break (below). Your notification choices are part of your settings.</p>
     <p>Where the app offers them, notifications from people you train with – a nudge, a reaction, a group’s week, someone
       joining, a trainer’s – are sent from our server, as <em>Sharing and training with others</em> above describes. You
       choose which you get in Settings → Notifications.</p>
+    <p><strong>The reminder after a break.</strong> Where the app offers it, our server sends you a reminder if you have
+      finished a workout in the app and then do not use the app for a while: once, between 8 and 21 days after you last
+      used it, and, if that one was sent, once more, between 22 and 35 days after. Then it sends nothing more until you
+      use the app again. The reminder comes after 18:00, and never between 21:00 and 08:00, in your phone’s time zone.
+      It holds a fixed sentence and the place in the app it opens, and no training data. It never contains advertising.
+      To send it, our server uses the time the app last synced with it, on any of your devices; your phone’s push token,
+      with the language, the time zone and the notification choices kept with it (<em>Sharing and training with
+      others</em>, above); and a record of which reminder it sent you and when, so that each is sent only once. It
+      reaches your phone through Apple on an iPhone and through Firebase Cloud Messaging on Android (section 4). You get
+      it only while your phone allows notifications and <em>Send me reminders</em> is on in Settings → Notifications.
+      That switch is off until you turn it on. You can switch the reminder off there at any time: <em>After a break</em>
+      switches off this reminder alone, and <em>Send me reminders</em> all your training reminders. We send it on the
+      basis of our <em>legitimate interest</em> (Article 6(1)(f)) in reminding you of the training you planned; you can
+      object at any time by switching it off.</p>
 
     <h3>The microphone</h3>
     <p>Where the app offers it, you can log a set by saying it: you tap the microphone, and the app listens until you
@@ -513,6 +540,9 @@
           <tr><td>Your weigh-ins and measurements</td>
             <td>Until you remove them, switch off <em>Use my body measurements</em> or your account is deleted. What
               was removed and for which day, without its value: until your account is deleted</td></tr>
+          <tr><td>Your progress photos</td>
+            <td>On your phone only: until you delete them, switch off <em>Use my body measurements</em>, delete your
+              account in the app on that phone or uninstall the app</td></tr>
           <tr><td>Your AI Coach credits</td>
             <td>Until your account is deleted. Credits that have expired, been used up or been taken back are erased
               400 days after that; credits you bought and have not used never expire.</td></tr>
@@ -566,6 +596,8 @@
           <tr><td>Push tokens</td>
             <td>Until you sign out, the push service says the token no longer works, or you ask to delete your
               account</td></tr>
+          <tr><td>Which reminder after a break our server sent you, and when</td>
+            <td>30 days, or until your account is deleted</td></tr>
           <tr><td>What your phone reported to a trainer</td>
             <td>Until you stop sharing, the trainer removes you, or you ask to delete your account</td></tr>
           <tr><td>Backups of our database</td><td>Up to 15 days</td></tr>
@@ -578,7 +610,8 @@
       keeps, under the account’s number, what we did with the account – the plans we gave it, and the purchase records
       we re-read from the stores, with their transaction identifiers; once the account is deleted, nothing else we keep
       links that number to you. The hash kept for an AI Coach taster stays for its twelve months, linked to no account.
-      What is stored on your phone stays there until you uninstall the app. Workouts saved to
+      What is stored on your phone stays there until you uninstall the app, except your progress photos: deleting your
+      account in the app deletes those on that phone at once. Workouts saved to
       Apple Health or Health Connect, by the app or through your watch, the activities a Garmin watch saved to Garmin
       Connect, and what was posted to Strava stay there until you delete them there. See <a
       href="delete-account.html">Delete your account &amp; data</a>.</p>
@@ -602,9 +635,11 @@
       <li><strong>Google</strong> – <strong>Firebase Crashlytics</strong>, in the Android app only – which receives
         crash reports of the app’s native code and an identifier of the app’s installation.</li>
       <li><strong>Google</strong> – <strong>Firebase Cloud Messaging</strong>, in the Android app only, where the app
-        offers notifications from others – which receives the push token and delivers the notification.</li>
+        offers notifications from others or the reminder after a break – which receives the push token and delivers the
+        notification.</li>
       <li><strong>Apple</strong> – <strong>Apple Push Notification service</strong>, on an iPhone, where the app offers
-        notifications from others – which receives the push token and delivers the notification.</li>
+        notifications from others or the reminder after a break – which receives the push token and delivers the
+        notification.</li>
       <li><strong>Our e-mail delivery provider</strong>, which sends the e-mails described above.</li>
       <li><strong>Strava, Inc.</strong> (USA), if you connect it: it receives the workouts you post and keeps them in
         your Strava account, as a controller under its own privacy policy.</li>
@@ -722,6 +757,18 @@
         albo wszystkie naraz, wyłączając opcję <em>Używaj moich pomiarów ciała</em> – wpis zostaje usunięty z Twoich
         urządzeń i z naszego serwera, który do usunięcia konta przechowuje tylko informację, co usunięto i z którego
         dnia, a nie wartość wpisu, aby Twoje pozostałe urządzenia też go usunęły.</li>
+      <li><strong>Zdjęcia postępów.</strong> Tam, gdzie aplikacja to oferuje, możesz w Postępy → Ciało przechowywać
+        swoje zdjęcia i porównywać je obok siebie, gdy opcja <em>Używaj moich pomiarów ciała</em> jest włączona.
+        Aplikacja zapisuje każde zdjęcie na telefonie, na którym je dodajesz, razem z dniem, pozą i tygodniem planu,
+        jeśli jakiś wtedy trwał, i nigdzie indziej: nigdy nie wysyła zdjęcia na Twoje konto, na nasz serwer, do Trenera
+        AI ani do nikogo innego i pomija je w eksporcie oraz w kopiach zapasowych telefonu. Dlatego nigdy nie
+        otrzymujemy Twoich zdjęć postępów i nie możemy ich odzyskać, a na nowy telefon się nie przenoszą. Aplikacja
+        zapisuje własną kopię: zdjęcie wybrane z galerii telefonu pozostaje też w galerii i może znajdować się w jej
+        kopiach zapasowych. Zdjęcia postępów możesz usuwać pojedynczo; wyłączenie opcji <em>Używaj moich pomiarów
+        ciała</em> usuwa wszystkie, także na Twoich pozostałych telefonach, gdy aplikacja się na nich zsynchronizuje, a
+        usunięcie konta w aplikacji usuwa te, które są na tym telefonie. W innych przypadkach pozostają na telefonie,
+        także po wylogowaniu, do odinstalowania aplikacji; aplikacja nie pokazuje ich nikomu, kto zaloguje się na tym
+        telefonie na inne konto.</li>
       <li><strong>Jak się ćwiczyło.</strong> W planie na tygodnie, który korzysta z progresji <em>Narastanie
         objętości</em>, aplikacja może po ćwiczeniu zapytać, jak się ćwiczyło: czy pompa była słaba, czy świetna, czy
         wciąż masz zakwasy po ostatnim razie i czy bolą Cię stawy. Odpowiedź jest dobrowolna; możesz po prostu zamknąć
@@ -1051,7 +1098,8 @@
         z identyfikatorem tej instalacji, platformę, język, strefę czasową i rodzaje pozostawione włączone. Język służy do
         napisania treści powiadomienia, a strefa czasowa do wstrzymania powiadomień w nocy. Powiadomienie zawiera nazwę,
         stałe zdanie i miejsce w aplikacji, które otwiera, bez danych treningowych. Dociera przez Apple na iPhonie i przez
-        Firebase Cloud Messaging na Androidzie (punkt 4).</li>
+        Firebase Cloud Messaging na Androidzie (punkt 4).
+        Tego samego tokenu używamy do przypomnienia po przerwie (<em>Powiadomienia</em>, poniżej).</li>
       <li><strong>Trener personalny.</strong> Tylko jeśli wybierzesz <em>Udostępnij mojemu trenerowi</em>, telefon
         przekazuje trenerowi personalnemu, dla każdej ukończonej sesji treningów z wysłanego przez niego planu: datę i czas
         trwania, ćwiczenia (przy własnych ćwiczeniach ich nazwę), typ każdej serii, powtórzenia, ciężar, odczuwany wysiłek
@@ -1130,6 +1178,7 @@
         Jeśli zapisujesz serię głosem, zdarzenia mówią, jakiego rodzaju było polecenie i czy zostało zrozumiane, ale
         nigdy, co powiedziano. Jeśli zapisujesz wagę lub pomiary, zdarzenia mówią, że to zrobiono i czy zostały
         wprowadzone, czy odczytane z aplikacji Zdrowie lub z Health Connect, ale nigdy nie podają żadnej wartości.
+        Jeśli dodasz zdjęcie postępów, mówią, że to zrobiono, ale nigdy nie podają niczego o samym zdjęciu.
         Nigdy nie zawierają Twoich
         notatek, wpisanych przez Ciebie nazw ani pomiarów ciała. Służą nam do zrozumienia i ulepszania WK Workouts – nasz
         <em>prawnie uzasadniony interes</em> (art. 6 ust. 1 lit. f).</li>
@@ -1171,11 +1220,28 @@
     <h3>Powiadomienia</h3>
     <p>Przypomnienia – w tym to przed końcem bezpłatnego okresu próbnego – minutnik przerwy oraz trwający trening na
       ekranie blokady to powiadomienia, które aplikacja wyświetla na Twoim telefonie, za jego zgodą; nie wysyłamy ich z
-      naszego serwera. Twoje ustawienia powiadomień są częścią ustawień konta.</p>
+      naszego serwera, z wyjątkiem przypomnienia po przerwie (poniżej). Twoje ustawienia powiadomień są częścią ustawień
+      konta.</p>
     <p>Tam, gdzie aplikacja je oferuje, powiadomienia od osób, z którymi trenujesz – szturchnięcie, reakcja, tydzień grupy,
       dołączenie kogoś, wiadomość od trenera personalnego – wysyłamy z naszego serwera, jak opisuje część
       <em>Udostępnianie i trening z innymi</em> powyżej. To, które z nich dostajesz, wybierasz w Ustawienia →
       Powiadomienia.</p>
+    <p><strong>Przypomnienie po przerwie.</strong> Tam, gdzie aplikacja to oferuje, nasz serwer wysyła Ci przypomnienie,
+      jeśli masz w aplikacji ukończony trening, a potem przez jakiś czas z niej nie korzystasz: raz, od 8 do 21 dni po
+      ostatnim użyciu aplikacji, i – jeśli to pierwsze zostało wysłane – jeszcze raz, od 22 do 35 dni po nim. Potem nie
+      wysyła już nic, dopóki znów nie użyjesz aplikacji. Przypomnienie przychodzi po 18:00 i nigdy między 21:00 a 8:00,
+      w strefie czasowej Twojego telefonu. Zawiera stałe zdanie i miejsce w aplikacji, które otwiera, bez danych
+      treningowych. Nigdy nie zawiera reklam. Aby je wysłać, nasz serwer używa: czasu, w którym aplikacja ostatnio się z
+      nim zsynchronizowała, na dowolnym z Twoich urządzeń; tokenu push Twojego telefonu wraz z przechowywanymi przy nim
+      językiem, strefą czasową i ustawieniami powiadomień (<em>Udostępnianie i trening z innymi</em>, powyżej); oraz
+      zapisu, które przypomnienie zostało do Ciebie wysłane i kiedy, aby każde wysłać tylko raz. Przypomnienie dociera
+      przez Apple na iPhonie i przez Firebase Cloud Messaging na Androidzie (punkt 4). Dostajesz je tylko wtedy, gdy
+      telefon zezwala na powiadomienia, a opcja <em>Wysyłaj mi przypomnienia</em> w Ustawienia → Powiadomienia jest
+      włączona. Ta opcja jest wyłączona, dopóki jej nie włączysz. Możesz je tam w każdej chwili wyłączyć: <em>Po
+      dłuższej przerwie</em> wyłącza tylko to przypomnienie, a <em>Wysyłaj mi przypomnienia</em> – wszystkie
+      przypomnienia treningowe. Wysyłamy je na podstawie naszego <em>prawnie uzasadnionego interesu</em> (art. 6 ust. 1
+      lit. f), którym jest przypomnienie Ci o zaplanowanym treningu; w każdej chwili możesz wyrazić sprzeciw, wyłączając
+      je.</p>
 
     <h3>Mikrofon</h3>
     <p>Tam, gdzie aplikacja to oferuje, możesz zapisać serię, wypowiadając ją: dotykasz mikrofonu, a aplikacja słucha,
@@ -1200,6 +1266,9 @@
           <tr><td>Ważenia i pomiary</td>
             <td>Do ich usunięcia, wyłączenia opcji <em>Używaj moich pomiarów ciała</em> albo usunięcia konta.
               Informacja, co usunięto i z którego dnia, bez wartości: do usunięcia konta</td></tr>
+          <tr><td>Twoje zdjęcia postępów</td>
+            <td>Wyłącznie na Twoim telefonie: do ich usunięcia, wyłączenia opcji <em>Używaj moich pomiarów ciała</em>,
+              usunięcia konta w aplikacji na tym telefonie albo odinstalowania aplikacji</td></tr>
           <tr><td>Kredyty Trenera AI</td>
             <td>Do usunięcia konta. Kredyty, które wygasły, zostały wykorzystane lub cofnięte, są kasowane po 400 dniach
               od tej chwili; kupione i niewykorzystane kredyty nie wygasają.</td></tr>
@@ -1257,6 +1326,8 @@
           <tr><td>Tokeny push</td>
             <td>Do wylogowania, informacji usługi push, że token przestał działać, albo chwili, gdy poprosisz o usunięcie
               konta</td></tr>
+          <tr><td>Informacja, które przypomnienie po przerwie wysłał Ci nasz serwer i kiedy</td>
+            <td>30 dni albo do usunięcia konta</td></tr>
           <tr><td>To, co telefon przekazał trenerowi personalnemu</td>
             <td>Do zakończenia udostępniania, usunięcia z listy przez trenera personalnego albo chwili, gdy poprosisz
               o usunięcie konta</td></tr>
@@ -1272,8 +1343,9 @@
       przechowujemy, nie łączy tego numeru z Tobą.
       Skrót przechowywany na potrzeby próby Trenera AI pozostaje przez swoje dwanaście miesięcy, bez powiązania z żadnym
       kontem.
-      To, co jest zapisane na Twoim telefonie, pozostaje tam do
-      odinstalowania aplikacji. Treningi zapisane w aplikacji Zdrowie lub w Health Connect – przez aplikację lub za
+      To, co jest zapisane na Twoim telefonie, pozostaje tam do odinstalowania aplikacji, z wyjątkiem zdjęć postępów:
+      usunięcie konta w aplikacji od razu usuwa te, które są na tym telefonie. Treningi zapisane w aplikacji Zdrowie lub
+      w Health Connect – przez aplikację lub za
       pośrednictwem zegarka – aktywności zapisane przez zegarek Garmin w Garmin Connect oraz to, co opublikowano na
       Stravie, pozostają tam, dopóki ich tam nie usuniesz. Zobacz <a href="delete-account.html">Usuń swoje konto i
       dane</a>.</p>
@@ -1299,9 +1371,11 @@
       <li><strong>Google</strong> – <strong>Firebase Crashlytics</strong>, wyłącznie w aplikacji na Androida – który
         otrzymuje raporty awarii natywnego kodu aplikacji oraz identyfikator jej instalacji.</li>
       <li><strong>Google</strong> – <strong>Firebase Cloud Messaging</strong>, wyłącznie w aplikacji na Androida, tam gdzie
-        aplikacja oferuje powiadomienia od innych – który otrzymuje token push i dostarcza powiadomienie.</li>
+        aplikacja oferuje powiadomienia od innych lub przypomnienie po przerwie – który otrzymuje token push i dostarcza
+        powiadomienie.</li>
       <li><strong>Apple</strong> – <strong>Apple Push Notification service</strong>, na iPhonie, tam gdzie aplikacja
-        oferuje powiadomienia od innych – który otrzymuje token push i dostarcza powiadomienie.</li>
+        oferuje powiadomienia od innych lub przypomnienie po przerwie – który otrzymuje token push i dostarcza
+        powiadomienie.</li>
       <li><strong>Nasz dostawca usługi wysyłki e-maili</strong>, który wysyła opisane wyżej wiadomości.</li>
       <li><strong>Strava, Inc.</strong> (USA), jeśli ją połączysz: otrzymuje publikowane przez Ciebie treningi i
         przechowuje je na Twoim koncie Strava, jako administrator na podstawie własnej polityki prywatności.</li>
@@ -1428,6 +1502,19 @@
         entfernst – oder alle auf einmal, indem du <em>Meine Körperdaten verwenden</em> ausschaltest –, wird der
         Eintrag von deinen Geräten und von unserem Server gelöscht, der bis zur Löschung deines Kontos nur festhält,
         was entfernt wurde und für welchen Tag, nie den Wert, damit auch deine anderen Geräte ihn entfernen.</li>
+      <li><strong>Fortschrittsfotos.</strong> Wo die App es anbietet, kannst du unter Statistik → Körper Fotos von dir
+        aufbewahren und nebeneinander vergleichen, solange <em>Meine Körperdaten verwenden</em> eingeschaltet ist. Die
+        App speichert jedes Foto auf dem Smartphone, auf dem du es hinzugefügt hast, mit dem Tag, der Pose und der Woche
+        deines Plans, falls gerade einer lief, und nirgendwo sonst: Sie sendet das Foto nie an dein Konto, an unseren
+        Server, an den KI-Coach oder an irgendjemand anderen und lässt es in deinem Export und in den Backups deines
+        Smartphones aus. Deshalb erhalten wir deine Fortschrittsfotos nie und können sie nicht wiederherstellen, und auf
+        ein neues Smartphone ziehen sie nicht mit um. Die App speichert eine eigene Kopie: Ein Foto, das du aus der
+        Fotomediathek deines Smartphones auswählst, bleibt auch dort und kann in deren Backups enthalten sein. Du kannst
+        Fortschrittsfotos einzeln löschen; wenn du <em>Meine Körperdaten verwenden</em> ausschaltest, werden alle
+        gelöscht, auch auf deinen anderen Smartphones, sobald die App dort synchronisiert; und wenn du dein Konto in der
+        App löschst, werden die auf diesem Smartphone gelöscht. Sonst bleiben sie auf dem Smartphone, auch nach dem
+        Abmelden, bis du die App deinstallierst; wer sich dort mit einem anderen Konto anmeldet, bekommt sie in der App
+        nicht zu sehen.</li>
       <li><strong>Wie sich eine Übung angefühlt hat.</strong> In einem Plan mit Wochen, der die
         <em>Volumensteigerung</em> nutzt, kann die App nach einer Übung fragen, wie sie sich angefühlt hat: wenig oder
         starker Pump, noch Muskelkater vom letzten Mal, Gelenkschmerzen. Ob du antwortest, entscheidest du; du kannst
@@ -1780,7 +1867,8 @@
         Arten du eingeschaltet gelassen hast. Die Sprache dient dem Text der Benachrichtigung, die Zeitzone dazu,
         Benachrichtigungen nachts zurückzuhalten. Eine Benachrichtigung enthält einen Namen, einen festen Satz und die
         Stelle in der App, die sie öffnet, und keine Trainingsdaten. Sie erreicht dein Smartphone auf einem iPhone über
-        Apple und unter Android über Firebase Cloud Messaging (Abschnitt 4).</li>
+        Apple und unter Android über Firebase Cloud Messaging (Abschnitt 4).
+        Dasselbe Token wird für die Erinnerung nach einer Pause verwendet (<em>Benachrichtigungen</em>, unten).</li>
       <li><strong>Ein Trainer.</strong> Nur wenn du <em>Mit meinem Trainer teilen</em> wählst, übermittelt dein Smartphone
         deinem Trainer für jede Einheit, die du von den Workouts aus dem von ihm geschickten Plan beendest: ihr Datum und
         ihre Dauer, ihre Übungen (bei deinen eigenen Übungen ihren Namen), Art, Wiederholungen, Gewicht und gefühlte
@@ -1863,6 +1951,7 @@
         Wenn du einen Satz per Sprache einträgst, sagen sie, welche Art von Befehl es war und ob er verstanden wurde,
         nie, was du gesagt hast. Wenn du dein Gewicht oder deine Maße einträgst, sagen sie, dass du das getan hast und
         ob sie eingegeben oder aus Apple Health oder Health Connect gelesen wurden, nie einen Wert.
+        Wenn du ein Fortschrittsfoto hinzufügst, sagen sie, dass du das getan hast, nie etwas über das Foto.
         Sie enthalten nie deine Notizen, von dir
         eingegebene Namen oder deine Körperdaten. Wir verwenden sie, um WK Workouts zu verstehen und zu verbessern –
         unser <em>berechtigtes Interesse</em> (Art. 6 Abs. 1 lit. f DSGVO).</li>
@@ -1907,12 +1996,30 @@
     <h3>Benachrichtigungen</h3>
     <p>Erinnerungen – auch die vor dem Ende einer kostenlosen Testphase –, der Pausentimer und das laufende Workout auf
       deinem Sperrbildschirm sind Benachrichtigungen, die die App auf deinem Smartphone anzeigt, sofern dein Smartphone
-      es erlaubt; wir senden sie nicht von unserem Server. Deine Benachrichtigungseinstellungen sind Teil deiner
+      es erlaubt; wir senden sie nicht von unserem Server, mit Ausnahme der Erinnerung nach einer Pause (unten). Deine
+      Benachrichtigungseinstellungen sind Teil deiner
       Einstellungen.</p>
     <p>Wo die App sie anbietet, werden Benachrichtigungen von Menschen, mit denen du trainierst – ein Stupser, eine
       Reaktion, die Woche einer Gruppe, der Beitritt einer Person, die eines Trainers –, von unserem Server gesendet, wie
       oben unter <em>Teilen und Training mit anderen</em> beschrieben. Welche du erhältst, wählst du unter Einstellungen →
       Benachrichtigungen.</p>
+    <p><strong>Die Erinnerung nach einer Pause.</strong> Wo die App es anbietet, sendet dir unser Server eine
+      Erinnerung, wenn du in der App ein Workout abgeschlossen hast und die App danach eine Weile nicht verwendest:
+      einmal, 8 bis 21 Tage nachdem du sie zuletzt verwendet hast, und, falls diese gesendet wurde, noch einmal, 22 bis
+      35 Tage danach. Dann sendet er nichts mehr, bis du die App wieder verwendest. Die Erinnerung kommt nach 18:00 Uhr
+      und nie zwischen 21:00 und 8:00 Uhr, in der Zeitzone deines Smartphones. Sie enthält einen festen Satz und die
+      Stelle in der App, die sie öffnet, und keine Trainingsdaten. Sie enthält nie Werbung. Um sie zu senden, verwendet
+      unser Server den Zeitpunkt, zu dem die App zuletzt mit ihm synchronisiert hat, auf irgendeinem deiner Geräte; das
+      Push-Token deines Smartphones mit der Sprache, der Zeitzone und den Benachrichtigungseinstellungen, die dazu
+      gespeichert sind (<em>Teilen und Training mit anderen</em>, oben); und einen Eintrag darüber, welche Erinnerung er
+      dir wann gesendet hat, damit jede nur einmal gesendet wird. Sie erreicht dein Smartphone auf einem iPhone über
+      Apple und unter Android über Firebase Cloud Messaging (Abschnitt 4). Du erhältst sie nur, solange dein Smartphone
+      Benachrichtigungen erlaubt und <em>Erinnerungen erhalten</em> unter Einstellungen → Benachrichtigungen
+      eingeschaltet ist. Dieser Schalter ist aus, bis du ihn einschaltest. Du kannst sie dort jederzeit ausschalten:
+      <em>Nach einer längeren Pause</em> schaltet nur diese Erinnerung aus, <em>Erinnerungen erhalten</em> alle deine
+      Trainingserinnerungen. Wir senden sie auf Grundlage unseres <em>berechtigten Interesses</em> (Art. 6 Abs. 1 lit. f
+      DSGVO), dich an dein geplantes Training zu erinnern; du kannst jederzeit widersprechen, indem du sie
+      ausschaltest.</p>
 
     <h3>Das Mikrofon</h3>
     <p>Wo die App es anbietet, kannst du einen Satz eintragen, indem du ihn sagst: Du tippst auf das Mikrofon, und die
@@ -1940,6 +2047,9 @@
           <tr><td>Deine Wägungen und Maße</td>
             <td>Bis du sie entfernst, <em>Meine Körperdaten verwenden</em> ausschaltest oder dein Konto gelöscht wird.
               Was entfernt wurde und für welchen Tag, ohne den Wert: bis zur Löschung deines Kontos</td></tr>
+          <tr><td>Deine Fortschrittsfotos</td>
+            <td>Nur auf deinem Smartphone: bis du sie löschst, <em>Meine Körperdaten verwenden</em> ausschaltest, dein
+              Konto in der App auf diesem Smartphone löschst oder die App deinstallierst</td></tr>
           <tr><td>Deine Credits für den KI-Coach</td>
             <td>Bis zur Löschung deines Kontos. Abgelaufene, aufgebrauchte oder zurückgenommene Credits werden 400 Tage
               danach gelöscht; Credits, die du gekauft und nicht genutzt hast, verfallen nie.</td></tr>
@@ -2000,6 +2110,8 @@
           <tr><td>Push-Tokens</td>
             <td>Bis du dich abmeldest, der Push-Dienst mitteilt, dass das Token nicht mehr funktioniert, oder du die
               Löschung deines Kontos beantragst</td></tr>
+          <tr><td>Welche Erinnerung nach einer Pause unser Server dir gesendet hat und wann</td>
+            <td>30 Tage oder bis zur Löschung deines Kontos</td></tr>
           <tr><td>Was dein Smartphone einem Trainer übermittelt hat</td>
             <td>Bis du das Teilen beendest, der Trainer dich entfernt oder du die Löschung deines Kontos beantragst</td></tr>
           <tr><td>Backups unserer Datenbank</td><td>Bis zu 15 Tage</td></tr>
@@ -2015,8 +2127,9 @@
       anderes, was wir speichern, diese Nummer mit dir.
       Der für einen Test des KI-Coachs gespeicherte Hashwert bleibt für seine zwölf Monate erhalten, mit keinem Konto
       verknüpft.
-      Was auf deinem Smartphone gespeichert ist, bleibt dort, bis du
-      die App deinstallierst. Workouts, die von der App oder über deine Watch in Apple Health oder Health Connect
+      Was auf deinem Smartphone gespeichert ist, bleibt dort, bis du die App deinstallierst, mit Ausnahme deiner
+      Fortschrittsfotos: Wenn du dein Konto in der App löschst, werden die auf diesem Smartphone sofort gelöscht.
+      Workouts, die von der App oder über deine Watch in Apple Health oder Health Connect
       gespeichert wurden, die Aktivitäten, die eine Garmin-Watch in Garmin Connect gespeichert hat, und was auf Strava
       gepostet wurde, bleiben dort, bis du sie dort löschst. Siehe <a href="delete-account.html">Dein Konto und deine
       Daten löschen</a>.</p>
@@ -2042,9 +2155,11 @@
       <li><strong>Google</strong> – <strong>Firebase Crashlytics</strong>, nur in der Android-App –, das Absturzberichte
         des nativen Codes der App und eine Kennung der Installation der App erhält.</li>
       <li><strong>Google</strong> – <strong>Firebase Cloud Messaging</strong>, nur in der Android-App, wo die App
-        Benachrichtigungen von anderen anbietet –, das das Push-Token erhält und die Benachrichtigung zustellt.</li>
+        Benachrichtigungen von anderen oder die Erinnerung nach einer Pause anbietet –, das das Push-Token erhält und
+        die Benachrichtigung zustellt.</li>
       <li><strong>Apple</strong> – <strong>Apple Push Notification service</strong>, auf einem iPhone, wo die App
-        Benachrichtigungen von anderen anbietet –, der das Push-Token erhält und die Benachrichtigung zustellt.</li>
+        Benachrichtigungen von anderen oder die Erinnerung nach einer Pause anbietet –, der das Push-Token erhält und
+        die Benachrichtigung zustellt.</li>
       <li><strong>Unser E-Mail-Versanddienstleister</strong>, der die oben beschriebenen E-Mails versendet.</li>
       <li><strong>Strava, Inc.</strong> (USA), wenn du es verbindest: Es erhält die Workouts, die du postest, und
         speichert sie in deinem Strava-Konto, als Verantwortlicher nach seiner eigenen Datenschutzrichtlinie.</li>
@@ -2172,6 +2287,18 @@
         desactivar <em>Usar mis datos corporales</em> –, se elimina de tus dispositivos y de nuestro servidor, que
         conserva solo qué se eliminó y de qué día, nunca su valor, hasta que se elimine tu cuenta, para que tus otros
         dispositivos también lo eliminen.</li>
+      <li><strong>Fotos de progreso.</strong> Cuando la app lo ofrece, puedes guardar fotos tuyas en Progreso → Cuerpo y
+        compararlas lado a lado, mientras <em>Usar mis datos corporales</em> esté activado. La app guarda cada foto en
+        el teléfono en el que la agregaste, con su día, su pose y la semana de tu plan, si seguías uno, y en ningún otro
+        lugar: nunca envía la foto a tu cuenta, a nuestro servidor, al Entrenador IA ni a nadie más, y la deja fuera de
+        tu exportación y de las copias de seguridad de tu teléfono. Por eso nunca recibimos tus fotos de progreso ni
+        podemos recuperarlas, y no pasan a un teléfono nuevo. La app guarda una copia propia: una foto que eliges de la
+        galería de tu teléfono también permanece allí y puede estar en las copias de seguridad de la galería. Puedes
+        eliminar las fotos de progreso una por una; al desactivar <em>Usar mis datos corporales</em> se eliminan todas,
+        también en tus otros teléfonos cuando la app se sincronice en ellos; y al eliminar tu cuenta en la app se
+        eliminan las que están en ese teléfono. En los demás casos permanecen en el teléfono, incluso después de cerrar
+        sesión, hasta que desinstales la app; la app no se las muestra a nadie que inicie sesión allí con otra
+        cuenta.</li>
       <li><strong>Cómo se sintió un ejercicio.</strong> En un plan por semanas que usa <em>Rampa de volumen</em>, la app
         puede preguntarte después de un ejercicio cómo se sintió: poco o gran bombeo, músculos aún adoloridos desde la
         última vez, dolor articular. Tú decides si respondes; puedes simplemente cerrar la pregunta. Lo que eliges se
@@ -2504,7 +2631,8 @@
         tipos dejaste activados. El idioma sirve para el texto de la notificación, y la zona horaria, para retener las
         notificaciones durante la noche. Una notificación contiene un nombre, una frase fija y el lugar de la app que
         abre, y ningún dato de entrenamiento. Llega a tu teléfono a través de Apple en un iPhone y a través de Firebase
-        Cloud Messaging en Android (sección 4).</li>
+        Cloud Messaging en Android (sección 4).
+        El mismo token se usa para el recordatorio después de una pausa (<em>Notificaciones</em>, más abajo).</li>
       <li><strong>Un entrenador personal.</strong> Solo si eliges <em>Compartir con mi entrenador personal</em>, tu
         teléfono le comunica a tu entrenador personal, por cada sesión que terminas de los entrenamientos del plan que te
         envió: su fecha y duración, sus ejercicios (en el caso de tus propios ejercicios, su nombre), el tipo, las
@@ -2583,6 +2711,7 @@
         Si registras una serie con la voz, indican qué tipo de comando fue y si se entendió, nunca lo que dijiste. Si
         registras tu peso o tus medidas, indican que lo hiciste y si se escribieron o se leyeron de Salud o de Health
         Connect, nunca un valor.
+        Si agregas una foto de progreso, indican que lo hiciste, nunca nada sobre la foto.
         Nunca contienen tus notas, los nombres que escribiste ni tus datos corporales. Los usamos para
         entender y mejorar WK Workouts – nuestro <em>interés legítimo</em> (artículo 6.1.f) del RGPD).</li>
       <li><strong>Reportes de fallos.</strong> Cuando la app falla, nos envía información sobre lo que salió mal: el
@@ -2626,12 +2755,29 @@
     <h3>Notificaciones</h3>
     <p>Los recordatorios – incluido el que llega antes de que termine una prueba gratuita –, el temporizador de descanso
       y el entrenamiento en curso en tu pantalla bloqueada son notificaciones que la app muestra en tu teléfono, con el
-      permiso de tu teléfono; no las enviamos desde nuestro servidor. Tus preferencias de notificaciones forman parte de
+      permiso de tu teléfono; no las enviamos desde nuestro servidor, excepto el recordatorio después de una pausa (más
+      abajo). Tus preferencias de notificaciones forman parte de
       tu configuración.</p>
     <p>Cuando la app las ofrece, las notificaciones de las personas con quienes entrenas – un empujoncito, una reacción,
       la semana de un grupo, alguien que se une, las de un entrenador personal – se envían desde nuestro servidor, como
       describe <em>Compartir y entrenar con otras personas</em> más arriba. Eliges cuáles recibes en Configuración →
       Notificaciones.</p>
+    <p><strong>El recordatorio después de una pausa.</strong> Cuando la app lo ofrece, nuestro servidor te envía un
+      recordatorio si terminaste un entrenamiento en la app y luego no la usas por un tiempo: una vez, entre 8 y 21 días
+      después de la última vez que la usaste, y, si ese se envió, una vez más, entre 22 y 35 días después. Luego no
+      envía nada más hasta que vuelvas a usar la app. El recordatorio llega después de las 18:00, y nunca entre las
+      21:00 y las 8:00, en la zona horaria de tu teléfono. Contiene una frase fija y el lugar de la app que abre, y
+      ningún dato de entrenamiento. Nunca contiene publicidad. Para enviarlo, nuestro servidor usa el momento en que la
+      app se sincronizó con él por última vez, en cualquiera de tus dispositivos; el token de notificaciones push de tu
+      teléfono, con el idioma, la zona horaria y las preferencias de notificaciones que se conservan con él
+      (<em>Compartir y entrenar con otras personas</em>, más arriba); y un registro de qué recordatorio te envió y
+      cuándo, para que cada uno se envíe una sola vez. Llega a tu teléfono a través de Apple en un iPhone y a través de
+      Firebase Cloud Messaging en Android (sección 4). Lo recibes solo mientras tu teléfono permita notificaciones y
+      <em>Enviarme recordatorios</em> esté activado en Configuración → Notificaciones. Esa opción está desactivada hasta
+      que la actives. Puedes desactivarlo allí en cualquier momento: <em>Después de una pausa</em> desactiva solo este
+      recordatorio, y <em>Enviarme recordatorios</em>, todos tus recordatorios de entrenamiento. Lo enviamos sobre la
+      base de nuestro <em>interés legítimo</em> (artículo 6.1.f) del RGPD) en recordarte el entrenamiento que
+      planificaste; puedes oponerte en cualquier momento desactivándolo.</p>
 
     <h3>El micrófono</h3>
     <p>Cuando la app lo ofrece, puedes registrar una serie diciéndola: tocas el micrófono y la app escucha hasta que
@@ -2658,6 +2804,9 @@
           <tr><td>Tus pesajes y medidas</td>
             <td>Hasta que los elimines, desactives <em>Usar mis datos corporales</em> o se elimine tu cuenta. Qué se
               eliminó y de qué día, sin su valor: hasta que se elimine tu cuenta</td></tr>
+          <tr><td>Tus fotos de progreso</td>
+            <td>Solo en tu teléfono: hasta que las elimines, desactives <em>Usar mis datos corporales</em>, elimines tu
+              cuenta en la app en ese teléfono o desinstales la app</td></tr>
           <tr><td>Tus créditos del Entrenador IA</td>
             <td>Hasta que se elimine tu cuenta. Los créditos que vencieron, se agotaron o se retiraron se borran 400 días
               después; los créditos que compraste y no usaste nunca vencen.</td></tr>
@@ -2717,6 +2866,8 @@
           <tr><td>Tokens de notificaciones push</td>
             <td>Hasta que cierres sesión, el servicio de notificaciones push indique que el token ya no funciona o
               solicites eliminar tu cuenta</td></tr>
+          <tr><td>Qué recordatorio después de una pausa te envió nuestro servidor y cuándo</td>
+            <td>30 días, o hasta que se elimine tu cuenta</td></tr>
           <tr><td>Lo que tu teléfono le comunicó a un entrenador personal</td>
             <td>Hasta que dejes de compartir, el entrenador personal te quite o solicites eliminar tu cuenta</td></tr>
           <tr><td>Copias de seguridad de nuestra base de datos</td><td>Hasta 15 días</td></tr>
@@ -2731,8 +2882,9 @@
       transacción –; una vez eliminada la cuenta, nada más de lo que conservamos vincula ese número contigo.
       El hash que se conserva por una prueba del Entrenador IA permanece durante sus doce meses, sin estar vinculado a
       ninguna cuenta.
-      Lo que está
-      guardado en tu teléfono permanece allí hasta que desinstales la app. Los entrenamientos guardados en Salud o en
+      Lo que está guardado en tu teléfono permanece allí hasta que desinstales la app, excepto tus fotos de progreso: al
+      eliminar tu cuenta en la app se eliminan de inmediato las que están en ese teléfono. Los entrenamientos guardados
+      en Salud o en
       Health Connect, por la app o a través de tu reloj, las actividades que un reloj Garmin guardó en Garmin Connect y
       lo que se publicó en Strava permanecen allí hasta que los elimines allí. Consulta <a
       href="delete-account.html">Eliminar tu cuenta y tus datos</a>.</p>
@@ -2759,10 +2911,12 @@
       <li><strong>Google</strong> – <strong>Firebase Crashlytics</strong>, solo en la app para Android –, que recibe
         los reportes de fallos del código nativo de la app y un identificador de la instalación de la app.</li>
       <li><strong>Google</strong> – <strong>Firebase Cloud Messaging</strong>, solo en la app para Android y cuando la app
-        ofrece notificaciones de otras personas –, que recibe el token de notificaciones push y entrega la
+        ofrece notificaciones de otras personas o el recordatorio después de una pausa –, que recibe el token de
+        notificaciones push y entrega la
         notificación.</li>
       <li><strong>Apple</strong> – <strong>Apple Push Notification service</strong>, en un iPhone, cuando la app ofrece
-        notificaciones de otras personas –, que recibe el token de notificaciones push y entrega la notificación.</li>
+        notificaciones de otras personas o el recordatorio después de una pausa –, que recibe el token de notificaciones
+        push y entrega la notificación.</li>
       <li><strong>Nuestro proveedor de envío de correo electrónico</strong>, que envía los correos descritos arriba.</li>
       <li><strong>Strava, Inc.</strong> (EE. UU.), si lo conectas: recibe los entrenamientos que publicas y los conserva
         en tu cuenta de Strava, como responsable del tratamiento conforme a su propia política de privacidad.</li>
@@ -2893,6 +3047,19 @@
         supprimée de tes appareils et de notre serveur, qui ne conserve, jusqu’à la suppression de ton compte, que ce
         qui a été supprimé et pour quel jour, jamais sa valeur, afin que tes autres appareils la suppriment
         aussi.</li>
+      <li><strong>Photos de progression.</strong> Là où l’application le propose, tu peux garder des photos de toi dans
+        Progrès → Corps et les comparer côte à côte, tant que <em>Utiliser mes mesures corporelles</em> est activé.
+        L’application conserve chaque photo sur le téléphone où tu l’as ajoutée, avec son jour, sa pose et la semaine de
+        ton plan, si tu en suivais un, et nulle part ailleurs : elle n’envoie jamais la photo à ton compte, à notre
+        serveur, au Coach IA ni à qui que ce soit d’autre, et l’exclut de ton export et des sauvegardes de ton
+        téléphone. Nous ne recevons donc jamais tes photos de progression et ne pouvons pas les restaurer, et elles ne
+        passent pas sur un nouveau téléphone. L’application garde sa propre copie : une photo que tu choisis dans la
+        photothèque de ton téléphone y reste aussi, et peut figurer dans les sauvegardes de cette photothèque. Tu peux
+        supprimer les photos de progression une par une ; désactiver <em>Utiliser mes mesures corporelles</em> les
+        supprime toutes, y compris sur tes autres téléphones dès que l’application s’y synchronise ; et supprimer ton
+        compte dans l’application supprime celles qui sont sur ce téléphone. Sinon, elles restent sur le téléphone, même
+        après une déconnexion, jusqu’à ce que tu désinstalles l’application ; l’application ne les montre pas à une
+        personne qui s’y connecte avec un autre compte.</li>
       <li><strong>Tes sensations sur un exercice.</strong> Dans un plan sur plusieurs semaines qui utilise la <em>Montée
         en volume</em>, l’application peut te demander après un exercice quelles étaient tes sensations : peu de
         congestion ou une super congestion, encore des courbatures de la dernière fois, des articulations douloureuses.
@@ -3254,7 +3421,8 @@
         de notifications que tu as laissés activés. La langue sert à rédiger la notification, et le fuseau horaire à
         retenir les notifications pendant la nuit. Une notification contient un nom, une phrase fixe et l’endroit de
         l’application qu’elle ouvre, et aucune donnée d’entraînement. Elle parvient à ton téléphone par l’intermédiaire
-        d’Apple sur un iPhone et de Firebase Cloud Messaging sur Android (section 4).</li>
+        d’Apple sur un iPhone et de Firebase Cloud Messaging sur Android (section 4).
+        Le même jeton sert au rappel après une pause (<em>Notifications</em>, ci-dessous).</li>
       <li><strong>Un entraîneur personnel.</strong> Uniquement si tu choisis <em>Partager avec mon entraîneur</em>, ton
         téléphone transmet à ton entraîneur personnel, pour chaque séance que tu termines parmi les entraînements du plan
         qu’il t’a envoyé : sa date et sa durée, ses exercices (pour tes exercices personnalisés, leur nom), pour chaque
@@ -3339,6 +3507,7 @@
         Si tu saisis une série à la voix, ils indiquent de quel type de commande il s’agissait et si elle a été comprise,
         jamais ce que tu as dit. Si tu enregistres ton poids ou tes mensurations, ils indiquent que tu l’as fait et
         s’ils ont été saisis ou lus dans Santé ou dans Health Connect, jamais une valeur.
+        Si tu ajoutes une photo de progression, ils indiquent que tu l’as fait, jamais rien sur la photo.
         Ils ne contiennent jamais tes notes, les noms que tu as
         saisis ni tes mesures corporelles. Nous les utilisons pour comprendre et améliorer WK Workouts – notre
         <em>intérêt légitime</em> (article 6, paragraphe 1, point f), du RGPD).</li>
@@ -3383,12 +3552,30 @@
     <h3>Notifications</h3>
     <p>Les rappels – y compris celui qui précède la fin d’un essai gratuit –, le minuteur de repos et l’entraînement en
       cours sur ton écran verrouillé sont des notifications que l’application affiche sur ton téléphone, avec
-      l’autorisation de ton téléphone ; nous ne les envoyons pas depuis notre serveur. Tes choix de notifications font
+      l’autorisation de ton téléphone ; nous ne les envoyons pas depuis notre serveur, sauf le rappel après une pause
+      (ci-dessous). Tes choix de notifications font
       partie de tes paramètres.</p>
     <p>Là où l’application les propose, les notifications des personnes avec qui tu t’entraînes (une relance, une
       réaction, la semaine d’un groupe, l’arrivée de quelqu’un, celles d’un entraîneur personnel) sont envoyées depuis
       notre serveur, comme le décrit <em>Partage et entraînement avec d’autres personnes</em> ci-dessus. Tu choisis
       celles que tu reçois dans Paramètres → Notifications.</p>
+    <p><strong>Le rappel après une pause.</strong> Là où l’application le propose, notre serveur t’envoie un rappel si
+      tu as terminé un entraînement dans l’application et que tu ne l’utilises plus pendant un certain temps : une fois,
+      entre 8 et 21 jours après ta dernière utilisation, et, si celui-ci a été envoyé, une fois encore, entre 22 et 35
+      jours après. Ensuite, il n’envoie plus rien jusqu’à ce que tu utilises de nouveau l’application. Le rappel arrive
+      après 18 h, et jamais entre 21 h et 8 h, dans le fuseau horaire de ton téléphone. Il contient une phrase fixe et
+      l’endroit de l’application qu’il ouvre, et aucune donnée d’entraînement. Il ne contient jamais de publicité. Pour
+      l’envoyer, notre serveur utilise le moment où l’application s’est synchronisée avec lui pour la dernière fois, sur
+      n’importe lequel de tes appareils ; le jeton push de ton téléphone, avec la langue, le fuseau horaire et les choix
+      de notifications conservés avec lui (<em>Partage et entraînement avec d’autres personnes</em>, ci-dessus) ; et une
+      trace du rappel qu’il t’a envoyé et de sa date, afin que chacun ne soit envoyé qu’une fois. Il parvient à ton
+      téléphone par l’intermédiaire d’Apple sur un iPhone et de Firebase Cloud Messaging sur Android (section 4). Tu ne
+      le reçois que tant que ton téléphone autorise les notifications et que <em>M’envoyer des rappels</em> est activé
+      dans Paramètres → Notifications. Cette option est désactivée tant que tu ne l’actives pas. Tu peux le désactiver à
+      cet endroit à tout moment : <em>Après une pause</em> désactive ce seul rappel, et <em>M’envoyer des rappels</em>,
+      tous tes rappels d’entraînement. Nous l’envoyons sur la base de notre <em>intérêt légitime</em> (article 6,
+      paragraphe 1, point f), du RGPD) à te rappeler l’entraînement que tu as planifié ; tu peux t’y opposer à tout
+      moment en le désactivant.</p>
 
     <h3>Le micro</h3>
     <p>Là où l’application le propose, tu peux saisir une série en la disant : tu touches le micro, et l’application
@@ -3418,6 +3605,10 @@
             <td>Jusqu’à ce que tu les supprimes, désactives <em>Utiliser mes mesures corporelles</em> ou que ton
               compte soit supprimé. Ce qui a été supprimé et pour quel jour, sans la valeur : jusqu’à la suppression
               de ton compte</td></tr>
+          <tr><td>Tes photos de progression</td>
+            <td>Sur ton téléphone uniquement : jusqu’à ce que tu les supprimes, désactives <em>Utiliser mes mesures
+              corporelles</em>, supprimes ton compte dans l’application sur ce téléphone ou désinstalles
+              l’application</td></tr>
           <tr><td>Tes crédits du Coach IA</td>
             <td>Jusqu’à la suppression de ton compte. Les crédits expirés, épuisés ou repris sont effacés 400 jours
               après ; les crédits que tu as achetés et pas encore utilisés n’expirent jamais.</td></tr>
@@ -3485,6 +3676,8 @@
           <tr><td>Jetons push</td>
             <td>Jusqu’à ce que tu te déconnectes, que le service push indique que le jeton ne fonctionne plus, ou que tu
               demandes la suppression de ton compte</td></tr>
+          <tr><td>Quel rappel après une pause notre serveur t’a envoyé, et quand</td>
+            <td>30 jours, ou jusqu’à la suppression de ton compte</td></tr>
           <tr><td>Ce que ton téléphone a transmis à un entraîneur personnel</td>
             <td>Jusqu’à ce que tu arrêtes le partage, que l’entraîneur personnel te retire ou que tu demandes la suppression
               de ton compte</td></tr>
@@ -3501,8 +3694,9 @@
       rien de ce que nous conservons ne relie ce numéro à toi.
       Le hachage conservé pour un essai découverte du Coach IA reste en place pendant ses douze mois, sans lien avec
       aucun compte.
-      Ce qui est stocké sur ton téléphone y reste jusqu’à ce
-      que tu désinstalles l’application. Les entraînements enregistrés dans Santé ou dans Health Connect, par
+      Ce qui est stocké sur ton téléphone y reste jusqu’à ce que tu désinstalles l’application, sauf tes photos de
+      progression : supprimer ton compte dans l’application supprime immédiatement celles qui sont sur ce téléphone. Les
+      entraînements enregistrés dans Santé ou dans Health Connect, par
       l’application ou par l’intermédiaire de ta montre, les activités qu’une montre Garmin a enregistrées dans Garmin
       Connect et ce qui a été publié sur Strava y restent jusqu’à ce que tu les y supprimes. Voir <a
       href="delete-account.html">Supprimer ton compte et tes données</a>.</p>
@@ -3530,9 +3724,11 @@
       <li><strong>Google</strong> – <strong>Firebase Crashlytics</strong>, dans l’application Android uniquement –, qui
         reçoit les rapports de plantage du code natif de l’application et un identifiant de son installation.</li>
       <li><strong>Google</strong> (<strong>Firebase Cloud Messaging</strong>, dans l’application Android uniquement, là où
-        l’application propose les notifications d’autres personnes), qui reçoit le jeton push et remet la notification.</li>
+        l’application propose les notifications d’autres personnes ou le rappel après une pause), qui reçoit le jeton
+        push et remet la notification.</li>
       <li><strong>Apple</strong> (<strong>Apple Push Notification service</strong>, sur un iPhone, là où l’application
-        propose les notifications d’autres personnes), qui reçoit le jeton push et remet la notification.</li>
+        propose les notifications d’autres personnes ou le rappel après une pause), qui reçoit le jeton push et remet la
+        notification.</li>
       <li><strong>Notre prestataire d’envoi d’e-mails</strong>, qui envoie les e-mails décrits ci-dessus.</li>
       <li><strong>Strava, Inc.</strong> (États-Unis), si tu le connectes : il reçoit les entraînements que tu publies et
         les conserve dans ton compte Strava, en tant que responsable du traitement selon sa propre politique de
@@ -3664,6 +3860,17 @@
         eliminata dai tuoi dispositivi e dal nostro server, che fino all’eliminazione del tuo account conserva solo
         cosa è stato eliminato e di quale giorno, mai il suo valore, così che anche gli altri tuoi dispositivi la
         eliminino.</li>
+      <li><strong>Foto dei progressi.</strong> Dove l’app lo offre, puoi conservare in Progressi → Corpo le tue foto e
+        confrontarle fianco a fianco, finché <em>Usa le mie misure corporee</em> è attivo. L’app conserva ogni foto sul
+        telefono su cui l’hai aggiunta, con il giorno, la posa e la settimana del tuo piano, se ne seguivi uno, e da
+        nessun’altra parte: non invia mai la foto al tuo account, al nostro server, al Coach AI né a nessun altro, e la
+        esclude dalla tua esportazione e dai backup del tuo telefono. Perciò non riceviamo mai le tue foto dei progressi
+        e non possiamo recuperarle, e non passano a un telefono nuovo. L’app conserva una copia propria: una foto che
+        scegli dalla libreria foto del tuo telefono resta anche lì, e può trovarsi nei backup di quella libreria. Puoi
+        eliminare le foto dei progressi una per una; disattivare <em>Usa le mie misure corporee</em> le elimina tutte,
+        anche sugli altri tuoi telefoni quando l’app vi si sincronizza; ed eliminare il tuo account nell’app elimina
+        quelle su quel telefono. Negli altri casi restano sul telefono, anche dopo l’uscita dall’account, finché non
+        disinstalli l’app; l’app non le mostra a chi vi accede con un altro account.</li>
       <li><strong>Le sensazioni su un esercizio.</strong> In un piano a settimane che usa l’<em>Aumento del volume</em>,
         l’app può chiederti dopo un esercizio che sensazioni hai avuto: poco o ottimo pump, muscoli ancora indolenziti
         dall’ultima volta, articolazioni doloranti. Sei tu a scegliere se rispondere; puoi semplicemente chiudere la
@@ -4003,7 +4210,8 @@
         tipi hai lasciato attivi. La lingua serve per le parole della notifica, e il fuso orario per trattenere le
         notifiche durante la notte. Una notifica contiene un nome, una frase fissa e il punto dell’app che apre, e nessun
         dato di allenamento. Raggiunge il tuo telefono tramite Apple su un iPhone e tramite Firebase Cloud Messaging su
-        Android (sezione 4).</li>
+        Android (sezione 4).
+        Lo stesso token serve per il promemoria dopo una pausa (<em>Notifiche</em>, più sotto).</li>
       <li><strong>Un personal trainer.</strong> Solo se scegli <em>Condividi con il mio personal trainer</em>, il tuo
         telefono comunica al tuo personal trainer, per ogni sessione che termini degli allenamenti del piano che ti ha
         inviato: la data e la durata, gli esercizi (per i tuoi esercizi, il loro nome), per ogni serie il tipo, le
@@ -4084,6 +4292,7 @@
         Se inserisci una serie a voce, indicano che tipo di comando era e se è stato capito, mai cosa hai detto. Se
         registri il tuo peso o le tue misure, indicano che l’hai fatto e se sono stati digitati o letti da Salute o da
         Health Connect, mai un valore.
+        Se aggiungi una foto dei progressi, indicano che l’hai fatto, mai nulla sulla foto.
         Non
         contengono mai le tue note, i nomi che hai digitato né le tue misure corporee. Li usiamo per capire e migliorare
         WK Workouts – il nostro <em>legittimo interesse</em> (art. 6, par. 1, lett. f), GDPR).</li>
@@ -4126,10 +4335,26 @@
     <h3>Notifiche</h3>
     <p>I promemoria – compreso quello che precede la fine di una prova gratuita –, il timer di recupero e l’allenamento in
       corso sulla schermata di blocco sono notifiche che l’app mostra sul tuo telefono, con l’autorizzazione del
-      telefono; non le inviamo dal nostro server. Le tue scelte sulle notifiche fanno parte delle tue impostazioni.</p>
+      telefono; non le inviamo dal nostro server, tranne il promemoria dopo una pausa (più sotto). Le tue scelte sulle
+      notifiche fanno parte delle tue impostazioni.</p>
     <p>Dove l’app le offre, le notifiche delle persone con cui ti alleni – un sollecito, una reazione, la settimana di un
       gruppo, qualcuno che si unisce, quelle di un personal trainer – vengono inviate dal nostro server, come descritto
       sopra in <em>Condivisione e allenamento con altre persone</em>. Scegli quali ricevere in Impostazioni → Notifiche.</p>
+    <p><strong>Il promemoria dopo una pausa.</strong> Dove l’app lo offre, il nostro server ti invia un promemoria se
+      hai completato un allenamento nell’app e poi non la usi per un po’: una volta, tra 8 e 21 giorni dopo l’ultima
+      volta che l’hai usata, e, se quello è stato inviato, un’altra volta, tra 22 e 35 giorni dopo. Poi non invia più
+      nulla finché non usi di nuovo l’app. Il promemoria arriva dopo le 18:00, e mai tra le 21:00 e le 8:00, nel fuso
+      orario del tuo telefono. Contiene una frase fissa e il punto dell’app che apre, e nessun dato di allenamento. Non
+      contiene mai pubblicità. Per inviarlo, il nostro server usa il momento in cui l’app si è sincronizzata con esso
+      l’ultima volta, su uno qualsiasi dei tuoi dispositivi; il token push del tuo telefono, con la lingua, il fuso
+      orario e le scelte sulle notifiche conservati insieme a esso (<em>Condivisione e allenamento con altre
+      persone</em>, sopra); e un’annotazione di quale promemoria ti ha inviato e quando, così che ciascuno sia inviato
+      una sola volta. Raggiunge il tuo telefono tramite Apple su un iPhone e tramite Firebase Cloud Messaging su Android
+      (sezione 4). Lo ricevi solo finché il tuo telefono consente le notifiche e <em>Inviami promemoria</em> è attivo in
+      Impostazioni → Notifiche. Questa opzione è disattivata finché non la attivi. Puoi disattivarlo lì in qualsiasi
+      momento: <em>Dopo una pausa</em> disattiva solo questo promemoria, e <em>Inviami promemoria</em> tutti i tuoi
+      promemoria di allenamento. Lo inviamo sulla base del nostro <em>legittimo interesse</em> (art. 6, par. 1, lett.
+      f), GDPR) a ricordarti l’allenamento che hai pianificato; puoi opporti in qualsiasi momento disattivandolo.</p>
 
     <h3>Il microfono</h3>
     <p>Dove l’app lo offre, puoi inserire una serie dicendola: tocchi il microfono e l’app ascolta finché smetti di
@@ -4157,6 +4382,9 @@
             <td>Finché non le elimini, non disattivi <em>Usa le mie misure corporee</em> o il tuo account non viene
               eliminato. Cosa è stato eliminato e di quale giorno, senza il valore: fino all’eliminazione del tuo
               account</td></tr>
+          <tr><td>Le tue foto dei progressi</td>
+            <td>Solo sul tuo telefono: finché non le elimini, non disattivi <em>Usa le mie misure corporee</em>, non
+              elimini il tuo account nell’app su quel telefono o non disinstalli l’app</td></tr>
           <tr><td>I tuoi crediti del Coach AI</td>
             <td>Fino all’eliminazione del tuo account. I crediti scaduti, esauriti o revocati vengono cancellati 400 giorni
               dopo; i crediti che hai acquistato e non hai usato non scadono mai.</td></tr>
@@ -4221,6 +4449,8 @@
           <tr><td>Token push</td>
             <td>Finché non esci dall’account, il servizio push non indica che il token non funziona più o non chiedi di
               eliminare il tuo account</td></tr>
+          <tr><td>Quale promemoria dopo una pausa ti ha inviato il nostro server, e quando</td>
+            <td>30 giorni, o fino all’eliminazione del tuo account</td></tr>
           <tr><td>Ciò che il tuo telefono ha comunicato a un personal trainer</td>
             <td>Finché non interrompi la condivisione, il personal trainer non ti rimuove o non chiedi di eliminare il tuo
               account</td></tr>
@@ -4236,8 +4466,9 @@
       abbiamo riletto dagli store, con i relativi identificativi di transazione; una volta eliminato l’account,
       nient’altro di ciò che conserviamo collega quel numero a te.
       L’hash conservato per una prova del Coach AI resta per i suoi dodici mesi, non collegato ad alcun account.
-      Ciò che è memorizzato sul tuo telefono vi rimane
-      finché non disinstalli l’app. Gli allenamenti salvati in Salute o in Health Connect, dall’app o tramite il tuo
+      Ciò che è memorizzato sul tuo telefono vi rimane finché non disinstalli l’app, tranne le tue foto dei progressi:
+      eliminare il tuo account nell’app elimina subito quelle su quel telefono. Gli allenamenti salvati in Salute o in
+      Health Connect, dall’app o tramite il tuo
       orologio, le attività che un orologio Garmin ha salvato in Garmin Connect e ciò che è stato pubblicato su Strava
       vi rimangono finché non li elimini lì. Vedi <a href="delete-account.html">Elimina il tuo account e i tuoi
       dati</a>.</p>
@@ -4263,10 +4494,12 @@
         abbonamenti, Pro a vita e le sue ricariche.</li>
       <li><strong>Google</strong> – <strong>Firebase Crashlytics</strong>, solo nell’app per Android – che riceve i
         rapporti sugli arresti anomali del codice nativo dell’app e un identificativo dell’installazione dell’app.</li>
-      <li><strong>Google</strong> – <strong>Firebase Cloud Messaging</strong>, solo nell’app per Android, dove l’app offre
-        le notifiche da altre persone – che riceve il token push e recapita la notifica.</li>
+      <li><strong>Google</strong> – <strong>Firebase Cloud Messaging</strong>, solo nell’app per Android, dove l’app
+        offre le notifiche da altre persone o il promemoria dopo una pausa – che riceve il token push e recapita la
+        notifica.</li>
       <li><strong>Apple</strong> – <strong>Apple Push Notification service</strong>, su un iPhone, dove l’app offre le
-        notifiche da altre persone – che riceve il token push e recapita la notifica.</li>
+        notifiche da altre persone o il promemoria dopo una pausa – che riceve il token push e recapita la
+        notifica.</li>
       <li><strong>Il nostro fornitore del servizio di invio e-mail</strong>, che invia le e-mail descritte sopra.</li>
       <li><strong>Strava, Inc.</strong> (USA), se lo colleghi: riceve gli allenamenti che pubblichi e li conserva nel
         tuo account Strava, in qualità di titolare autonomo del trattamento secondo la propria informativa sulla
@@ -4392,6 +4625,18 @@
         minhas medidas corporais</em> –, ela é excluída dos seus dispositivos e do nosso servidor, que guarda só o que
         foi excluído e de qual dia, nunca o valor, até a exclusão da sua conta, para que os seus outros dispositivos
         também a excluam.</li>
+      <li><strong>Fotos de progresso.</strong> Quando o aplicativo oferece, você pode guardar fotos suas em Progresso →
+        Corpo e compará-las lado a lado, enquanto <em>Usar minhas medidas corporais</em> estiver ativado. O aplicativo
+        guarda cada foto no celular em que você a adicionou, com o dia, a pose e a semana do seu plano, se você estava
+        seguindo um, e em nenhum outro lugar: ele nunca envia a foto à sua conta, ao nosso servidor, ao Treinador IA nem
+        a mais ninguém, e a deixa fora da sua exportação e dos backups do seu celular. Por isso, nunca recebemos as suas
+        fotos de progresso e não podemos recuperá-las, e elas não passam para um celular novo. O aplicativo guarda uma
+        cópia própria: uma foto que você escolhe na galeria do celular também continua lá e pode estar nos backups da
+        galeria. Você pode excluir as fotos de progresso uma a uma; desativar <em>Usar minhas medidas corporais</em>
+        exclui todas, também nos seus outros celulares, assim que o aplicativo sincronizar neles; e excluir a sua conta
+        no aplicativo exclui as que estão naquele celular. Nos demais casos, elas continuam no celular, mesmo depois de
+        você sair da conta, até você desinstalar o aplicativo; o aplicativo não as mostra a quem entrar ali com outra
+        conta.</li>
       <li><strong>Como foi a sensação de um exercício.</strong> Em um plano por semanas que usa o <em>Aumento de
         volume</em>, o aplicativo pode perguntar depois de um exercício como foi a sensação: pouco ou ótimo pump, ainda
         com dor da última vez, articulações doloridas. Você decide se responde; pode simplesmente fechar a pergunta. O
@@ -4725,7 +4970,8 @@
         você deixou ativados. O idioma serve para o texto da notificação, e o fuso horário, para segurar as notificações
         durante a noite. Uma notificação contém um nome, uma frase fixa e o lugar do aplicativo que ela abre, e nenhum
         dado de treino. Ela chega ao seu celular por meio da Apple, em um iPhone, e do Firebase Cloud Messaging, no
-        Android (seção 4).</li>
+        Android (seção 4).
+        O mesmo token é usado para o lembrete depois de uma pausa (<em>Notificações</em>, abaixo).</li>
       <li><strong>Um personal trainer.</strong> Somente se você escolher <em>Compartilhar com meu personal trainer</em>,
         o seu celular informa ao seu personal trainer, para cada sessão que você finalizar dos treinos do plano enviado a
         você: a data e a duração dela, os exercícios (no caso dos seus próprios exercícios, o nome deles), de cada série
@@ -4803,6 +5049,7 @@
         Se você registra uma série por voz, eles dizem que tipo de comando foi e se ele foi entendido, nunca o que
         você disse. Se você registra o seu peso ou as suas medidas, eles dizem que você fez isso e se foram digitados
         ou lidos do Saúde ou do Health Connect, nunca um valor.
+        Se você adiciona uma foto de progresso, eles dizem que você fez isso, nunca nada sobre a foto.
         Eles nunca contêm as suas notas, os nomes que você
         digitou nem as suas medidas corporais. Usamos esses eventos para entender e melhorar o WK Workouts – o nosso
         <em>legítimo interesse</em> (art. 6º, nº 1, alínea f).</li>
@@ -4844,11 +5091,27 @@
     <h3>Notificações</h3>
     <p>Os lembretes – inclusive o que vem antes do fim de um teste gratuito –, o timer de descanso e o treino em
       andamento na tela bloqueada são notificações que o aplicativo mostra no seu celular, com a permissão do seu
-      celular; não as enviamos do nosso servidor. As suas escolhas de notificações fazem parte das suas configurações.</p>
+      celular; não as enviamos do nosso servidor, exceto o lembrete depois de uma pausa (abaixo). As suas escolhas de
+      notificações fazem parte das suas configurações.</p>
     <p>Quando o aplicativo as oferece, as notificações das pessoas com quem você treina – uma cutucada, uma reação, a
       semana de um grupo, alguém que entra, as de um personal trainer – são enviadas pelo nosso servidor, como descreve
       <em>Compartilhamento e treino com outras pessoas</em>, acima. Você escolhe quais recebe em Configurações →
       Notificações.</p>
+    <p><strong>O lembrete depois de uma pausa.</strong> Quando o aplicativo oferece, o nosso servidor envia um lembrete
+      a você se você concluiu um treino no aplicativo e depois fica um tempo sem usá-lo: uma vez, entre 8 e 21 dias
+      depois da última vez que você o usou, e, se esse foi enviado, mais uma vez, entre 22 e 35 dias depois. Então ele
+      não envia mais nada até você usar o aplicativo de novo. O lembrete chega depois das 18h, e nunca entre 21h e 8h,
+      no fuso horário do seu celular. Ele contém uma frase fixa e o lugar do aplicativo que ele abre, e nenhum dado de
+      treino. Ele nunca contém publicidade. Para enviá-lo, o nosso servidor usa o momento em que o aplicativo
+      sincronizou com ele pela última vez, em qualquer um dos seus dispositivos; o token de push do seu celular, com o
+      idioma, o fuso horário e as escolhas de notificações guardados com ele (<em>Compartilhamento e treino com outras
+      pessoas</em>, acima); e um registro de qual lembrete ele enviou a você e quando, para que cada um seja enviado uma
+      só vez. Ele chega ao seu celular por meio da Apple, em um iPhone, e do Firebase Cloud Messaging, no Android (seção
+      4). Você só o recebe enquanto o seu celular permitir notificações e <em>Receber lembretes</em> estiver ativado em
+      Configurações → Notificações. Essa opção fica desativada até você ativá-la. Você pode desativá-lo ali a qualquer
+      momento: <em>Depois de uma pausa</em> desativa só este lembrete, e <em>Receber lembretes</em>, todos os seus
+      lembretes de treino. Nós o enviamos com base no nosso <em>legítimo interesse</em> (art. 6º, nº 1, alínea f) em
+      lembrar você do treino que você planejou; você pode se opor a qualquer momento, desativando-o.</p>
 
     <h3>O microfone</h3>
     <p>Quando o aplicativo oferece, você pode registrar uma série falando: você toca no microfone e o aplicativo
@@ -4875,6 +5138,9 @@
           <tr><td>As suas pesagens e medidas</td>
             <td>Até você excluí-las, desativar <em>Usar minhas medidas corporais</em> ou a sua conta ser excluída. O
               que foi excluído e de qual dia, sem o valor: até a exclusão da sua conta</td></tr>
+          <tr><td>As suas fotos de progresso</td>
+            <td>Só no seu celular: até você excluí-las, desativar <em>Usar minhas medidas corporais</em>, excluir a sua
+              conta no aplicativo naquele celular ou desinstalar o aplicativo</td></tr>
           <tr><td>Seus créditos do Treinador IA</td>
             <td>Até a exclusão da sua conta. Créditos que expiraram, foram usados por completo ou foram retirados são
               apagados 400 dias depois disso; créditos que você comprou e não usou nunca expiram.</td></tr>
@@ -4934,6 +5200,8 @@
           <tr><td>Tokens de push</td>
             <td>Até você sair da conta, o serviço de push informar que o token não funciona mais ou você pedir a exclusão
               da sua conta</td></tr>
+          <tr><td>Qual lembrete depois de uma pausa o nosso servidor enviou a você, e quando</td>
+            <td>30 dias, ou até a exclusão da sua conta</td></tr>
           <tr><td>O que o seu celular informou a um personal trainer</td>
             <td>Até você parar de compartilhar, o personal trainer remover você ou você pedir a exclusão da sua conta</td></tr>
           <tr><td>Backups do nosso banco de dados</td><td>Até 15 dias</td></tr>
@@ -4947,8 +5215,9 @@
       – os planos que demos a ela e os registros de compra que relemos nas lojas, com os identificadores de transação
       deles; depois que a conta é excluída, nada mais que guardamos liga esse número a você.
       O hash guardado para um teste do Treinador IA permanece pelos doze meses dele, sem vínculo com nenhuma conta.
-      O que está armazenado no
-      seu celular continua lá até você desinstalar o aplicativo. Os treinos salvos no Saúde ou no Health Connect, pelo
+      O que está armazenado no seu celular continua lá até você desinstalar o aplicativo, exceto as suas fotos de
+      progresso: excluir a sua conta no aplicativo exclui na hora as que estão naquele celular. Os treinos salvos no
+      Saúde ou no Health Connect, pelo
       aplicativo ou por meio do seu relógio, as atividades que um relógio Garmin salvou no Garmin Connect e o que foi
       publicado no Strava ficam lá até você excluí-los lá. Veja <a href="delete-account.html">Excluir
       sua conta e seus dados</a>.</p>
@@ -4976,9 +5245,11 @@
         recebe relatórios de falhas do código nativo do aplicativo e um
         identificador da instalação do aplicativo.</li>
       <li><strong>Google</strong> – <strong>Firebase Cloud Messaging</strong>, apenas no aplicativo para Android, quando
-        o aplicativo oferece notificações de outras pessoas –, que recebe o token de push e entrega a notificação.</li>
+        o aplicativo oferece notificações de outras pessoas ou o lembrete depois de uma pausa –, que recebe o token de
+        push e entrega a notificação.</li>
       <li><strong>Apple</strong> – <strong>Apple Push Notification service</strong>, em um iPhone, quando o aplicativo
-        oferece notificações de outras pessoas –, que recebe o token de push e entrega a notificação.</li>
+        oferece notificações de outras pessoas ou o lembrete depois de uma pausa –, que recebe o token de push e entrega
+        a notificação.</li>
       <li><strong>O nosso provedor de envio de e-mails</strong>, que envia os e-mails descritos acima.</li>
       <li><strong>Strava, Inc.</strong> (EUA), se você o conecta: recebe os treinos que você publica e os guarda na sua
         conta do Strava, como controlador, de acordo com a própria política de privacidade.</li>
@@ -5130,6 +5401,18 @@
         Коли ви видаляєте зважування чи замір – або всі одразу, вимкнувши <em>Використовувати мої параметри тіла</em>,
         – запис видаляється з ваших пристроїв і з нашого сервера, який до видалення вашого облікового запису зберігає
         лише позначку, що саме й за який день видалено, без значення, щоб ваші інші пристрої теж його видалили.</li>
+      <li><strong>Фото прогресу.</strong> Якщо застосунок це пропонує, у розділі Прогрес → Тіло ви можете зберігати свої
+        фото й порівнювати їх поруч, поки ввімкнено <em>Використовувати мої параметри тіла</em>. Застосунок зберігає
+        кожне фото на телефоні, на якому ви його додали, разом із днем, позою та тижнем вашого плану, якщо ви тоді
+        займалися за планом, і більше ніде: він ніколи не надсилає фото у ваш обліковий запис, на наш сервер, ШІ-тренеру
+        чи будь-кому іншому й не включає його до вашого експорту та до резервних копій телефону. Тому ми ніколи не
+        отримуємо ваших фото прогресу й не можемо їх відновити, а на новий телефон вони не переносяться. Застосунок
+        зберігає власну копію: фото, яке ви вибираєте з галереї телефону, залишається й там і може бути в її резервних
+        копіях. Ви можете видаляти фото прогресу по одному; якщо вимкнути <em>Використовувати мої параметри тіла</em>,
+        видаляються всі, зокрема й на ваших інших телефонах, щойно застосунок на них синхронізується; а якщо видалити
+        обліковий запис у застосунку, видаляються ті, що на цьому телефоні. В інших випадках вони залишаються на
+        телефоні, навіть після виходу з облікового запису, доки ви не видалите застосунок; застосунок не показує їх
+        нікому, хто ввійде на цьому телефоні з іншим обліковим записом.</li>
       <li><strong>Відчуття від вправи.</strong> У плані на тижні, який використовує <em>Наростання обсягу</em>,
         застосунок може після вправи запитати, які були відчуття: слабкий чи чудовий памп, крепатура, що лишилася з
         минулого разу, біль у суглобах. Відповідати чи ні – вирішуєте ви; запитання можна просто закрити. Те, що ви
@@ -5467,7 +5750,8 @@
         з ідентифікатором цього встановлення, вашою платформою, мовою, часовим поясом і тим, які типи сповіщень ви залишили
         ввімкненими. Мова потрібна для тексту сповіщення, а часовий пояс – щоб затримувати сповіщення вночі. Сповіщення
         містить ім’я, фіксоване речення й місце в застосунку, яке воно відкриває, і не містить тренувальних даних. Воно
-        надходить на ваш телефон через Apple на iPhone і через Firebase Cloud Messaging на Android (розділ 4).</li>
+        надходить на ваш телефон через Apple на iPhone і через Firebase Cloud Messaging на Android (розділ 4).
+        Той самий токен використовується для нагадування після перерви (<em>Сповіщення</em>, нижче).</li>
       <li><strong>Персональний тренер.</strong> Лише якщо ви обираєте <em>Поділитися з моїм персональним тренером</em>,
         ваш телефон передає вашому персональному тренерові щодо кожного завершеного вами заняття тренувань із надісланого
         вам плану: його дату й тривалість, вправи (для ваших власних вправ – їхню назву), тип кожного підходу, повторення,
@@ -5548,6 +5832,7 @@
         Якщо ви вносите підхід голосом, вони вказують, якого типу була команда і чи її зрозуміло, але ніколи – що саме
         ви сказали. Якщо ви записуєте вагу чи заміри, вони вказують, що ви це зробили і чи їх введено, чи зчитано зі
         Здоров’я чи Health Connect, але ніколи – жодного значення.
+        Якщо ви додаєте фото прогресу, вони вказують, що ви це зробили, але ніколи – нічого про саме фото.
         Вони
         ніколи не містять ваших нотаток, введених вами назв чи ваших параметрів тіла. Ми використовуємо їх, щоб
         розуміти й покращувати WK Workouts, – наш <em>законний інтерес</em> (стаття 6(1)(f)).</li>
@@ -5590,12 +5875,29 @@
     <h3>Сповіщення</h3>
     <p>Нагадування – зокрема те, що надходить перед закінченням безкоштовного пробного періоду, – таймер відпочинку і
       тренування, що триває, на замкненому екрані – це сповіщення, які застосунок показує на вашому телефоні з дозволу,
-      наданого на телефоні; ми не надсилаємо їх зі свого сервера. Ваш вибір щодо сповіщень є частиною ваших
+      наданого на телефоні; ми не надсилаємо їх зі свого сервера, крім нагадування після перерви (нижче). Ваш вибір щодо
+      сповіщень є частиною ваших
       налаштувань.</p>
     <p>Якщо застосунок їх пропонує, сповіщення від людей, з якими ви тренуєтеся, – поштовх, реакція, тиждень групи, чиєсь
       приєднання, повідомлення персонального тренера – надсилаються з нашого сервера, як описано вище в частині
       <em>Спільний доступ і тренування з іншими людьми</em>. Які з них отримувати, ви обираєте в розділі Налаштування →
       Сповіщення.</p>
+    <p><strong>Нагадування після перерви.</strong> Якщо застосунок це пропонує, наш сервер надсилає вам нагадування,
+      коли ви завершили тренування в застосунку, а потім певний час ним не користуєтеся: один раз – через 8–21 день
+      після того, як ви востаннє ним користувалися, і, якщо це нагадування було надіслано, ще раз – через 22–35 днів.
+      Після цього він нічого не надсилає, доки ви знову не скористаєтеся застосунком. Нагадування надходить після 18:00
+      і ніколи – між 21:00 і 8:00, за часовим поясом вашого телефону. Воно містить фіксоване речення й місце в
+      застосунку, яке воно відкриває, і не містить тренувальних даних. Воно ніколи не містить реклами. Щоб надіслати
+      його, наш сервер використовує час, коли застосунок востаннє синхронізувався з ним на будь-якому з ваших пристроїв;
+      push-токен вашого телефону разом із мовою, часовим поясом і вибором щодо сповіщень, які зберігаються з ним
+      (<em>Спільний доступ і тренування з іншими людьми</em>, вище); і запис про те, яке нагадування він вам надіслав і
+      коли, щоб кожне надсилалося лише один раз. Воно надходить на ваш телефон через Apple на iPhone і через Firebase
+      Cloud Messaging на Android (розділ 4). Ви отримуєте його, лише поки ваш телефон дозволяє сповіщення, а в розділі
+      Налаштування → Сповіщення ввімкнено <em>Надсилати мені нагадування</em>. Цей параметр вимкнено, доки ви його не
+      ввімкнете. Там нагадування можна будь-коли вимкнути: <em>Після перерви</em> вимикає лише це нагадування, а
+      <em>Надсилати мені нагадування</em> – усі ваші нагадування про тренування. Ми надсилаємо його на підставі нашого
+      <em>законного інтересу</em> (стаття 6(1)(f)) – нагадати вам про заплановані тренування; ви можете будь-коли
+      заперечити проти цього, вимкнувши його.</p>
 
     <h3>Мікрофон</h3>
     <p>Якщо застосунок це пропонує, ви можете внести підхід голосом: ви торкаєтеся мікрофона, і застосунок слухає,
@@ -5622,6 +5924,9 @@
             <td>Доки ви їх не видалите, не вимкнете <em>Використовувати мої параметри тіла</em> або доки не буде
               видалено ваш обліковий запис. Позначка, що саме й за який день видалено, без значення: до видалення
               вашого облікового запису</td></tr>
+          <tr><td>Ваші фото прогресу</td>
+            <td>Лише на вашому телефоні: доки ви їх не видалите, не вимкнете <em>Використовувати мої параметри
+              тіла</em>, не видалите обліковий запис у застосунку на цьому телефоні або не видалите застосунок</td></tr>
           <tr><td>Ваші кредити ШІ-тренера</td>
             <td>До видалення вашого облікового запису. Кредити, строк дії яких сплив, які використано або анульовано,
               стираються через 400 днів після цього; куплені вами й не використані кредити діють безстроково.</td></tr>
@@ -5686,6 +5991,8 @@
           <tr><td>Push-токени</td>
             <td>Доки ви не вийдете з облікового запису, сервіс push-сповіщень не повідомить, що токен більше не працює,
               або ви не попросите видалити свій обліковий запис</td></tr>
+          <tr><td>Яке нагадування після перерви надіслав вам наш сервер і коли</td>
+            <td>30 днів або до видалення вашого облікового запису</td></tr>
           <tr><td>Те, що ваш телефон передав персональному тренерові</td>
             <td>Доки ви не припините спільний доступ, персональний тренер не вилучить вас або ви не попросите видалити
               свій обліковий запис</td></tr>
@@ -5702,8 +6009,9 @@
       зберігаємо, не пов’язує цей номер із вами.
       Хеш, який зберігається для проби ШІ-тренера, залишається до кінця своїх дванадцяти місяців, не пов’язаний із
       жодним обліковим записом.
-      Те, що зберігається на вашому телефоні, залишається там, доки ви не
-      видалите застосунок. Тренування, збережені у Здоров’ї чи Health Connect застосунком або через ваш годинник,
+      Те, що зберігається на вашому телефоні, залишається там, доки ви не видалите застосунок, крім ваших фото прогресу:
+      коли ви видаляєте обліковий запис у застосунку, ті, що на цьому телефоні, видаляються одразу. Тренування,
+      збережені у Здоров’ї чи Health Connect застосунком або через ваш годинник,
       активності, які годинник Garmin зберіг у Garmin Connect, і те, що було опубліковано в Strava, залишаються там,
       доки ви їх там не видалите. Див. <a href="delete-account.html">Видалення облікового запису й
       даних</a>.</p>
@@ -5730,9 +6038,10 @@
         отримує звіти про збої нативного коду застосунку та ідентифікатор
         встановлення застосунку.</li>
       <li><strong>Google</strong> – <strong>Firebase Cloud Messaging</strong>, лише в застосунку для Android, якщо
-        застосунок пропонує сповіщення від інших, – який отримує push-токен і доставляє сповіщення.</li>
+        застосунок пропонує сповіщення від інших або нагадування після перерви, – який отримує push-токен і доставляє
+        сповіщення.</li>
       <li><strong>Apple</strong> – <strong>Apple Push Notification service</strong>, на iPhone, якщо застосунок пропонує
-        сповіщення від інших, – який отримує push-токен і доставляє сповіщення.</li>
+        сповіщення від інших або нагадування після перерви, – який отримує push-токен і доставляє сповіщення.</li>
       <li><strong>Наш постачальник послуг доставки електронної пошти</strong>, який надсилає описані вище листи.</li>
       <li><strong>Strava, Inc.</strong> (США), якщо ви її підключаєте: вона отримує тренування, які ви публікуєте, і
         зберігає їх у вашому обліковому записі Strava, як контролер відповідно до власної політики
