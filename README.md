@@ -359,9 +359,11 @@ already sent still land (`worker.js`, below):
     the last sync, the push token with its language, zone and choices, the record of what was sent), who delivers it,
     how it is switched off, and its legal basis. With it: *Reminders … we do not send them from our server* names the
     exception, the push token's point its second use, section 4's Apple and Google the reminder, and section 3 a row.
-    Three things the plan leaves open are the product owner's to confirm: the legal basis (written: legitimate
-    interest), how long the record of a sent reminder is kept (written: until the account is deleted) and the switch's
-    name in the seven other languages, which RET-14 gives the catalogues.
+    The product owner decided on 29 December 2026 what the plan left open: the basis is our legitimate interest, behind
+    a switch that starts off, and the reminder never carries advertising, which would need a consent of its own; the
+    record of a sent reminder is kept for 30 days, not until the account is deleted; the photos go at once, on the phone
+    the account is deleted on; and the switch keeps the name each language gives it here, which RET-14 gives the
+    catalogues.
 
   **Merge it before the first release of 2027** (2027-01-13). The photos' text is true from the build that carries
   PRG-23, the reminder's from the backend and the build that carry RET-14: whoever builds either holds it to this text,

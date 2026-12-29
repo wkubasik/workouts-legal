@@ -506,15 +506,16 @@
       finished a workout in the app and then do not use the app for a while: once, between 8 and 21 days after you last
       used it, and, if that one was sent, once more, between 22 and 35 days after. Then it sends nothing more until you
       use the app again. The reminder comes after 18:00, and never between 21:00 and 08:00, in your phone’s time zone.
-      It holds a fixed sentence and the place in the app it opens, and no training data. To send it, our server uses the
-      time the app last synced with it, on any of your devices; your phone’s push token, with the language, the time
-      zone and the notification choices kept with it (<em>Sharing and training with others</em>, above); and a record of
-      which reminder it sent you and when, so that each is sent only once. It reaches your phone through Apple on an
-      iPhone and through Firebase Cloud Messaging on Android (section 4). You get it only while your phone allows
-      notifications and <em>Send me reminders</em> is on in Settings → Notifications. You can switch it off there at any
-      time: <em>After a break</em> switches off this reminder alone, and <em>Send me reminders</em> all your training
-      reminders. We send it on the basis of our <em>legitimate interest</em> (Article 6(1)(f)) in reminding you of the
-      training you planned; you can object at any time by switching it off.</p>
+      It holds a fixed sentence and the place in the app it opens, and no training data. It never contains advertising.
+      To send it, our server uses the time the app last synced with it, on any of your devices; your phone’s push token,
+      with the language, the time zone and the notification choices kept with it (<em>Sharing and training with
+      others</em>, above); and a record of which reminder it sent you and when, so that each is sent only once. It
+      reaches your phone through Apple on an iPhone and through Firebase Cloud Messaging on Android (section 4). You get
+      it only while your phone allows notifications and <em>Send me reminders</em> is on in Settings → Notifications.
+      That switch is off until you turn it on. You can switch the reminder off there at any time: <em>After a break</em>
+      switches off this reminder alone, and <em>Send me reminders</em> all your training reminders. We send it on the
+      basis of our <em>legitimate interest</em> (Article 6(1)(f)) in reminding you of the training you planned; you can
+      object at any time by switching it off.</p>
 
     <h3>The microphone</h3>
     <p>Where the app offers it, you can log a set by saying it: you tap the microphone, and the app listens until you
@@ -596,7 +597,7 @@
             <td>Until you sign out, the push service says the token no longer works, or you ask to delete your
               account</td></tr>
           <tr><td>Which reminder after a break our server sent you, and when</td>
-            <td>Until your account is deleted</td></tr>
+            <td>30 days, or until your account is deleted</td></tr>
           <tr><td>What your phone reported to a trainer</td>
             <td>Until you stop sharing, the trainer removes you, or you ask to delete your account</td></tr>
           <tr><td>Backups of our database</td><td>Up to 15 days</td></tr>
@@ -1230,16 +1231,17 @@
       ostatnim użyciu aplikacji, i – jeśli to pierwsze zostało wysłane – jeszcze raz, od 22 do 35 dni po nim. Potem nie
       wysyła już nic, dopóki znów nie użyjesz aplikacji. Przypomnienie przychodzi po 18:00 i nigdy między 21:00 a 8:00,
       w strefie czasowej Twojego telefonu. Zawiera stałe zdanie i miejsce w aplikacji, które otwiera, bez danych
-      treningowych. Aby je wysłać, nasz serwer używa: czasu, w którym aplikacja ostatnio się z nim zsynchronizowała, na
-      dowolnym z Twoich urządzeń; tokenu push Twojego telefonu wraz z przechowywanymi przy nim językiem, strefą czasową
-      i ustawieniami powiadomień (<em>Udostępnianie i trening z innymi</em>, powyżej); oraz zapisu, które przypomnienie
-      zostało do Ciebie wysłane i kiedy, aby każde wysłać tylko raz. Przypomnienie dociera przez Apple na iPhonie i
-      przez Firebase Cloud Messaging na Androidzie (punkt 4). Dostajesz je tylko wtedy, gdy telefon zezwala na
-      powiadomienia, a opcja <em>Wysyłaj mi przypomnienia</em> w Ustawienia → Powiadomienia jest włączona. Możesz je tam
-      w każdej chwili wyłączyć: <em>Po dłuższej przerwie</em> wyłącza tylko to przypomnienie, a <em>Wysyłaj mi
-      przypomnienia</em> – wszystkie przypomnienia treningowe. Wysyłamy je na podstawie naszego <em>prawnie
-      uzasadnionego interesu</em> (art. 6 ust. 1 lit. f), którym jest przypomnienie Ci o zaplanowanym treningu; w każdej
-      chwili możesz wyrazić sprzeciw, wyłączając je.</p>
+      treningowych. Nigdy nie zawiera reklam. Aby je wysłać, nasz serwer używa: czasu, w którym aplikacja ostatnio się z
+      nim zsynchronizowała, na dowolnym z Twoich urządzeń; tokenu push Twojego telefonu wraz z przechowywanymi przy nim
+      językiem, strefą czasową i ustawieniami powiadomień (<em>Udostępnianie i trening z innymi</em>, powyżej); oraz
+      zapisu, które przypomnienie zostało do Ciebie wysłane i kiedy, aby każde wysłać tylko raz. Przypomnienie dociera
+      przez Apple na iPhonie i przez Firebase Cloud Messaging na Androidzie (punkt 4). Dostajesz je tylko wtedy, gdy
+      telefon zezwala na powiadomienia, a opcja <em>Wysyłaj mi przypomnienia</em> w Ustawienia → Powiadomienia jest
+      włączona. Ta opcja jest wyłączona, dopóki jej nie włączysz. Możesz je tam w każdej chwili wyłączyć: <em>Po
+      dłuższej przerwie</em> wyłącza tylko to przypomnienie, a <em>Wysyłaj mi przypomnienia</em> – wszystkie
+      przypomnienia treningowe. Wysyłamy je na podstawie naszego <em>prawnie uzasadnionego interesu</em> (art. 6 ust. 1
+      lit. f), którym jest przypomnienie Ci o zaplanowanym treningu; w każdej chwili możesz wyrazić sprzeciw, wyłączając
+      je.</p>
 
     <h3>Mikrofon</h3>
     <p>Tam, gdzie aplikacja to oferuje, możesz zapisać serię, wypowiadając ją: dotykasz mikrofonu, a aplikacja słucha,
@@ -1325,7 +1327,7 @@
             <td>Do wylogowania, informacji usługi push, że token przestał działać, albo chwili, gdy poprosisz o usunięcie
               konta</td></tr>
           <tr><td>Informacja, które przypomnienie po przerwie wysłał Ci nasz serwer i kiedy</td>
-            <td>Do usunięcia konta</td></tr>
+            <td>30 dni albo do usunięcia konta</td></tr>
           <tr><td>To, co telefon przekazał trenerowi personalnemu</td>
             <td>Do zakończenia udostępniania, usunięcia z listy przez trenera personalnego albo chwili, gdy poprosisz
               o usunięcie konta</td></tr>
@@ -2006,17 +2008,18 @@
       einmal, 8 bis 21 Tage nachdem du sie zuletzt verwendet hast, und, falls diese gesendet wurde, noch einmal, 22 bis
       35 Tage danach. Dann sendet er nichts mehr, bis du die App wieder verwendest. Die Erinnerung kommt nach 18:00 Uhr
       und nie zwischen 21:00 und 8:00 Uhr, in der Zeitzone deines Smartphones. Sie enthält einen festen Satz und die
-      Stelle in der App, die sie öffnet, und keine Trainingsdaten. Um sie zu senden, verwendet unser Server den
-      Zeitpunkt, zu dem die App zuletzt mit ihm synchronisiert hat, auf irgendeinem deiner Geräte; das Push-Token deines
-      Smartphones mit der Sprache, der Zeitzone und den Benachrichtigungseinstellungen, die dazu gespeichert sind
-      (<em>Teilen und Training mit anderen</em>, oben); und einen Eintrag darüber, welche Erinnerung er dir wann
-      gesendet hat, damit jede nur einmal gesendet wird. Sie erreicht dein Smartphone auf einem iPhone über Apple und
-      unter Android über Firebase Cloud Messaging (Abschnitt 4). Du erhältst sie nur, solange dein Smartphone
+      Stelle in der App, die sie öffnet, und keine Trainingsdaten. Sie enthält nie Werbung. Um sie zu senden, verwendet
+      unser Server den Zeitpunkt, zu dem die App zuletzt mit ihm synchronisiert hat, auf irgendeinem deiner Geräte; das
+      Push-Token deines Smartphones mit der Sprache, der Zeitzone und den Benachrichtigungseinstellungen, die dazu
+      gespeichert sind (<em>Teilen und Training mit anderen</em>, oben); und einen Eintrag darüber, welche Erinnerung er
+      dir wann gesendet hat, damit jede nur einmal gesendet wird. Sie erreicht dein Smartphone auf einem iPhone über
+      Apple und unter Android über Firebase Cloud Messaging (Abschnitt 4). Du erhältst sie nur, solange dein Smartphone
       Benachrichtigungen erlaubt und <em>Erinnerungen erhalten</em> unter Einstellungen → Benachrichtigungen
-      eingeschaltet ist. Du kannst sie dort jederzeit ausschalten: <em>Nach einer längeren Pause</em> schaltet nur diese
-      Erinnerung aus, <em>Erinnerungen erhalten</em> alle deine Trainingserinnerungen. Wir senden sie auf Grundlage
-      unseres <em>berechtigten Interesses</em> (Art. 6 Abs. 1 lit. f DSGVO), dich an dein geplantes Training zu
-      erinnern; du kannst jederzeit widersprechen, indem du sie ausschaltest.</p>
+      eingeschaltet ist. Dieser Schalter ist aus, bis du ihn einschaltest. Du kannst sie dort jederzeit ausschalten:
+      <em>Nach einer längeren Pause</em> schaltet nur diese Erinnerung aus, <em>Erinnerungen erhalten</em> alle deine
+      Trainingserinnerungen. Wir senden sie auf Grundlage unseres <em>berechtigten Interesses</em> (Art. 6 Abs. 1 lit. f
+      DSGVO), dich an dein geplantes Training zu erinnern; du kannst jederzeit widersprechen, indem du sie
+      ausschaltest.</p>
 
     <h3>Das Mikrofon</h3>
     <p>Wo die App es anbietet, kannst du einen Satz eintragen, indem du ihn sagst: Du tippst auf das Mikrofon, und die
@@ -2108,7 +2111,7 @@
             <td>Bis du dich abmeldest, der Push-Dienst mitteilt, dass das Token nicht mehr funktioniert, oder du die
               Löschung deines Kontos beantragst</td></tr>
           <tr><td>Welche Erinnerung nach einer Pause unser Server dir gesendet hat und wann</td>
-            <td>Bis dein Konto gelöscht wird</td></tr>
+            <td>30 Tage oder bis zur Löschung deines Kontos</td></tr>
           <tr><td>Was dein Smartphone einem Trainer übermittelt hat</td>
             <td>Bis du das Teilen beendest, der Trainer dich entfernt oder du die Löschung deines Kontos beantragst</td></tr>
           <tr><td>Backups unserer Datenbank</td><td>Bis zu 15 Tage</td></tr>
@@ -2764,16 +2767,17 @@
       después de la última vez que la usaste, y, si ese se envió, una vez más, entre 22 y 35 días después. Luego no
       envía nada más hasta que vuelvas a usar la app. El recordatorio llega después de las 18:00, y nunca entre las
       21:00 y las 8:00, en la zona horaria de tu teléfono. Contiene una frase fija y el lugar de la app que abre, y
-      ningún dato de entrenamiento. Para enviarlo, nuestro servidor usa el momento en que la app se sincronizó con él
-      por última vez, en cualquiera de tus dispositivos; el token de notificaciones push de tu teléfono, con el idioma,
-      la zona horaria y las preferencias de notificaciones que se conservan con él (<em>Compartir y entrenar con otras
-      personas</em>, más arriba); y un registro de qué recordatorio te envió y cuándo, para que cada uno se envíe una
-      sola vez. Llega a tu teléfono a través de Apple en un iPhone y a través de Firebase Cloud Messaging en Android
-      (sección 4). Lo recibes solo mientras tu teléfono permita notificaciones y <em>Enviarme recordatorios</em> esté
-      activado en Configuración → Notificaciones. Puedes desactivarlo allí en cualquier momento: <em>Después de una
-      pausa</em> desactiva solo este recordatorio, y <em>Enviarme recordatorios</em>, todos tus recordatorios de
-      entrenamiento. Lo enviamos sobre la base de nuestro <em>interés legítimo</em> (artículo 6.1.f) del RGPD) en
-      recordarte el entrenamiento que planificaste; puedes oponerte en cualquier momento desactivándolo.</p>
+      ningún dato de entrenamiento. Nunca contiene publicidad. Para enviarlo, nuestro servidor usa el momento en que la
+      app se sincronizó con él por última vez, en cualquiera de tus dispositivos; el token de notificaciones push de tu
+      teléfono, con el idioma, la zona horaria y las preferencias de notificaciones que se conservan con él
+      (<em>Compartir y entrenar con otras personas</em>, más arriba); y un registro de qué recordatorio te envió y
+      cuándo, para que cada uno se envíe una sola vez. Llega a tu teléfono a través de Apple en un iPhone y a través de
+      Firebase Cloud Messaging en Android (sección 4). Lo recibes solo mientras tu teléfono permita notificaciones y
+      <em>Enviarme recordatorios</em> esté activado en Configuración → Notificaciones. Esa opción está desactivada hasta
+      que la actives. Puedes desactivarlo allí en cualquier momento: <em>Después de una pausa</em> desactiva solo este
+      recordatorio, y <em>Enviarme recordatorios</em>, todos tus recordatorios de entrenamiento. Lo enviamos sobre la
+      base de nuestro <em>interés legítimo</em> (artículo 6.1.f) del RGPD) en recordarte el entrenamiento que
+      planificaste; puedes oponerte en cualquier momento desactivándolo.</p>
 
     <h3>El micrófono</h3>
     <p>Cuando la app lo ofrece, puedes registrar una serie diciéndola: tocas el micrófono y la app escucha hasta que
@@ -2863,7 +2867,7 @@
             <td>Hasta que cierres sesión, el servicio de notificaciones push indique que el token ya no funciona o
               solicites eliminar tu cuenta</td></tr>
           <tr><td>Qué recordatorio después de una pausa te envió nuestro servidor y cuándo</td>
-            <td>Hasta que se elimine tu cuenta</td></tr>
+            <td>30 días, o hasta que se elimine tu cuenta</td></tr>
           <tr><td>Lo que tu teléfono le comunicó a un entrenador personal</td>
             <td>Hasta que dejes de compartir, el entrenador personal te quite o solicites eliminar tu cuenta</td></tr>
           <tr><td>Copias de seguridad de nuestra base de datos</td><td>Hasta 15 días</td></tr>
@@ -3560,17 +3564,18 @@
       entre 8 et 21 jours après ta dernière utilisation, et, si celui-ci a été envoyé, une fois encore, entre 22 et 35
       jours après. Ensuite, il n’envoie plus rien jusqu’à ce que tu utilises de nouveau l’application. Le rappel arrive
       après 18 h, et jamais entre 21 h et 8 h, dans le fuseau horaire de ton téléphone. Il contient une phrase fixe et
-      l’endroit de l’application qu’il ouvre, et aucune donnée d’entraînement. Pour l’envoyer, notre serveur utilise le
-      moment où l’application s’est synchronisée avec lui pour la dernière fois, sur n’importe lequel de tes appareils ;
-      le jeton push de ton téléphone, avec la langue, le fuseau horaire et les choix de notifications conservés avec lui
-      (<em>Partage et entraînement avec d’autres personnes</em>, ci-dessus) ; et une trace du rappel qu’il t’a envoyé et
-      de sa date, afin que chacun ne soit envoyé qu’une fois. Il parvient à ton téléphone par l’intermédiaire d’Apple
-      sur un iPhone et de Firebase Cloud Messaging sur Android (section 4). Tu ne le reçois que tant que ton téléphone
-      autorise les notifications et que <em>M’envoyer des rappels</em> est activé dans Paramètres → Notifications. Tu
-      peux le désactiver à cet endroit à tout moment : <em>Après une pause</em> désactive ce seul rappel, et
-      <em>M’envoyer des rappels</em>, tous tes rappels d’entraînement. Nous l’envoyons sur la base de notre <em>intérêt
-      légitime</em> (article 6, paragraphe 1, point f), du RGPD) à te rappeler l’entraînement que tu as planifié ; tu
-      peux t’y opposer à tout moment en le désactivant.</p>
+      l’endroit de l’application qu’il ouvre, et aucune donnée d’entraînement. Il ne contient jamais de publicité. Pour
+      l’envoyer, notre serveur utilise le moment où l’application s’est synchronisée avec lui pour la dernière fois, sur
+      n’importe lequel de tes appareils ; le jeton push de ton téléphone, avec la langue, le fuseau horaire et les choix
+      de notifications conservés avec lui (<em>Partage et entraînement avec d’autres personnes</em>, ci-dessus) ; et une
+      trace du rappel qu’il t’a envoyé et de sa date, afin que chacun ne soit envoyé qu’une fois. Il parvient à ton
+      téléphone par l’intermédiaire d’Apple sur un iPhone et de Firebase Cloud Messaging sur Android (section 4). Tu ne
+      le reçois que tant que ton téléphone autorise les notifications et que <em>M’envoyer des rappels</em> est activé
+      dans Paramètres → Notifications. Cette option est désactivée tant que tu ne l’actives pas. Tu peux le désactiver à
+      cet endroit à tout moment : <em>Après une pause</em> désactive ce seul rappel, et <em>M’envoyer des rappels</em>,
+      tous tes rappels d’entraînement. Nous l’envoyons sur la base de notre <em>intérêt légitime</em> (article 6,
+      paragraphe 1, point f), du RGPD) à te rappeler l’entraînement que tu as planifié ; tu peux t’y opposer à tout
+      moment en le désactivant.</p>
 
     <h3>Le micro</h3>
     <p>Là où l’application le propose, tu peux saisir une série en la disant : tu touches le micro, et l’application
@@ -3672,7 +3677,7 @@
             <td>Jusqu’à ce que tu te déconnectes, que le service push indique que le jeton ne fonctionne plus, ou que tu
               demandes la suppression de ton compte</td></tr>
           <tr><td>Quel rappel après une pause notre serveur t’a envoyé, et quand</td>
-            <td>Jusqu’à la suppression de ton compte</td></tr>
+            <td>30 jours, ou jusqu’à la suppression de ton compte</td></tr>
           <tr><td>Ce que ton téléphone a transmis à un entraîneur personnel</td>
             <td>Jusqu’à ce que tu arrêtes le partage, que l’entraîneur personnel te retire ou que tu demandes la suppression
               de ton compte</td></tr>
@@ -4339,17 +4344,17 @@
       hai completato un allenamento nell’app e poi non la usi per un po’: una volta, tra 8 e 21 giorni dopo l’ultima
       volta che l’hai usata, e, se quello è stato inviato, un’altra volta, tra 22 e 35 giorni dopo. Poi non invia più
       nulla finché non usi di nuovo l’app. Il promemoria arriva dopo le 18:00, e mai tra le 21:00 e le 8:00, nel fuso
-      orario del tuo telefono. Contiene una frase fissa e il punto dell’app che apre, e nessun dato di allenamento. Per
-      inviarlo, il nostro server usa il momento in cui l’app si è sincronizzata con esso l’ultima volta, su uno
-      qualsiasi dei tuoi dispositivi; il token push del tuo telefono, con la lingua, il fuso orario e le scelte sulle
-      notifiche conservati insieme a esso (<em>Condivisione e allenamento con altre persone</em>, sopra); e
-      un’annotazione di quale promemoria ti ha inviato e quando, così che ciascuno sia inviato una sola volta. Raggiunge
-      il tuo telefono tramite Apple su un iPhone e tramite Firebase Cloud Messaging su Android (sezione 4). Lo ricevi
-      solo finché il tuo telefono consente le notifiche e <em>Inviami promemoria</em> è attivo in Impostazioni →
-      Notifiche. Puoi disattivarlo lì in qualsiasi momento: <em>Dopo una pausa</em> disattiva solo questo promemoria, e
-      <em>Inviami promemoria</em> tutti i tuoi promemoria di allenamento. Lo inviamo sulla base del nostro <em>legittimo
-      interesse</em> (art. 6, par. 1, lett. f), GDPR) a ricordarti l’allenamento che hai pianificato; puoi opporti in
-      qualsiasi momento disattivandolo.</p>
+      orario del tuo telefono. Contiene una frase fissa e il punto dell’app che apre, e nessun dato di allenamento. Non
+      contiene mai pubblicità. Per inviarlo, il nostro server usa il momento in cui l’app si è sincronizzata con esso
+      l’ultima volta, su uno qualsiasi dei tuoi dispositivi; il token push del tuo telefono, con la lingua, il fuso
+      orario e le scelte sulle notifiche conservati insieme a esso (<em>Condivisione e allenamento con altre
+      persone</em>, sopra); e un’annotazione di quale promemoria ti ha inviato e quando, così che ciascuno sia inviato
+      una sola volta. Raggiunge il tuo telefono tramite Apple su un iPhone e tramite Firebase Cloud Messaging su Android
+      (sezione 4). Lo ricevi solo finché il tuo telefono consente le notifiche e <em>Inviami promemoria</em> è attivo in
+      Impostazioni → Notifiche. Questa opzione è disattivata finché non la attivi. Puoi disattivarlo lì in qualsiasi
+      momento: <em>Dopo una pausa</em> disattiva solo questo promemoria, e <em>Inviami promemoria</em> tutti i tuoi
+      promemoria di allenamento. Lo inviamo sulla base del nostro <em>legittimo interesse</em> (art. 6, par. 1, lett.
+      f), GDPR) a ricordarti l’allenamento che hai pianificato; puoi opporti in qualsiasi momento disattivandolo.</p>
 
     <h3>Il microfono</h3>
     <p>Dove l’app lo offre, puoi inserire una serie dicendola: tocchi il microfono e l’app ascolta finché smetti di
@@ -4445,7 +4450,7 @@
             <td>Finché non esci dall’account, il servizio push non indica che il token non funziona più o non chiedi di
               eliminare il tuo account</td></tr>
           <tr><td>Quale promemoria dopo una pausa ti ha inviato il nostro server, e quando</td>
-            <td>Fino all’eliminazione del tuo account</td></tr>
+            <td>30 giorni, o fino all’eliminazione del tuo account</td></tr>
           <tr><td>Ciò che il tuo telefono ha comunicato a un personal trainer</td>
             <td>Finché non interrompi la condivisione, il personal trainer non ti rimuove o non chiedi di eliminare il tuo
               account</td></tr>
@@ -5097,16 +5102,16 @@
       depois da última vez que você o usou, e, se esse foi enviado, mais uma vez, entre 22 e 35 dias depois. Então ele
       não envia mais nada até você usar o aplicativo de novo. O lembrete chega depois das 18h, e nunca entre 21h e 8h,
       no fuso horário do seu celular. Ele contém uma frase fixa e o lugar do aplicativo que ele abre, e nenhum dado de
-      treino. Para enviá-lo, o nosso servidor usa o momento em que o aplicativo sincronizou com ele pela última vez, em
-      qualquer um dos seus dispositivos; o token de push do seu celular, com o idioma, o fuso horário e as escolhas de
-      notificações guardados com ele (<em>Compartilhamento e treino com outras pessoas</em>, acima); e um registro de
-      qual lembrete ele enviou a você e quando, para que cada um seja enviado uma só vez. Ele chega ao seu celular por
-      meio da Apple, em um iPhone, e do Firebase Cloud Messaging, no Android (seção 4). Você só o recebe enquanto o seu
-      celular permitir notificações e <em>Receber lembretes</em> estiver ativado em Configurações → Notificações. Você
-      pode desativá-lo ali a qualquer momento: <em>Depois de uma pausa</em> desativa só este lembrete, e <em>Receber
-      lembretes</em>, todos os seus lembretes de treino. Nós o enviamos com base no nosso <em>legítimo interesse</em>
-      (art. 6º, nº 1, alínea f) em lembrar você do treino que você planejou; você pode se opor a qualquer momento,
-      desativando-o.</p>
+      treino. Ele nunca contém publicidade. Para enviá-lo, o nosso servidor usa o momento em que o aplicativo
+      sincronizou com ele pela última vez, em qualquer um dos seus dispositivos; o token de push do seu celular, com o
+      idioma, o fuso horário e as escolhas de notificações guardados com ele (<em>Compartilhamento e treino com outras
+      pessoas</em>, acima); e um registro de qual lembrete ele enviou a você e quando, para que cada um seja enviado uma
+      só vez. Ele chega ao seu celular por meio da Apple, em um iPhone, e do Firebase Cloud Messaging, no Android (seção
+      4). Você só o recebe enquanto o seu celular permitir notificações e <em>Receber lembretes</em> estiver ativado em
+      Configurações → Notificações. Essa opção fica desativada até você ativá-la. Você pode desativá-lo ali a qualquer
+      momento: <em>Depois de uma pausa</em> desativa só este lembrete, e <em>Receber lembretes</em>, todos os seus
+      lembretes de treino. Nós o enviamos com base no nosso <em>legítimo interesse</em> (art. 6º, nº 1, alínea f) em
+      lembrar você do treino que você planejou; você pode se opor a qualquer momento, desativando-o.</p>
 
     <h3>O microfone</h3>
     <p>Quando o aplicativo oferece, você pode registrar uma série falando: você toca no microfone e o aplicativo
@@ -5196,7 +5201,7 @@
             <td>Até você sair da conta, o serviço de push informar que o token não funciona mais ou você pedir a exclusão
               da sua conta</td></tr>
           <tr><td>Qual lembrete depois de uma pausa o nosso servidor enviou a você, e quando</td>
-            <td>Até a exclusão da sua conta</td></tr>
+            <td>30 dias, ou até a exclusão da sua conta</td></tr>
           <tr><td>O que o seu celular informou a um personal trainer</td>
             <td>Até você parar de compartilhar, o personal trainer remover você ou você pedir a exclusão da sua conta</td></tr>
           <tr><td>Backups do nosso banco de dados</td><td>Até 15 dias</td></tr>
@@ -5882,16 +5887,17 @@
       після того, як ви востаннє ним користувалися, і, якщо це нагадування було надіслано, ще раз – через 22–35 днів.
       Після цього він нічого не надсилає, доки ви знову не скористаєтеся застосунком. Нагадування надходить після 18:00
       і ніколи – між 21:00 і 8:00, за часовим поясом вашого телефону. Воно містить фіксоване речення й місце в
-      застосунку, яке воно відкриває, і не містить тренувальних даних. Щоб надіслати його, наш сервер використовує час,
-      коли застосунок востаннє синхронізувався з ним на будь-якому з ваших пристроїв; push-токен вашого телефону разом
-      із мовою, часовим поясом і вибором щодо сповіщень, які зберігаються з ним (<em>Спільний доступ і тренування з
-      іншими людьми</em>, вище); і запис про те, яке нагадування він вам надіслав і коли, щоб кожне надсилалося лише
-      один раз. Воно надходить на ваш телефон через Apple на iPhone і через Firebase Cloud Messaging на Android (розділ
-      4). Ви отримуєте його, лише поки ваш телефон дозволяє сповіщення, а в розділі Налаштування → Сповіщення ввімкнено
-      <em>Надсилати мені нагадування</em>. Там його можна будь-коли вимкнути: <em>Після перерви</em> вимикає лише це
-      нагадування, а <em>Надсилати мені нагадування</em> – усі ваші нагадування про тренування. Ми надсилаємо його на
-      підставі нашого <em>законного інтересу</em> (стаття 6(1)(f)) – нагадати вам про заплановані тренування; ви можете
-      будь-коли заперечити проти цього, вимкнувши його.</p>
+      застосунку, яке воно відкриває, і не містить тренувальних даних. Воно ніколи не містить реклами. Щоб надіслати
+      його, наш сервер використовує час, коли застосунок востаннє синхронізувався з ним на будь-якому з ваших пристроїв;
+      push-токен вашого телефону разом із мовою, часовим поясом і вибором щодо сповіщень, які зберігаються з ним
+      (<em>Спільний доступ і тренування з іншими людьми</em>, вище); і запис про те, яке нагадування він вам надіслав і
+      коли, щоб кожне надсилалося лише один раз. Воно надходить на ваш телефон через Apple на iPhone і через Firebase
+      Cloud Messaging на Android (розділ 4). Ви отримуєте його, лише поки ваш телефон дозволяє сповіщення, а в розділі
+      Налаштування → Сповіщення ввімкнено <em>Надсилати мені нагадування</em>. Цей параметр вимкнено, доки ви його не
+      ввімкнете. Там нагадування можна будь-коли вимкнути: <em>Після перерви</em> вимикає лише це нагадування, а
+      <em>Надсилати мені нагадування</em> – усі ваші нагадування про тренування. Ми надсилаємо його на підставі нашого
+      <em>законного інтересу</em> (стаття 6(1)(f)) – нагадати вам про заплановані тренування; ви можете будь-коли
+      заперечити проти цього, вимкнувши його.</p>
 
     <h3>Мікрофон</h3>
     <p>Якщо застосунок це пропонує, ви можете внести підхід голосом: ви торкаєтеся мікрофона, і застосунок слухає,
@@ -5986,7 +5992,7 @@
             <td>Доки ви не вийдете з облікового запису, сервіс push-сповіщень не повідомить, що токен більше не працює,
               або ви не попросите видалити свій обліковий запис</td></tr>
           <tr><td>Яке нагадування після перерви надіслав вам наш сервер і коли</td>
-            <td>До видалення вашого облікового запису</td></tr>
+            <td>30 днів або до видалення вашого облікового запису</td></tr>
           <tr><td>Те, що ваш телефон передав персональному тренерові</td>
             <td>Доки ви не припините спільний доступ, персональний тренер не вилучить вас або ви не попросите видалити
               свій обліковий запис</td></tr>
