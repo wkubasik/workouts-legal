@@ -370,6 +370,19 @@ already sent still land (`worker.js`, below):
   or changes the text. It describes what new features keep, one of them nothing at all on our side, so no notice is sent
   (section 8; M-83's precedent). No lawyer reads it (O-11): the product owner reads the English and the Polish and
   merges, which publishes it (M-112).
+  On 30 December 2026 both texts gained **"A plan your Crew trains together"**, in every language (workouts-frontend
+  `docs/roadmap/social-plan.md`, §B.12, SOC-19; `docs/roadmap/MANUAL.md`, M-117). The Privacy Policy had the two
+  numbers a phone reports, but said that exercises are never sent and that a Crew's name is the only text written there,
+  which a plan shared with a Crew makes untrue.
+  - *Privacy Policy*, section 2: a point after *Groups* – the copy we keep of the plan (names, workouts, exercises, days,
+    weeks and planned sets, never a weight), until when, what the members see of whoever trains it, and what goes when;
+    *Groups* names both exceptions; and section 3 a row.
+  - *Terms*, section 20: a point after *Your name* – who sees and imports the plan, that section 19's rule and check of
+    names hold for it, and who may end it; *Groups* names the exception.
+
+  **Merge it before the first release of 2027** (2027-01-13), which carries SOC-19. It describes a new feature a person
+  chooses, so no notice is sent (section 8; M-83's precedent). No lawyer reads it (O-11): the product owner reads the
+  English and the Polish and merges, which publishes it (M-117).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
