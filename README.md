@@ -391,6 +391,18 @@ already sent still land (`worker.js`, below):
 
   **Merge it before the first release of 2027** (2027-01-13), which carries SOC-20. No notice is sent, as for SOC-19, and
   no lawyer reads it (O-11): the product owner reads the English and the Polish and merges, which publishes it (M-118).
+
+  The same day the Privacy Policy gained **"A plan from your trainer"**, in every language (workouts-frontend
+  `docs/roadmap/social-plan.md`, §B.13, SOC-22, SOC-23; `docs/roadmap/MANUAL.md`, M-119): section 2, a point after *A
+  trainer* – the copy our server keeps of a plan a trainer sends, with its weights if the trainer includes them, the few
+  earlier versions an update leaves, what the trainer sees of it (imported or not, the latest version or not, the records
+  its workouts set) and until when – and section 3 a row, which also says how long the sessions a phone reports are kept.
+  The policy said what a phone reports, and nothing of the plan itself: true of the copy since SOC-22 (on sale since
+  December 2026), of its versions from SOC-23. Each fact was read from the backend's V78 and V87, `TrainerPlanService` and
+  `TrainerService`. The Terms need nothing.
+
+  **Merge it before the first release of 2027** (2027-01-13), which carries SOC-23. No notice is sent, as for SOC-19, and
+  no lawyer reads it (O-11): the product owner reads the English and the Polish and merges, which publishes it (M-119).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
