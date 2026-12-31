@@ -383,6 +383,14 @@ already sent still land (`worker.js`, below):
   **Merge it before the first release of 2027** (2027-01-13), which carries SOC-19. It describes a new feature a person
   chooses, so no notice is sent (section 8; M-83's precedent). No lawyer reads it (O-11): the product owner reads the
   English and the Polish and merges, which publishes it (M-117).
+
+  On 31 December 2026 the Privacy Policy gained **"A Crew’s challenge"**, in every language (workouts-frontend
+  `docs/roadmap/social-plan.md`, §B.12, SOC-20; `docs/roadmap/MANUAL.md`, M-118): section 2, a point after the plan a
+  Crew trains together – what we keep of a challenge, that its one result names nobody, that the workouts of someone who
+  leaves stay in it as a number, and until when – and section 3 a row. The Terms need nothing.
+
+  **Merge it before the first release of 2027** (2027-01-13), which carries SOC-20. No notice is sent, as for SOC-19, and
+  no lawyer reads it (O-11): the product owner reads the English and the Polish and merges, which publishes it (M-118).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
