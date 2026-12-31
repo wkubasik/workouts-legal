@@ -403,6 +403,16 @@ already sent still land (`worker.js`, below):
 
   **Merge it before the first release of 2027** (2027-01-13), which carries SOC-23. No notice is sent, as for SOC-19, and
   no lawyer reads it (O-11): the product owner reads the English and the Polish and merges, which publishes it (M-119).
+
+  On 31 December 2026 too the Privacy Policy gained **the notice of something let in** and **what a password reset ends**,
+  in every language (workouts-frontend `docs/roadmap/ecosystem-plan.md`, ECO-57; `docs/roadmap/MANUAL.md`, M-120):
+  *E-mails* names the e-mail sent when an assistant or a personal token is given access, *Your data in other apps* says
+  that resetting the password ends every one of them, and section 3's row on a paired Garmin watch that it ends the
+  pairing too. Each was read from the backend's `AccessNotices` and `AuthenticationService.resetPassword`. The Terms need
+  nothing.
+
+  **Merge it once the backend with ECO-57 is deployed.** No notice is sent, as for SOC-19, and no lawyer reads it (O-11):
+  the product owner reads the English and the Polish and merges, which publishes it (M-120).
 - Moving the site to another address means changing `billing.legal` in the app,
   `LEGAL_SITE_URL` in the backend's `.env`, `ORIGIN` in `tools/check-site.mjs` (then `--fix`),
   which the pages' `hreflang` alternates name whole, the routes in `wrangler.jsonc`, and `MOVED` in
